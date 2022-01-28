@@ -1,4 +1,4 @@
-![AVRDUDE Logo](https://user-images.githubusercontent.com/8264914/151448190-66336c87-77d9-451d-84ff-1283439eae64.png)
+![AVRDUDE Logo](https://user-images.githubusercontent.com/3238730/151513219-c6886aa2-ed0f-4ea7-a80b-928eb8ee9260.png)
 Welcome to the AVRUDE wiki!
 
 ### Getting Help
