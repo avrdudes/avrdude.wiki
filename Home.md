@@ -1,5 +1,6 @@
 ![AVRDUDE Logo](https://user-images.githubusercontent.com/3238730/151513219-c6886aa2-ed0f-4ea7-a80b-928eb8ee9260.png)
-Welcome to the AVRUDE wiki!
+
+# Welcome to the AVRUDE wiki!
 
 ### Getting Help
 
