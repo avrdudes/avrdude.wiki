@@ -23,7 +23,7 @@ To build AVRDUDE for macOS using MacPorts, run the following commands:
 
 ```console
 git clone https://github.com/avrdudes/avrdude
-cd avrdude/src
+cd avrdude
 cmake -D CMAKE_C_FLAGS=-I/opt/local/include -D CMAKE_EXE_LINKER_FLAGS=-L/opt/local/lib -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_macos
 cmake --build build_macos
 ```
@@ -32,7 +32,7 @@ To build AVRDUDE for macOS using Brew, run the following commands:
 
 ```console
 git clone https://github.com/avrdudes/avrdude
-cd avrdude/src
+cd avrdude
 cmake -D CMAKE_C_FLAGS=-I/usr/local/include -D CMAKE_EXE_LINKER_FLAGS=-L/usr/local/Cellar -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_macos
 cmake --build build_macos
 ```
