@@ -22,7 +22,7 @@ To build AVRDUDE for Cygwin, run the following commands:
 
 ```console
 git clone https://github.com/avrdudes/avrdude
-cd avrdude/src
+cd avrdude
 cmake -G"Unix Makefiles" -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_cygwin
 cmake --build build_cygwin
 ```
