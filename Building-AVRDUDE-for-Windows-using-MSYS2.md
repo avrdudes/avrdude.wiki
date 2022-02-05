@@ -30,7 +30,7 @@ For 32-bit builds, use the [MINGW32](https://www.msys2.org/docs/environments/) e
 
 ```console
 git clone https://github.com/avrdudes/avrdude
-cd avrdude/src
+cd avrdude
 cmake -G"MSYS Makefiles" -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_mingw32
 cmake --build build_mingw32
 ```
@@ -39,7 +39,7 @@ For 64-bit builds, use the [MINGW64](https://www.msys2.org/docs/environments/) e
 
 ```console
 git clone https://github.com/avrdudes/avrdude
-cd avrdude/src
+cd avrdude
 cmake -G"MSYS Makefiles" -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_mingw64
 cmake --build build_mingw64
 ```
