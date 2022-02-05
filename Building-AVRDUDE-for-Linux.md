@@ -14,7 +14,7 @@ To build AVRDUDE for Linux, run the following commands:
 
 ```console
 git clone https://github.com/avrdudes/avrdude
-cd avrdude/src
+cd avrdude
 cmake -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_linux
 cmake --build build_linux
 ```
