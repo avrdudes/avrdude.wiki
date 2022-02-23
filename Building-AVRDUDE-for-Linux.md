@@ -1,11 +1,23 @@
-> Note: The example here is written for Ubuntu - you may need to adapt the code when you use a different distro.
-
 ## Prerequisites
 
-To build AVRDUDE for Linux, you need to install the following packages:
+To build AVRDUDE for Linux, you need to install the following packages.
 
 ```console
-sudo apt-get install build-essential git cmake flex bison libelf-dev libusb-dev libftdi1-dev libhidapi-dev
+gcc g++ git cmake flex bison libelf libusb libhidapi libftdi1
+```
+
+> Note that you may need to adapt the code depending on the different Linux distribution you are using.
+
+For instance, for Debian based systems, you would run:
+
+```console
+sudo apt-get install build-essential git cmake flex bison libelf-dev libusb-dev libhidapi-dev libftdi1-dev
+```
+
+For RPM based systems, you would run:
+
+```console
+sudo dnf install gcc-c++ git cmake flex bison elfutils-libelf-devel libusb-devel hidapi-devel libftdi-devel readline-devel
 ```
 
 ## Build Instructions
