@@ -28,12 +28,17 @@ On Windows, the situation is a little more complicated:
 
 To summarize:
 
-| Library       | libusb-0.1 API | libusb-1.0 API | winusb.sys | libusb0.sys | libusbK.sys |
-|---------------|----------------|----------------|------------|-------------|-------------|
-| libusb-win32  | x | - | - | x | - |
-| libusb        | - | x | x | - | x |
-| libusb-compat | x | - | x | - | x |
-| libusbK       | - | - | ? | ? | x |
+| Library       | libusb-0.1 API | libusb-1.0 API | winusb.sys | libusb0.sys | libusbK.sys | header | library |
+|---------------|----------------|----------------|------------|-------------|-------------|--------|---------|
+| libusb-win32 (1) | x | - | - | x | - | lusb0_usb.h | libusb0.lib |
+| libusb (2)    | - | x | x | - | x | libusb.h | libusb-1.0.lib |
+| libusb-compat | x | - | x | - | x | usb.h | libusb0.lib |
+| libusbK       | - | - | ? | ? | x | libusbk.h | libusbK.lib |
+| [avrdude-libusb](https://github.com/avrdudes/libusb) (3)    | x | - | x | x | x | lusb0_usb.h | libusb.lib |
+
+1) Can be enabled via CMake option `USE_LIBUSBWIN32`
+2) Used for Cygwin/MSYS2 builds
+3) Used for Visual Studio builds
 
 ## Assessment
 
