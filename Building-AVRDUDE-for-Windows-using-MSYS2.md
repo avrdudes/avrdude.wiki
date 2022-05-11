@@ -13,7 +13,7 @@ pacman -Syu
 For 32-bit builds, use the [MINGW32](https://www.msys2.org/docs/environments/) environment and install
 
 ```console
-pacman -S --needed base-devel mingw-w64-i686-gcc mingw-w64-i686-cmake
+pacman -S --needed base-devel git mingw-w64-i686-gcc mingw-w64-i686-cmake
 pacman -S --needed mingw-w64-i686-libelf mingw-w64-i686-libusb mingw-w64-i686-libusb-compat-git mingw-w64-i686-libusb-win32 mingw-w64-i686-hidapi mingw-w64-i686-libftdi
 ```
 
