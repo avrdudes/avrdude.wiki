@@ -2,6 +2,8 @@ If you prefer to use [MSYS2](https://www.msys2.org/) as your development environ
 
 MSYS2 can also be used to build native Windows binaries, i.e. executables that do not require any MSYS2 DLLs to execute. If you want to create native Windows binaries, make sure that you do not use the [MSYS environment](https://www.msys2.org/docs/environments/). Instead, use a Windows compatible environment, such as [MINGW32 or MINGW64](https://www.msys2.org/docs/environments/).
 
+> The MSYS2 stock libraries, such as libusb-1.0, libusb-win32, or libftdi do not support the entire USB driver functionality, as the [MSVC Window builds](https://github.com/avrdudes/avrdude/wiki/Building-AVRDUDE-for-Windows-using-Visual-Studio) does. If you have trouble connecting to your USB devices, see [Troubleshooting USB devices in Windows](https://github.com/avrdudes/avrdude/wiki/Troubleshooting-USB-devices-in-Windows).
+
 ## Prerequisites
 
 Update the package database first:
