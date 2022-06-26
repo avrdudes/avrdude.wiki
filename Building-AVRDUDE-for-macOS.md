@@ -9,7 +9,7 @@ They can be installed from
 
 [Brew](https://brew.sh/):
 ```console
-brew install cmake hidapi libftdi1 libusb libelf
+brew install cmake hidapi libftdi libusb libelf
 ```
 
 [MacPorts](https://www.macports.org):
