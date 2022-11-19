@@ -8,6 +8,8 @@ Here you can find the latest development builds of AVRDUDE for various operating
 - [avrdude-msvc-x64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x64.zip) (recommended for most users)
 - [avrdude-msvc-x86.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x86.zip)
 - [avrdude-msvc-arm64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-arm64.zip)
+- [avrdude-mingw-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-x86_64.zip)
+- [avrdude-mingw-i686.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-i686.zip)
 
 ### Linux
 
