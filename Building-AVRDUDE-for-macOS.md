@@ -57,7 +57,7 @@ macOS ships libedit which is a replacement of GNU Readline but it may have some 
 
 [Homebrew](https://brew.sh/):
 ```console
-brew install install cmake hidapi libftdi libusb libelf
+brew install cmake hidapi libftdi libusb libelf
 git clone https://github.com/avrdudes/avrdude
 cd avrdude
 (for macOS Intel)
