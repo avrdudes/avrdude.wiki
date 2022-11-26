@@ -7,7 +7,7 @@ The following things are needed to build AVRDUDE on MacOS:
 * A C compiler; either full XCode, or the XCode Command Line tools
 * cmake, hidapi, libftdi1, libusb, libelf
 
-Note: GNU Readline was required after the merge of PR #1132 due to a bug with macOS bundled libedit. However it is no longer necessary after the merge of PR #1185 which provides the workaround.
+Note: GNU Readline may be required if you want best user experiences with terminal mode and pipes to work well. The recommendation as of now is to build with GNU Readline
 
 They can be installed from
 
@@ -21,7 +21,7 @@ brew install cmake hidapi libftdi libusb libelf
 port install cmake hidapi libftdi1 libusb libelf
 ```
 
-## Build Instructions
+## Build Instructions without GNU Readline (using macOS bundled libedit)
 
 To build AVRDUDE for macOS using MacPorts, run the following commands:
 
