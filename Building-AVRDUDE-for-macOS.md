@@ -7,7 +7,7 @@ The following things are needed to build AVRDUDE on MacOS:
 * A C compiler; either full XCode, or the XCode Command Line tools
 * cmake, hidapi, libftdi1, libusb, libelf
 
-Note: GNU Readline may be required if you want best user experiences with terminal mode and pipes to work well. **The recommendation as of now is to build with GNU Readline**
+Note: GNU Readline may be required if you want best user experiences with terminal mode (eg: shell pipes for terminal mode, or `-c urclock -t` to work well). **The recommendation as of now is to build with GNU Readline**
 
 The following two build systems are supported.
 
