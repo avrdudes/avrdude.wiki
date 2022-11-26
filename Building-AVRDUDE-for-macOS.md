@@ -9,23 +9,17 @@ The following things are needed to build AVRDUDE on MacOS:
 
 Note: GNU Readline may be required if you want best user experiences with terminal mode and pipes to work well. The recommendation as of now is to build with GNU Readline
 
-They can be installed from
+The following two build systems are supported.
 
-[Homebrew](https://brew.sh/):
-```console
-brew install cmake hidapi libftdi libusb libelf
-```
-
-[MacPorts](https://www.macports.org):
-```console
-port install cmake hidapi libftdi1 libusb libelf
-```
+1. [Homebrew](https://brew.sh/):
+2. [MacPorts](https://www.macports.org):
 
 ## Build Instructions without GNU Readline (using macOS bundled libedit)
 
 To build AVRDUDE for macOS using MacPorts, run the following commands:
 
 ```console
+port install cmake hidapi libftdi1 libusb libelf
 git clone https://github.com/avrdudes/avrdude
 cd avrdude
 cmake -D CMAKE_C_FLAGS=-I/opt/local/include -D CMAKE_EXE_LINKER_FLAGS=-L/opt/local/lib -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_macos
@@ -35,6 +29,7 @@ cmake --build build_macos
 To build AVRDUDE for macOS using Homebrew for macOS Intel, run the following commands:
 
 ```console
+brew install cmake hidapi libftdi libusb libelf
 git clone https://github.com/avrdudes/avrdude
 cd avrdude
 cmake -D CMAKE_C_FLAGS=-I/usr/local/include -D CMAKE_EXE_LINKER_FLAGS=-L/usr/local/Cellar -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_macos
@@ -44,6 +39,7 @@ cmake --build build_macos
 To build AVRDUDE for macOS using Homebrew for macOS Apple Silicon, run the following commands for macOS Intel:
 
 ```console
+brew install cmake hidapi libftdi libusb libelf
 git clone https://github.com/avrdudes/avrdude
 cd avrdude
 cmake -D CMAKE_C_FLAGS=-I/opt/homebrew/include -D CMAKE_EXE_LINKER_FLAGS=-L/opt/homebrew/Cellar -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_macos
