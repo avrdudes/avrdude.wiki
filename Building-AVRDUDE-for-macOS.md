@@ -34,7 +34,7 @@ cmake -D CMAKE_C_FLAGS=-I/usr/local/include -D CMAKE_EXE_LINKER_FLAGS=-L/usr/loc
 cmake --build build_macos
 ```
 
-To build AVRDUDE for macOS using Homebrew for macOS Apple Silicon, run the following commands for macOS Intel:
+To build AVRDUDE for macOS using Homebrew for macOS Apple Silicon, run the following commands:
 
 ```console
 brew install cmake hidapi libftdi libusb libelf
