@@ -37,7 +37,7 @@ cmake -D CMAKE_BUILD_TYPE=RelWithDebInfo -D HAVE_LINUXGPIO=ON -D HAVE_LINUXSPI=O
 cmake --build build_linux
 ```
 
-Take note build.sh will take care of this for embedded Linux system with arm or aarch architecture.
+Take note `build.sh` will take care of this for embedded Linux system with `arm` or `aarch` architecture.
 
 
 ## Installation
