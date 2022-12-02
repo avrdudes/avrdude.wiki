@@ -34,7 +34,11 @@ If you want to enable `LINUXGPIO` or `LINUXSPI` support, add the CMake options `
 
 ```console
 cmake -D CMAKE_BUILD_TYPE=RelWithDebInfo -D HAVE_LINUXGPIO=ON -D HAVE_LINUXSPI=ON -B build_linux
+cmake --build build_linux
 ```
+
+Take note build.sh will take care of this for embedded Linux system with arm or aarch architecture.
+
 
 ## Installation
 
