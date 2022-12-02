@@ -27,8 +27,7 @@ To build AVRDUDE for Linux, run the following commands:
 ```console
 git clone https://github.com/avrdudes/avrdude
 cd avrdude
-cmake -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_linux
-cmake --build build_linux
+./build.sh
 ```
 
 If you want to enable `LINUXGPIO` or `LINUXSPI` support, add the CMake options `-DHAVE_LINUXGPIO=ON` and `-DHAVE_LINUXSPI=ON`:
