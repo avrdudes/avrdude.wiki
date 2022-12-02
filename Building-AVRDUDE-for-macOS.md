@@ -7,14 +7,12 @@ The following things are needed to build AVRDUDE on MacOS:
 * A C compiler; either full XCode, or the XCode Command Line tools
 * cmake, hidapi, libftdi1, libusb, libelf
 
-Note: GNU Readline may be required if you want best user experiences with terminal mode (eg: shell pipes for terminal mode, or `-c urclock -t` to work well). **The recommendation as of now is to build with GNU Readline**
-
 The following two build systems are supported.
 
 1. [Homebrew](https://brew.sh/):
 2. [MacPorts](https://www.macports.org):
 
-## Build Instructions without GNU Readline (using macOS bundled libedit)
+## Build Instructions without GNU Readline (using macOS bundled libedit) -- recommended
 
 To build AVRDUDE for macOS using MacPorts, run the following commands:
 
@@ -48,8 +46,9 @@ cmake --build build_macos
 
 ## Build Instructions with GNU Readline
 
-macOS ships libedit which is a replacement of GNU Readline but it may have some issues with some avrdude functions. If you encounter some issues with terminal mode or `-c urclock` programmer, you may want to install GNU Readline.
+macOS ships libedit which is a replacement of GNU Readline. As of Dec 2022, with the various fixes in place, libedit is considered as good enough for macOS for the purpose of avrdude.
 
+In case you prefer to use GNU Readline, you can follow the instructions below.
 
 [Homebrew](https://brew.sh/):
 ```console
