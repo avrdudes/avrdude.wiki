@@ -9,8 +9,8 @@ The following things are needed to build AVRDUDE on MacOS:
 
 The following two build systems are supported.
 
-1. [Homebrew](https://brew.sh/):
-2. [MacPorts](https://www.macports.org):
+1. [Homebrew](https://brew.sh/)
+2. [MacPorts](https://www.macports.org)
 
 ## Build Instructions without GNU Readline (using macOS bundled libedit) -- recommended
 
@@ -46,9 +46,9 @@ cmake --build build_macos
 
 ## Build Instructions with GNU Readline
 
-macOS ships libedit which is a replacement of GNU Readline. As of Dec 2022, with the various fixes in place, libedit is considered as good enough for macOS for the purpose of avrdude.
+macOS ships libedit which is a replacement of GNU Readline. As of Dec 2022, with the various fixes in place, libedit is considered as good enough for macOS for the purpose of avrdude, GNU Readline is not required.
 
-In case you prefer to use GNU Readline, you can follow the instructions below.
+In case you still prefer to use GNU Readline, you can follow the instructions below.
 
 [Homebrew](https://brew.sh/):
 ```console
