@@ -52,7 +52,7 @@ In case you still prefer to use GNU Readline, you can follow the instructions be
 
 [Homebrew](https://brew.sh/):
 ```console
-brew install cmake hidapi libftdi libusb libelf
+brew install cmake hidapi libftdi libusb libelf readline
 git clone https://github.com/avrdudes/avrdude
 cd avrdude
 (for macOS Intel)
