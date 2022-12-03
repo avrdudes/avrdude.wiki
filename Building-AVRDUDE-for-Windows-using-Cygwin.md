@@ -17,6 +17,7 @@ To build AVRDUDE in Cygwin, you need the following packages installed:
 - libusb1.0-devel
 - libhidapi-devel
 - libftdi1-devel
+- libreadline-devel
 
 ## Build Instructions
 
