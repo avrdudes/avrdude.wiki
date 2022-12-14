@@ -3,7 +3,7 @@ Here you can find the latest development builds of AVRDUDE for various operating
 > Note: The executables provided on this page are **development builds and may not work as expected**.\
 > If you want to download AVRDUDE, you should use the [AVRDUDE Releases](https://github.com/avrdudes/avrdude/releases) instead.
 
-### Windows
+### Windows (static linking to dependancies)
 
 - [avrdude-msvc-x64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x64.zip) (recommended for most users)
 - [avrdude-msvc-x86.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x86.zip)
@@ -11,13 +11,13 @@ Here you can find the latest development builds of AVRDUDE for various operating
 - [avrdude-mingw-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-x86_64.zip)
 - [avrdude-mingw-i686.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-i686.zip)
 
-### Linux
+### Linux (dynamic linking to dependancies)
 
 - [avrdude-linux-i686.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-linux-i686.zip)
 - [avrdude-linux-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-linux-x86_64.zip)
 - [avrdude-linux-armhf.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-linux-armhf.zip)
 - [avrdude-linux-aarch64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-linux-aarch64.zip)
 
-### macOS
+### macOS (dynamic linking to dependancies)
 
 - [avrdude-macos-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-macos-x86_64.zip)
