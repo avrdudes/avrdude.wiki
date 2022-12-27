@@ -30,7 +30,7 @@ cd avrdude
 ./build.sh
 ```
 
-If you want to enable `LINUXGPIO` or `LINUXSPI` support, add the CMake options `-DHAVE_LINUXGPIO=ON` and `-DHAVE_LINUXSPI=ON`:
+If you want to enable `LINUXGPIO` or `LINUXSPI` support, add the CMake options `-DHAVE_LINUXGPIO=1` and `-DHAVE_LINUXSPI=1`:
 
 ```console
 cmake -D CMAKE_BUILD_TYPE=RelWithDebInfo -D HAVE_LINUXGPIO=1 -D HAVE_LINUXSPI=1 -B build_linux
