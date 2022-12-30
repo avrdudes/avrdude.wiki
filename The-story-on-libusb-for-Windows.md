@@ -17,7 +17,7 @@ On Linux (or other Unix-like systems supporting libusb), you need to install the
 On Windows, the situation is a little more complicated:
 
 - There is a Windows only project called **[libusb-win32](https://sourceforge.net/projects/libusb-win32/)**, which provides a Windows library for the **libusb-0.1** API. The USB kernel-mode driver **libusb0.sys** is also part of this project. The library supports the **libusb0.sys** driver and **libusbk.sys**.
-- There is a Windows only project called **[libusbK](https://sourceforge.net/projects/libusbk/)**, which provides a library for its own **libusbK** API. The USB kernel-mode driver **libusbK.sys** is also part of this project. The library supports the **libusb0.sys**, **libusbK.sys**, and **WinUSB** driver.
+- There is a Windows only project called **[libusbK](https://sourceforge.net/projects/libusbk/)**, which provides a library for its own **libusbK** API. The USB kernel-mode driver **libusbK.sys** is also part of this project. The library supports the **libusb0.sys**, **libusbK.sys**, and **WinUSB** driver. **libusbK** API is not widely used as it is a Windows only API.
 - There is a cross-platform project called **[libusb](https://github.com/libusb/libusb)**, which supports the **libusb-1.0** API. The **libusb-0.1** API is supported via the library **[libusb-compat-0.1](https://github.com/libusb/libusb-compat-0.1)**. The support for **libusb0.sys** has quite some issues and the project does not recommend to use with **libusb0.sys**. However, it does support the driver **libusbK.sys**, as well as the **WinUSB** driver.
 - Both the **libusb0.sys** driver (1.2.6.0 from 17JAN2012) and the **libusbK.sys** driver (3.0.7.0 from 27APR2014) receive little maintenance. Due to the need for an EV Code Signing certificate, it is unlikely that we will see much community driven support for either libusb0.sys or libusbK.sys.
 - The Windows SDK ships with a header file called **usb.h**, which conflicts with the **libusb-0.1** header with the same name. On Windows, the libusb-0.1 header file is typically renamed to **lusb0_usb.h**.
@@ -33,7 +33,7 @@ To summarize:
 | libusb-win32 (1) | x | - | - | x | x | lusb0_usb.h | libusb0.lib |
 | libusb (2)    | - | x | x | - | x | libusb.h | libusb-1.0.lib |
 | libusb-compat | x | - | x | - | x | usb.h | libusb0.lib |
-| libusbK       | - | - | ? | ? | x | libusbk.h | libusbK.lib |
+| libusbK       | - | - | x | x | x | libusbk.h | libusbK.lib |
 | [avrdude-libusb](https://github.com/avrdudes/libusb) (3)    | x | - | x | x | x | lusb0_usb.h | libusb.lib |
 
 1) Can be enabled via CMake option `USE_LIBUSBWIN32`
