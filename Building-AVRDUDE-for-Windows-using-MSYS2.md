@@ -45,3 +45,5 @@ cd avrdude
 cmake -G"MSYS Makefiles" -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_mingw64
 cmake --build build_mingw64
 ```
+
+Known issues with MSYS2 mingw32/mingw64 builds: as it uses **libusb-1.0** and **libusb-compat-0.1**, it may have some issues with devices using **libusb0.sys driver**. The recommendation is to use **WinUSB** for generic USB device and **HIDAPI** for USB HID device. The official avrdude Windows binary will use MSVC build and **avrdude-libusb** to address this issue.
