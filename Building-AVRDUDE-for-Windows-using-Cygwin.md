@@ -4,6 +4,8 @@ If you prefer to use [Cygwin](https://www.cygwin.com/) as your development envir
 
 > The Cygwin build is not recommended in general as it has not good support for libusb (unmaintained). Avoding using the Cygwin build unless you have to use it.
 
+> The recommended way to build avrdude under Windows is to use [Visual Studio](https://github.com/avrdudes/avrdude/wiki/Building-AVRDUDE-for-Windows-using-Visual-Studio).
+
 ## Prerequisites
 
 To build AVRDUDE in Cygwin, you need the following packages installed:
