@@ -18,21 +18,26 @@ For the scanner/parser generation, you need to install **Flex 2.6 or higher** an
 
 ## Build Instructions
 
+To build AVRDUDE for Windows, run the following commands inside a **Developer Command Prompt for VS**:
+
+```console
+git clone https://github.com/avrdudes/avrdude.git
+cd avrdude
+cmake -D CMAKE_BUILD_TYPE=RelWithDebInfo -D USE_EXTERNAL_LIBS=1 -B build_msvc
+cmake --build build_msvc
+```
+
 To build AVRDUDE for Windows using Visual Studio, do the following:
 
-- In Visual Studio, clone the AVRDUDE repository using the menu **Git -> Clone Repository** and specify the URL <https://github.com/avrdudes/avrdude>.
+- In Visual Studio, clone the AVRDUDE repository using the menu **Git -> Clone Repository** and specify the URL <https://github.com/avrdudes/avrdude.git>.
 - From the **Solution Explorer**, open the **Folder view** of the repository you just cloned.
-- Wait until the CMake project is loaded.
-- From the menu **Project**, click **CMake Settings** to open the **CMake Settings Editor**.
-- Set the CMake option **USE_EXTERNAL_LIBS** to **True** by checking the **Value** checkbox.
-- Save the **CMakeSettings.json** file and wait until CMake has reconfigured the project.
-- From the menu **Build**, click **Build All** to build AVRUDE.
+- From the menu **Build**, click **Build All** to build AVRDUDE.
 
 When the project has been built successfully, you should have the files **avrdude.exe** and **avrdude.conf** in your **out\build** folder. The files may be located in a sub-folder, depending on the build system you are using.
 
 ## Notes
 
-The Visual Studio CMake project is different from the MSYS2 or Cygwin projects. As the required libraries **libelf**, **libusb**, **libhidapi**, and **libftdi1** are not available via vcpkg, these libraries are made available via [GitHub repositories](https://github.com/orgs/avrdudes/repositories) instead. These repositories have been heavily customized for Windows, which means the compiled binaries behave differently than the ones compiled with stock libraries using MSYS2/MinGW or Cygwin.
+The Visual Studio CMake project is different from the MSYS2 or Cygwin projects. As the required libraries **libelf**, **libusb**, **libhidapi**, and **libftdi1** are not available via vcpkg, these libraries are made available via [GitHub repositories](https://github.com/orgs/avrdudes/repositories?q=lib) instead. These repositories have been heavily customized for Windows, which means the compiled binaries behave differently than the ones compiled with stock libraries using MSYS2/MinGW or Cygwin.
 
 To load the external libraries during the CMake build, the CMake option **USE_EXTERNAL_LIBS** needs to be set to **True**.
 
