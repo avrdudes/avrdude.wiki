@@ -13,7 +13,7 @@ pkg install cmake libftdi hidapi readline
 To build AVRDUDE for FreeBSD, run the following commands:
 
 ```console
-git clone https://github.com/avrdudes/avrdude
+git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 ./build.sh
 ```
