@@ -25,7 +25,7 @@ sudo dnf install gcc-c++ git cmake flex bison elfutils-libelf-devel libusb-devel
 To build AVRDUDE for Linux, run the following commands:
 
 ```console
-git clone https://github.com/avrdudes/avrdude
+git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 ./build.sh
 ```
