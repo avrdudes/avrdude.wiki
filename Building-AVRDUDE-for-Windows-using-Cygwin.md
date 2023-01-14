@@ -26,7 +26,7 @@ To build AVRDUDE in Cygwin, you need the following packages installed:
 To build AVRDUDE for Cygwin, run the following commands:
 
 ```console
-git clone https://github.com/avrdudes/avrdude
+git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 cmake -G"Unix Makefiles" -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_cygwin
 cmake --build build_cygwin
