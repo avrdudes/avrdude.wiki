@@ -8,6 +8,8 @@ To build AVRDUDE yourself for FreeBSD, you need to install the following package
 pkg install cmake libftdi hidapi readline
 ```
 
+Minimum required version for CMake is 3.14. The older version of CMake does not support `-B` and `build.sh` will not work.
+
 ## Build Instructions
 
 To build AVRDUDE for FreeBSD, run the following commands:
