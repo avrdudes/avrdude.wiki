@@ -26,6 +26,8 @@ pacman -S --needed base-devel git mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake
 pacman -S --needed mingw-w64-x86_64-libelf mingw-w64-x86_64-libusb mingw-w64-x86_64-libusb-compat-git mingw-w64-x86_64-libusb-win32 mingw-w64-x86_64-hidapi mingw-w64-x86_64-libftdi
 ```
 
+Please take note minimum required version for CMake is 3.14.
+
 ## Build Instructions
 
 For 32-bit builds, use the [MINGW32](https://www.msys2.org/docs/environments/) environment and run the following commands:
