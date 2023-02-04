@@ -21,6 +21,8 @@ To build AVRDUDE in Cygwin, you need the following packages installed:
 - libftdi1-devel
 - libreadline-devel
 
+Minimum required version for CMake is 3.14.
+
 ## Build Instructions
 
 To build AVRDUDE for Cygwin, run the following commands:
