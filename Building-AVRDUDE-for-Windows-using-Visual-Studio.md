@@ -12,7 +12,7 @@ Building AVRDUDE using this procedure provides you with the following benefits, 
 To build AVRDUDE using Visual Studio, you need **Visual Studio 2019 or higher** and the following workloads:
 
 - Desktop development with C++
-- C++ CMake tools for Windows
+- C++ CMake tools for Windows (minimum required CMake version is 3.14)
 
 For the scanner/parser generation, you need to install **Flex 2.6 or higher** and **Bison 3.7 or higher**. You can download [WinFlexBison from GitHub](https://github.com/lexxmark/winflexbison). Make sure that the executables **win_flex.exe** and **win_bison.exe** are accessable through the Windows PATH variable.
 
