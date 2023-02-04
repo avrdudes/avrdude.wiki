@@ -8,6 +8,7 @@ Depending on your requirements, the following prerequisites are needed:
 * libusb 0.1 or 1.0 (or compatible), including header files
 * libftdi or libftdi1 (for direct access to FTDI devices)
 * libhidapi or libhid (for access to recent Atmel/Microchip dongles)
+* CMake version 3.14 or later
 
 ## Configuration Options
 
