@@ -7,7 +7,7 @@ The following things are needed to build AVRDUDE on MacOS:
 * A C compiler; either full XCode, or the XCode Command Line tools
 * cmake, hidapi, libftdi1, libusb, libelf
 
-Minimum required version for CMake is 3.14. Early version do not work with `-B` and `build.sh` will not work.
+Minimum required version for CMake is 3.14.
 
 The following two build systems are supported.
 
