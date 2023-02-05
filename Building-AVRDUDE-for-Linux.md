@@ -1,10 +1,12 @@
 ## Prerequisites
 
-To build AVRDUDE for Linux, you need to install the following packages. Minimum required version for CMake is 3.14. Early version do not work with `-B` and `build.sh` will not work. 
+To build AVRDUDE for Linux, you need to install the following packages. 
 
 ```console
 gcc g++ git cmake flex bison libelf libusb libhidapi libftdi1 readline
 ```
+
+Minimum required version for CMake is 3.14.
 
 > Note that you may need to adapt the code depending on the different Linux distribution you are using.
 
