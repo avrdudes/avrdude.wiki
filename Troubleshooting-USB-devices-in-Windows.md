@@ -36,7 +36,8 @@ Note: You should only use this procedure if your device vendor does not provide 
 
 The driver for your device is now installed. Under **Universal Serial Bus devices** you should see an entry with your USB device.
 
-Reference from Microsoft about WinUSB driver installation.
+## Reference from Microsoft about WinUSB driver installation #
+The following link is a good reference from Microsoft about WinUSB driver installation.
 
 https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/winusb-installation#installing-winusb-by-specifying--the-system-provided-device-class
 
