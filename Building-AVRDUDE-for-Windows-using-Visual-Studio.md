@@ -24,7 +24,7 @@ To build AVRDUDE for Windows, run the following commands inside a **Developer Co
 git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 cmake -D USE_EXTERNAL_LIBS=1 -B build_msvc
-cmake --build build_msvc
+cmake --build build_msvc --config RelWithDebInfo
 ```
 
 To build AVRDUDE for Windows using Visual Studio, do the following:
