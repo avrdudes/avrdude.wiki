@@ -19,3 +19,28 @@ echo "dump eeprom 0 0x10" | .\avrdude_pr1121v1 -c arduino -P COM4 -b 115200 -t
 * https://github.com/avrdudes/avrdude/issues/788
 
 Please refer to the above issue for different ways to apply the 1200bps touch for the Arduino Nano Every for different OS.
+
+4) How to write write all or some ELF sections at once?
+* https://github.com/avrdudes/avrdude/issues/1354
+
+Please refer to the above issue for the ways to write all ELF sections at once.
+Step 1: to check the unique memory sections.
+
+```
+avrdude `avrdude -pATmega328p/At | grep ^.ptmm.A | cut -f3 | uniq | sed "s/.*/-U &:w:blink.elf:a/"`
+```
+Or
+```
+$ avrdude -pm32u4/ot|grep write|cut -f3|uniq
+eeprom
+flash
+lfuse
+hfuse
+efuse
+lock
+```
+
+Step 2: to write the avrdude command based on the output of Step 1.
+```
+avrdude -v -pm32u4 -cusbasp -U{eeprom,flash,{l,h,e}fuse,lock}:w:"$1":e "${@:2}"
+```
