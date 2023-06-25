@@ -44,3 +44,8 @@ Step 2: to write the avrdude command based on the output of Step 1.
 ```
 avrdude -v -pm32u4 -cusbasp -U{eeprom,flash,{l,h,e}fuse,lock}:w:"$1":e "${@:2}"
 ```
+
+5) Flashing boards like Arduino Leonardo can be tricky
+
+Please refer to the following discussion for the tips under different OS.
+* https://github.com/avrdudes/avrdude/discussions/1443
