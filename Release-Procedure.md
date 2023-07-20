@@ -9,13 +9,13 @@
   cd src
   ./bootstrap
   ./configure --enable-doc # also prepare for docs
-  # doesn't run with -k; doc build asks for libavrdude.a :-]
+  # doesn't run with -k; doc build asks for libavrdude.a :-] (Note: no need -k under Linux)
   make -k distcheck
   result: avrdude-<version>.tar.gz
 
 * build docs
   cd [src/]doc
-  make -k
+  make -k (Note: no need -k under Linux)
   result: avrdude.pdf, avrdude-html/
   keep them somewhere
 
