@@ -1,59 +1,76 @@
-<pre>
-* update version info:
-  src/configure.ac
-  CMakeLists.txt
-  NEWS: "changes since <oldvers>" => "changes in <newvers>"
-  git commit -a
+<h1>1. Prepare the release</h1>
 
-* check autotools build:
-  cd src
-  ./bootstrap
-  ./configure --enable-doc # also prepare for docs
-  # doesn't run with -k; doc build asks for libavrdude.a :-] (Note: no need -k under Linux)
-  make -k distcheck
-  result: avrdude-<version>.tar.gz
+<h2>Update version info</h2>
 
-* build docs
-  cd [src/]doc
-  make -k (Note: no need -k under Linux)
-  result: avrdude.pdf, avrdude-html/
-  keep them somewhere
+*  `src/configure.ac` – for autotools, remove and date tag
+*  `CMakeLists.txt` – for CMake
+*  `NEWS` – "changes since <oldvers>" => "changes in <newvers>"
+*  `git commit -a`
 
-* run CMake build
-  cd ../..
-  ./build.sh
-  this is already tested by CI anyway
+<h2>Check autotools build</h2>
 
-* git tag v<newvers>
-  git push --tags
+* `cd src`
+* `./bootstrap`
+* `./configure --enable-doc` – also prepare for docs
+* `make distcheck` – on *BSD, use GNU make (or run `make -k`)
+* result: `avrdude-`_version_`.tar.gz`
 
-  CI should prepare Github release now
+<h2>Build docs</h2>
 
-* update version info:
-  src/configure.ac (add date tag after release name)
-  NEWS: add template lines for "changes since <newvers>"
-  git commit -a
-  git push
+*  `cd [src/]doc`
+*  `make` – on *BSD, use GNU make
+*  result: `avrdude.pdf`, `avrdude-html/`
+*  keep them somewhere for later
 
-* update docs:
-  git checkout onlinedocs
-  mkdir docs/<newrelease>
-  cd docs/<newrelease>
-  cp ../../src/doc/avrdude-html/* .
-  cp ../../src/doc/avrdude.pdf .
-  cd ..
-  $EDITOR index.html
-  add links to new <newvers>/avrdude.html and <newvers>/avrdude.pdf
-  git add <newvers>
-  git add index.html
-  git commit
-  git push
+<h2>run CMake build</h2>
 
-  cd ..
-  git checkout main
+*  `cd ../..`
+*  `./build.sh`
+*  this is already tested by CI anyway
 
-* download source tarballs from Github release area
-  verify they are correct (unpack, and compare against local tree ...)
-  gpg --sign --detach for the .zip and .tar.gz
-  include GPG signatures in release assets
-</pre>
+<h1>2. Do the release</h2>
+
+If all went well so far:
+
+<h2>Tag and push it</h2>
+
+* `git tag v`_newvers_ – always start with a lowercase letter `v`, followed by major number dot minor number
+* `git push --tags`
+* CI should prepare Github release now, and publish it
+
+<h1>3. Post-release actions</h1>
+
+<h2>Update version info for post-release</h2>
+
+* `src/configure.ac` (add date tag after release name)
+* `NEWS`: add template lines for "changes since <newvers>"
+* `git commit -a`
+* `git push`
+
+<h2>Update docs</h2>
+
+Official documentation is located on Github pages, and automatically updated
+there from a branch named `onlinedocs`.
+
+
+* `git checkout onlinedocs`
+* `mkdir docs/`_newrelease_ – no `v` here, just major dot minor number
+* `cd docs/`_newrelease_
+* `cp ../../src/doc/avrdude-html/* .` – the docs previously built
+* `cp ../../src/doc/avrdude.pdf .`
+* `cd ..`
+* `$EDITOR index.html`
+* add links to new _newvers_`/avrdude.html` and _newvers_`/avrdude.pdf`
+* `git add` _newvers_
+* `git add index.html`
+* `git commit`
+* `git push`
+* `cd ..`
+* `git checkout main` – just don't forget to switch away from the docs branch
+
+<h2>Verify and sign the release archives</h2>
+
+* download source archives (`.tar.gz` and `.zip`) from Github release area
+* verify they are correct (unpack, and compare against local tree ...)
+* `gpg --sign --detach` for both archives
+* include GPG signatures in release assets
