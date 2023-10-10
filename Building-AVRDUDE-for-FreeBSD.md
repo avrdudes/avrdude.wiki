@@ -5,7 +5,7 @@ On FreeBSD, you can normally install AVRDUDE through the ports subsystem, as `de
 To build AVRDUDE yourself for FreeBSD, you need to install the following packages:
 
 ```console
-pkg install cmake libftdi hidapi readline
+pkg install cmake libftdi hidapi readline libserialport
 ```
 
 Minimum required version for CMake is 3.14.
