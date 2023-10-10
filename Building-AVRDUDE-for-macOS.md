@@ -5,7 +5,7 @@ On macOS, you can normally install AVRDUDE through MacPorts (`port install avrdu
 The following things are needed to build AVRDUDE on MacOS:
 
 * A C compiler; either full XCode, or the XCode Command Line tools
-* cmake, hidapi, libftdi1, libusb, libelf
+* cmake, hidapi, libftdi1, libusb, libelf, libserialport (not available with MacPorts, so you have to build from source)
 
 Minimum required version for CMake is 3.14.
 
@@ -28,7 +28,7 @@ cd avrdude
 To build AVRDUDE for macOS using Homebrew for macOS Intel or macOS Apple Silicon, run the following commands:
 
 ```console
-brew install cmake hidapi libftdi libusb libelf
+brew install cmake hidapi libftdi libusb libelf libserialport
 git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 ./build.sh
