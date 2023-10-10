@@ -21,6 +21,8 @@ To build AVRDUDE in Cygwin, you need the following packages installed:
 - libftdi1-devel
 - libreadline-devel
 
+Note: there is no libserialport-devel package for Cygwin. If you need the support you have to build from source.
+
 Minimum required version for CMake is 3.14.
 
 ## Build Instructions
