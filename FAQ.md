@@ -55,4 +55,5 @@ PR #1507 will address this issue.
 
 ## 6) New version 3.8 drivers for CH340 under Windows may cause troubles, please downgrade to version 3.5
 
+Please refer to the following issue. It has the driver attached as well.
 * https://github.com/avrdudes/avrdude/issues/1328
