@@ -31,13 +31,13 @@ To summarize:
 | Library       | libusb-0.1 API | libusb-1.0 API | winusb.sys | libusb0.sys | libusbK.sys | header | library |
 |---------------|----------------|----------------|------------|-------------|-------------|--------|---------|
 | libusb-win32 (1) | x | - | - | x | x | lusb0_usb.h | libusb0.lib |
-| libusb (2)    | - | x | x | - | x | libusb.h | libusb-1.0.lib |
-| libusb-compat | x | - | x | - | x | usb.h | libusb0.lib |
+| libusb (2)    | - | x | x | x | x | libusb.h | libusb-1.0.lib |
+| libusb-compat (2) | x | - | x | x | x | usb.h | libusb0.lib |
 | libusbK       | - | - | x | x | x | libusbk.h | libusbK.lib |
 | [avrdude-libusb](https://github.com/avrdudes/libusb) (3)    | x | - | x | x | x | lusb0_usb.h | libusb.lib |
 
 1) Can be enabled via CMake option `USE_LIBUSBWIN32`, this is not recommended.
-2) Used for Cygwin/MSYS2 builds.
+2) Used for Cygwin/MSYS2 builds. Its support of libusb0.sys may have some issues, especially the older 1.0.24 version.
 3) Used for Visual Studio builds. This is what the official avrdude Windows binary release will use. It also uses [avrdude-libftdi](https://github.com/avrdudes/libftdi) so that you do not need to switch from FTDI vendor driver to WinUSB, which is a great advantage to the avrdude user under Windows.
 
 ## Assessment
