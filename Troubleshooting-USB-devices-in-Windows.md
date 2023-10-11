@@ -2,9 +2,7 @@ If you have trouble connecting to your USB-based programmers on Windows, the pro
 
 Starting with **AVRDUDE v7.0**, the USB support has been much improved on Windows. With the help of our customized libraries, our **MSVC AVRDUDE v7.0** builds support both the native **WinUSB** driver that is shipped with Window, and also the legacy driver **libusb0.sys**. For HID devices, the Windows build-in HID class driver is supported. For FTDI devices, the plug-and-play drivers provided by FTDI are supported.
 
-Note that the stock libraries, such as **libusb-1.0**, **libusb-win32**, or **libftdi** as used by the **MSYS2** or **Cygwin** builds, do not support the entire functionality listed above. If you have trouble connecting to your USB devices, make sure you use our [MSVC Windows release builds](https://github.com/avrdudes/avrdude/releases).
-
-If you have previously installed the libusb0 driver libusb0.sys, for instance via the **Zadig driver installation tool**, you should remove this driver from your system and use WinUSB or the plug-and-play driver instead. Any procedure found on the Internet that instructs you to install **libusb0.sys**, or use the **Zadig driver installation tool**, is outdated and should no longer be used.
+Note that the stock libraries, such as **libusb-1.0**, **libusb-win32**, or **libftdi** as used by the **MSYS2** or **Cygwin** builds, may require the use of  **Zadig driver installation tool** to switch the driver (eg: from FTDI vendor driver to WinUSB or libusb0.sys). If you have trouble connecting to your USB devices, make sure you use our [MSVC Windows release builds](https://github.com/avrdudes/avrdude/releases).
 
 ## View the driver installation status of a USB device
 
