@@ -49,3 +49,6 @@ avrdude -v -pm32u4 -cusbasp -U{eeprom,flash,{l,h,e}fuse,lock}:w:"$1":e "${@:2}"
 
 Please refer to the following discussion for the tips under different OS.
 * https://github.com/avrdudes/avrdude/discussions/1443
+
+PR #1507 will address this issue.
+* #1507
