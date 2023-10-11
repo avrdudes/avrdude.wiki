@@ -30,9 +30,9 @@ To summarize:
 
 | Library       | libusb-0.1 API | libusb-1.0 API | winusb.sys | libusb0.sys | libusbK.sys | header | library |
 |---------------|----------------|----------------|------------|-------------|-------------|--------|---------|
-| libusb-win32 (1) | x | - | - | x | x | lusb0_usb.h | libusb0.lib |
+| libusb-win32 (1) | x | - | - | x | x | lusb0_usb.h | libusb.lib |
 | libusb (2)    | - | x | x | x | x | libusb.h | libusb-1.0.lib |
-| libusb-compat (2) | x | - | x | x | x | usb.h | libusb0.lib |
+| libusb-compat (2) | x | - | x | x | x | usb.h | libusb.lib |
 | libusbK       | - | - | x | x | x | libusbk.h | libusbK.lib |
 | [avrdude-libusb](https://github.com/avrdudes/libusb) (3)    | x | - | x | x | x | lusb0_usb.h | libusb.lib |
 
