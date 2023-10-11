@@ -19,7 +19,7 @@ On Windows, the situation is a little more complicated:
 - There is a Windows only project called **[libusb-win32](https://sourceforge.net/projects/libusb-win32/)**, which provides a Windows library for the **libusb-0.1** API. The USB kernel-mode driver **libusb0.sys** is also part of this project. The library supports the **libusb0.sys** driver and **libusbk.sys**.
 - There is a Windows only project called **[libusbK](https://sourceforge.net/projects/libusbk/)**, which provides a library for its own **libusbK** API. The USB kernel-mode driver **libusbK.sys** is also part of this project. The library supports the **libusb0.sys**, **libusbK.sys**, and **WinUSB** driver. **libusbK** API is not widely used as it is a Windows only API.
 - There is a cross-platform project called **[libusb](https://github.com/libusb/libusb)**, which supports the **libusb-1.0** API. The **libusb-0.1** API is supported via the library **[libusb-compat-0.1](https://github.com/libusb/libusb-compat-0.1)**. The support for **libusb0.sys** has quite some issues and the project does not recommend to use with **libusb0.sys**. However, it does support the driver **libusbK.sys**, as well as the **WinUSB** driver.
-- Both the **libusb0.sys** driver (1.2.6.0 from 17JAN2012) and the **libusbK.sys** driver (3.0.7.0 from 27APR2014) receive little maintenance. Due to the need for an EV Code Signing certificate, it is unlikely that we will see much community driven support for either libusb0.sys or libusbK.sys.
+- The **libusbK.sys** driver (3.0.7.0 from 27APR2014) receive little maintenance. Due to the need for an EV Code Signing certificate, it is unlikely that we will see much community driven support for libusbK.sys.
 - The Windows SDK ships with a header file called **usb.h**, which conflicts with the **libusb-0.1** header with the same name. On Windows, the libusb-0.1 header file is typically renamed to **lusb0_usb.h**.
 - Some vendors, including Atmel/Microchip, provide proper driver installation packages for their USB devices, which make use of the **WinUSB** driver.
 - Some vendors provide driver installation packages, which make use of the **libusb-win32** API and the kernel-mode driver **libusb0.sys**.
@@ -44,7 +44,7 @@ To summarize:
 
 - For AVRDUDE, we have USB devices that use both **WinUSB** and **libusb0.sys**.
 - There is no one-fits-all library that supports the required libusb APIs and both **libusb0.sys** and **WinUSB** drivers: **libusb-win32** supports **libusb0.sys** only, and **libusb** supports **WinUSB** and **libusbK.sys** only.
-- Requiring users to swap the vendor supplied driver to libusb0.sys is a no-go. Forcing a non-standard driver upon a device would require users to swap drivers back and forth depending on the tools used.
+- Requiring users to swap the vendor supplied driver to libusb0.sys is not desired. Forcing a non-standard driver upon a device would require users to swap drivers back and forth depending on the tools used.
 - The library **libusb-win32** should no longer be used, because it does not support WinUSB. If your USB devices uses the WinUSB driver, you should use the **[libusb library](https://github.com/libusb/libusb)**. If your USB devices use the Windows HID class driver, you should use **[libhidapi library](https://github.com/libusb/hidapi)**.
 - As **libusb0.sys** is not well supported, it should no longer be used whenever possible. Instead, the Windows build-in driver **WinUSB** should be used.
 
