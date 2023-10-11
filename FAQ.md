@@ -51,4 +51,8 @@ Please refer to the following discussion for the tips under different OS.
 * https://github.com/avrdudes/avrdude/discussions/1443
 
 PR #1507 will address this issue.
-* #1507
+* https://github.com/avrdudes/avrdude/pull/1507
+
+## 6) New version 3.8 drivers for CH340 under Windows may cause troubles, please downgrade to version 3.5
+
+* https://github.com/avrdudes/avrdude/issues/1328
