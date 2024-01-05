@@ -14,6 +14,11 @@
 * Sometimes it also helps us if you post the hex file used (if you are okay to share the hex file)
 * What you would have expected to happen
 
+## I do not want to build from source, where can I get the binaries for git main?
+
+Latest binary snapshots are linked here, for Linux, macOS and Windows.
+https://github.com/avrdudes/avrdude/wiki/Getting-Nightly-Builds-for-AVRDUDE
+
 ## How to read the fuse settings with avrdude 7.0 and later?
 * https://github.com/avrdudes/avrdude/issues/965
 
