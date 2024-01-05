@@ -29,13 +29,6 @@ You can use piping.
 echo "dump eeprom 0 0x10" | .\avrdude_pr1121v1 -c arduino -P COM4 -b 115200 -t
 ```
 
-## How to use avrdude for Arduino Nano Every
-* https://github.com/avrdudes/avrdude/issues/788
-
-Please refer to the above issue for different ways to apply the 1200bps touch for the Arduino Nano Every for different OS.
-
-Update: avrdude 7.3 release will introduce the `-r` option so that this issue is considered to be resolved.
-
 ## How to write write all or some ELF sections at once?
 * https://github.com/avrdudes/avrdude/issues/1354
 
@@ -66,7 +59,7 @@ avrdude -v -pm32u4 -cusbasp -U{eeprom,flash,{l,h,e}fuse,lock}:w:"$1":e "${@:2}"
 Please refer to the following discussion for the tips under different OS.
 * https://github.com/avrdudes/avrdude/discussions/1443
 
-PR #1507 will address this issue.
+PR #1507 has been merged to address this issue. It will be included in avrdude 7.3 release.
 * https://github.com/avrdudes/avrdude/pull/1507
 
 ## New version 3.8 drivers for CH340 under Windows may cause troubles, please downgrade to version 3.5
