@@ -24,5 +24,5 @@ Here you can find the latest development builds of AVRDUDE for various operating
 
 ### Linux, macOS and Windows (static linking to dependancies)
 
-- [dist.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/disk.zip) (recommended for most users for Linux and macOS)
+- [dist.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist.zip) (recommended for most users for Linux and macOS)
 
