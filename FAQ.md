@@ -29,10 +29,12 @@ You can use piping.
 echo "dump eeprom 0 0x10" | .\avrdude_pr1121v1 -c arduino -P COM4 -b 115200 -t
 ```
 
-## 3) How to use avrdude for Arduino Nano Every
+## How to use avrdude for Arduino Nano Every
 * https://github.com/avrdudes/avrdude/issues/788
 
 Please refer to the above issue for different ways to apply the 1200bps touch for the Arduino Nano Every for different OS.
+
+Update: avrdude 7.3 release will introduce the `-r` option so that this issue is considered to be resolved.
 
 ## How to write write all or some ELF sections at once?
 * https://github.com/avrdudes/avrdude/issues/1354
