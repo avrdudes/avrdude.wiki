@@ -37,11 +37,11 @@ Known limitation of the above MSYS2 mingw build
 
 ### Linux, macOS and Windows (static linking to dependancies)
 
-Using the Arduino avrdude-packing project to be compatible with many Linux distros and macOS versions. 
+Using the [Arduino avrdude-packing CI script](https://github.com/avrdudes/avrdude/blob/main/.github/workflows/arduino_packing.yml) to be compatible with many Linux distros and macOS versions. 
 
 - [dist.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist.zip) (recommended for most users for Linux and macOS, as well as for Arduino distros under Windows)
 
 Known limitation for the above build
-* no libserialport support as of now
-* You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eg: ft232h, ft2232h, arduino-ft232r)
+* https://github.com/arduino/crossbuild/issues/13 (no libserialport support as of now)
+* You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eg: ft232h, ft2232h, arduino-ft232r) under Windows
 * https://github.com/avrdudes/avrdude/issues/1271 (timeout may be more likely to happen for urclock in terminal mode)
