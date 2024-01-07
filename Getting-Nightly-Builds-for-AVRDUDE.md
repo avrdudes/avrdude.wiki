@@ -10,18 +10,18 @@ Using VS2022 toolchain
 - [avrdude-msvc-arm64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-arm64.zip)
 
 Known limitation for the above build
-* https://github.com/avrdudes/avrdude/issues/1552
-* https://github.com/avrdudes/avrdude/issues/1253
-* https://github.com/avrdudes/avrdude/issues/968
-* https://github.com/avrdudes/avrdude/discussions/1440
+* https://github.com/avrdudes/avrdude/issues/1552 (no libserialport support)
+* https://github.com/avrdudes/avrdude/issues/1253 (slow speed when using arduino-ft232r or similar programmer)
+* https://github.com/avrdudes/avrdude/issues/968 (not working with USB Composite Device programer like USBASP with the FW from https://github.com/dioannidis/usbasp)
+* https://github.com/avrdudes/avrdude/discussions/1440 (no support of CH341A)
 
 Using MSYS2 mingw32/mingw64 toolchain
 - [avrdude-mingw-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-x86_64.zip) (recommended for most users if the msvc x64 version does not work well for you)
 - [avrdude-mingw-i686.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-i686.zip)
 
 Known limitation of the above build
-* You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eh: FT232H, FT2232H)
-* https://github.com/avrdudes/avrdude/issues/1271 (timeout may be more likely to happen for -c urclock in terminal mode)
+* You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eg: ft232h, ft2232h, arduino-ft232r)
+* https://github.com/avrdudes/avrdude/issues/1271 (timeout may be more likely to happen for urclock in terminal mode)
 
 ### Linux (dynamic linking to dependancies)
 
@@ -40,3 +40,7 @@ Using the Arduino avrdude-packing project to be compatible with many Linux distr
 
 - [dist.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist.zip) (recommended for most users for Linux and macOS, as well as for Arduino distros under Windows)
 
+Known limitation for the above build
+* no libserialport support as of now
+* You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eg: ft232h, ft2232h, arduino-ft232r)
+* https://github.com/avrdudes/avrdude/issues/1271 (timeout may be more likely to happen for urclock in terminal mode)
