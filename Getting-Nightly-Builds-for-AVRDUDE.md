@@ -5,7 +5,7 @@ Here you can find the latest development builds of AVRDUDE for various operating
 
 ### Windows (static linking to dependancies)
 1) Using VS2022 MSVC toolchain
-- [avrdude-msvc-x64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x64.zip) (recommended for most users)
+- [avrdude-msvc-x64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x64.zip) (recommended for most users of Windows)
 - [avrdude-msvc-x86.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x86.zip)
 - [avrdude-msvc-arm64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-arm64.zip)
 
@@ -24,14 +24,14 @@ Known limitation of the above MSYS2 mingw build
 * https://github.com/avrdudes/avrdude/issues/1271 (timeout may be more likely to happen for urclock in terminal mode)
 * https://github.com/avrdudes/avrdude/issues/1594 (not working with SNAP and PICKit 4 under Windows 7)
 
-### Linux (dynamic linking to dependancies)
+### Linux (dynamic linking to dependancies) -- please do not use this build in general as it may only works for later version of Ubuntu.
 
 - [avrdude-linux-i686.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-linux-i686.zip)
 - [avrdude-linux-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-linux-x86_64.zip)
 - [avrdude-linux-armhf.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-linux-armhf.zip)
 - [avrdude-linux-aarch64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-linux-aarch64.zip)
 
-### macOS (dynamic linking to dependancies)
+### macOS (dynamic linking to dependancies) -- please do not use this build in general as it may only works for later version of macOS.
 
 - [avrdude-macos-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-macos-x86_64.zip)
 
@@ -39,7 +39,7 @@ Known limitation of the above MSYS2 mingw build
 
 Using the [Arduino avrdude-packing CI script](https://github.com/avrdudes/avrdude/blob/main/.github/workflows/arduino_packing.yml) to be compatible with many Linux distros and macOS versions. 
 
-- [dist.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist.zip) (recommended for most users for Linux and macOS, as well as for Arduino distros under Windows)
+- [dist.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist.zip) (recommended for most users of Linux and macOS, as well as for Arduino distros under Windows)
 
 Known limitation for the above build
 * https://github.com/arduino/crossbuild/issues/13 (no libserialport support as of now)
