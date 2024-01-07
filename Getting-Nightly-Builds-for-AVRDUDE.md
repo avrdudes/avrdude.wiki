@@ -4,24 +4,25 @@ Here you can find the latest development builds of AVRDUDE for various operating
 > If you want to download AVRDUDE, you should use the [AVRDUDE Releases](https://github.com/avrdudes/avrdude/releases) instead.
 
 ### Windows (static linking to dependancies)
-Using VS2022 toolchain
+1) Using VS2022 MSVC toolchain
 - [avrdude-msvc-x64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x64.zip) (recommended for most users)
 - [avrdude-msvc-x86.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x86.zip)
 - [avrdude-msvc-arm64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-arm64.zip)
 
-Known limitation for the above build
+Known limitation for the above MSVC build
 * https://github.com/avrdudes/avrdude/issues/1552 (no libserialport support)
 * https://github.com/avrdudes/avrdude/issues/1253 (slow speed when using arduino-ft232r or similar programmer)
 * https://github.com/avrdudes/avrdude/issues/968 (not working with USB Composite Device programer like USBASP with the FW from https://github.com/dioannidis/usbasp)
 * https://github.com/avrdudes/avrdude/discussions/1440 (no support of CH341A)
 
-Using MSYS2 mingw32/mingw64 toolchain
+2) Using MSYS2 mingw toolchain
 - [avrdude-mingw-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-x86_64.zip) (recommended for most users if the msvc x64 version does not work well for you)
 - [avrdude-mingw-i686.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-i686.zip)
 
-Known limitation of the above build
+Known limitation of the above MSYS2 mingw build
 * You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eg: ft232h, ft2232h, arduino-ft232r)
 * https://github.com/avrdudes/avrdude/issues/1271 (timeout may be more likely to happen for urclock in terminal mode)
+* https://github.com/avrdudes/avrdude/issues/1594 (not working with SNAP and PICKit 4 under Windows 7)
 
 ### Linux (dynamic linking to dependancies)
 
