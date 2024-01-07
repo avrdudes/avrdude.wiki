@@ -16,7 +16,7 @@ Known limitation for the above MSVC build
 * https://github.com/avrdudes/avrdude/discussions/1440 (no support of CH341A)
 
 2) Using MSYS2 mingw toolchain
-- [avrdude-mingw-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-x86_64.zip) (recommended for most users if the msvc x64 version does not work well for you)
+- [avrdude-mingw-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-x86_64.zip) (recommended for Windows users if the msvc x64 version does not work well for you under Windows)
 - [avrdude-mingw-i686.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-i686.zip)
 
 Known limitation of the above MSYS2 mingw build
