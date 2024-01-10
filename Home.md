@@ -13,7 +13,7 @@
 - [Troubleshooting USB devices in Windows](Troubleshooting-USB-devices-in-Windows)
 - [Creating AVRDUDE crash dumps on Windows](Creating-AVRDUDE-crash-dumps-on-Windows)
 
-### For Developers
+### For Developers and Testers
 
 - [Getting Nightly Builds for AVRDUDE](Getting-Nightly-Builds-for-AVRDUDE)
 - [General Build Instructions](General-Build-Instructions)
