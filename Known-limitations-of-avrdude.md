@@ -1,7 +1,7 @@
 
 # Known issues for programmers.
 
-1. CH340:
+1. CH341A:
 Not working with MSVC build: https://github.com/avrdudes/avrdude/discussions/1441
 Not working with lower speed AVRs: https://github.com/avrdudes/avrdude/discussions/1440
 
