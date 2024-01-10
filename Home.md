@@ -23,3 +23,7 @@
 - [Building AVRDUDE for Windows using MSYS2](Building-AVRDUDE-for-Windows-using-MSYS2)
 - [Building AVRDUDE for Windows using Cygwin](Building-AVRDUDE-for-Windows-using-Cygwin)
 - [The story on libusb for Windows](The-story-on-libusb-for-Windows)
+
+### For project admins
+
+- [Release procedure](https://github.com/avrdudes/avrdude/wiki/Release-Procedure)
