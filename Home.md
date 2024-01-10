@@ -6,6 +6,7 @@
 
 - Having problems? [Browse the existing issues](https://github.com/avrdudes/avrdude/issues) or [Submit a new issue](https://github.com/avrdudes/avrdude/issues/new) using [the guideline on reporting issues](https://github.com/avrdudes/avrdude/wiki/FAQ#how-to-report-an-issue-to-avrdude-project).
 - [Known limitations of avrdude](https://github.com/avrdudes/avrdude/wiki/Known-limitations-of-avrdude)
+- [FAQ](https://github.com/avrdudes/avrdude/wiki/FAQ)
 
 ### Windows Specific Help
 
