@@ -42,7 +42,7 @@ In case you still prefer to use GNU Readline, you can follow the instructions be
 
 [Homebrew](https://brew.sh/):
 ```console
-brew install cmake hidapi libftdi libusb libelf readline
+brew install cmake hidapi libftdi libusb libelf readline libserialport
 git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 (for macOS Intel)
@@ -55,7 +55,7 @@ cmake --build build_darwin
 
 [MacPorts](https://www.macports.org):
 ```console
-port install cmake hidapi libftdi1 libusb libelf readline
+port install cmake hidapi libftdi1 libusb libelf readline libserialport
 git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 cmake -D CMAKE_C_FLAGS=-I/opt/local/include -D CMAKE_EXE_LINKER_FLAGS=-L/opt/local/lib -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_darwin
