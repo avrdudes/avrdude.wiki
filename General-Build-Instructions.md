@@ -55,3 +55,9 @@ DISABLED   linuxspi
 ```
 
 Make sure all the features you are interested in have been found.
+
+## Alternative configure and build option using build.sh (not working for MSVC build)
+
+```console
+./build.sh
+```
