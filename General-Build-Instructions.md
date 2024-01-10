@@ -30,7 +30,11 @@ cmake -D CMAKE_BUILD_TYPE=Release -D HAVE_LINUXGPIO=ON -B build_linux
 
 ## Building
 
-All source code is located in the `src/` subdirectory. Thus all instructions are relative to that directory.
+### Example
+
+```console
+cmake --build build_linux
+```
 
 At the end of the CMake configuration, a configuration summary is issued, like this:
 
