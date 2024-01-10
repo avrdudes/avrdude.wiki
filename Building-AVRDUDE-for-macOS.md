@@ -23,7 +23,7 @@ port install cmake hidapi libftdi1 libusb libelf libserialport
 git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 ./build.sh
-...
+```
 
 To build AVRDUDE for macOS using Homebrew for macOS Intel or macOS Apple Silicon, run the following commands:
 
