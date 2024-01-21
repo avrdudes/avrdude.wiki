@@ -47,21 +47,21 @@ https://github.com/avrdudes/avrdude/issues/1379
 1) usually OS up to 5 years old should work fine even though you may need to upgrade certain dependancies (build tools and libraries) in order to build from the source codes, 
 2) OS up to 10 years old may still work fine but you may need to upgrade the dependancies involved in order to build from source codes. 
 
-**Windows:** Windows 7 onwards (take note Microsoft does not support Windows 7/8/8.1 now). Windows 7 was released in 2009.
+**Windows:** Windows 7 onwards (take note Microsoft does not support Windows 7/8/8.1 as of Jan 2024). Windows 7 was released in 2009.
 
 **Linux:** Ubuntu 16.04 and later (older version may still work)
 * https://github.com/avrdudes/avrdude/discussions/1433
 
-You may need pretty recent libgpiod if you want to get Linux GPIO to work with git main.
+You may need pretty recent version of libgpiod if you want to get Linux GPIO to work with git main.
 * https://github.com/avrdudes/avrdude/issues/1446
 
-**macOS**: Mac OS X Snow Leopard (10.6) i386/x64 (not so sure about PPC) and later
+**macOS**: Mac OS X Snow Leopard (10.6) i386/x64 (not so sure about PPC) and later.
 https://ports.macports.org/port/avrdude/details/
 
-**FreeBSD**: FreeBSD 8 and later with proper libusb support (to be confirmed)
+**FreeBSD**: FreeBSD 8 and later with proper libusb support.
 
-**OpenBSD**: ? HIDAPI based programmer will not work
+**OpenBSD**: HIDAPI based programmer will not work (not officially supported by avrdude project)
 
-**NetBSD**: ? HIDAPI based programmer will not work
+**NetBSD**: HIDAPI based programmer will not work (not officially supported by avrdude project)
 
-**Solaris**: ? HIDAPI based programmer will not work
+**Solaris**: HIDAPI based programmer will not work (not officially supported by avrdude project)
