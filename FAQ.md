@@ -10,6 +10,8 @@
 * How connected/rigged up
 * AVRDUDE binary used and the command line options
 * Output of the command
+* If you are using an old version like avrdude 6.3, please use the latest release version to see if it makes any difference.
+* You may be requested to try out git main as well.
 * Sometimes it also helps us if you upload a file with the `-vv` or `-vvvv` output
 * Sometimes it also helps us if you post the hex file used (if you are okay to share the hex file)
 * What you would have expected to happen
