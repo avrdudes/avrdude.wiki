@@ -56,17 +56,21 @@ https://github.com/avrdudes/avrdude/issues/1379
 You may need pretty recent version of libgpiod if you want to get Linux GPIO to work with git main.
 * https://github.com/avrdudes/avrdude/issues/1446
 
-**macOS**: Mac OS X Snow Leopard (10.6) i386/x64 (not so sure about PPC) and later.
+**macOS**: Mac OS X Snow Leopard (10.6) i386/x64 (not so sure about PPC) and later, macOS on x64 and Apple Silicon. Take note Apple only support macOS 12/13/14 now.
 https://ports.macports.org/port/avrdude/details/
 
-**FreeBSD**: FreeBSD 8 and later with proper libusb support.
+**FreeBSD**: Take note FreeBSD project only suppors Release 13.2/14.0 now.
+https://www.freebsd.org/releases/
 
 **DragonFly BSD** 
 
 **Haiku**
 
-**OpenBSD**: HIDAPI based programmer will not work
+**OpenBSD**: HIDAPI based programmer will not work. Take note OpenBSD project only supports most recent releases.
+https://endoflife.date/openbsd
 
-**NetBSD**: HIDAPI based programmer will not work
+**NetBSD**: HIDAPI based programmer will not work. Take note NetBSD project now only supports 8.x and 9.x releases.
+https://www.netbsd.org/releases/formal.html
 
-**Solaris**: HIDAPI based programmer will not work
+**Solaris**: HIDAPI based programmer will not work.
+
