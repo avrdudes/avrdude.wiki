@@ -48,6 +48,8 @@ https://github.com/avrdudes/avrdude/issues/1379
 
 2) OS up to 10 years old may still work fine but you may need to upgrade the dependancies involved in order to build from source codes. 
 
+3) Certain feature of avrdude may not work if the underlying library used are not supported in the OS (eg: hidapi, libserialport, libusb, libftdi GNU Readline or libedit).
+
 **Windows:** Windows 7 onwards (take note Microsoft does not support Windows 7/8/8.1 as of Jan 2024). Windows 7 was released in 2009.
 
 **Linux:** Ubuntu 16.04 and later (older version may still work)
