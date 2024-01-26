@@ -42,9 +42,10 @@ https://github.com/avrdudes/avrdude/issues/1379
 
 6) urboot is usually good not to time out in terminal mode, but under Windows there may still timeout issues (Windows limitations).
 
-# OS Support limitations (to be updated) for avrdude 7.0 and above 
+# OS Support limitations for avrdude 7.0 and above 
 
-1) usually OS up to 5 years old should work fine even though you may need to upgrade certain dependancies (build tools and libraries) in order to build from the source codes, 
+1) usually OS up to 5 years old should work fine even though you may need to upgrade certain dependancies (build tools and libraries) in order to build from the source codes.
+
 2) OS up to 10 years old may still work fine but you may need to upgrade the dependancies involved in order to build from source codes. 
 
 **Windows:** Windows 7 onwards (take note Microsoft does not support Windows 7/8/8.1 as of Jan 2024). Windows 7 was released in 2009.
@@ -60,8 +61,12 @@ https://ports.macports.org/port/avrdude/details/
 
 **FreeBSD**: FreeBSD 8 and later with proper libusb support.
 
-**OpenBSD**: HIDAPI based programmer will not work (not officially supported by avrdude project)
+**DragonFly BSD** 
 
-**NetBSD**: HIDAPI based programmer will not work (not officially supported by avrdude project)
+**Haiku**
 
-**Solaris**: HIDAPI based programmer will not work (not officially supported by avrdude project)
+**OpenBSD**: HIDAPI based programmer will not work
+
+**NetBSD**: HIDAPI based programmer will not work
+
+**Solaris**: HIDAPI based programmer will not work
