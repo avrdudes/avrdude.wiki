@@ -1,5 +1,13 @@
 # FAQ for avrdude 
 
+## Please refer to the following Wiki page about the known limitations
+
+https://github.com/avrdudes/avrdude/wiki/Known-limitations-of-avrdude
+
+## Please also refer to the avrdude documentation here.
+
+https://avrdudes.github.io/avrdude/
+
 ## How to report an issue to avrdude project?
 
 1) Create a separate issue for each problem
