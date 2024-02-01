@@ -30,6 +30,10 @@ Under Windows if you use D2XX driver (MSVC build), the speed will be quite slow 
 
 * https://github.com/avrdudes/avrdude/discussions/1639
 
+8. Atmel ICE and Power Debugger TPI does not work under macOS.
+
+* https://github.com/avrdudes/avrdude/discussions/1412
+
 # Known issues for bootloaders.
 
 ## General limitation
