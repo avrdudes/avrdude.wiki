@@ -36,6 +36,9 @@ Under Windows if you use D2XX driver (MSVC build), the speed will be quite slow 
 1) Bootloader can not program fuse bits
 
 ## Known limitation of specific bootloaders
+
+Recommendation from avrdude project is to use [urboot bootloader](https://github.com/stefanrueger/urboot) to replace the Optiboot and stk500v2 bootloader for Classic AVR parts. It is well supported by avrdude using `-c urclock`.
+
 1) Arduino version of optiboot for Uno/Nano/etc is very old (4.4) and does not support EEPROM
 * https://github.com/avrdudes/avrdude/issues/1377
 
