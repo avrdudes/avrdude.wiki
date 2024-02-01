@@ -26,6 +26,10 @@ Under Windows if you use D2XX driver (MSVC build), the speed will be quite slow 
 
 6. HIDAPI based programmer will not work under OpenBSD/NetBSD/Solaris as it is not supported on those platforms. If you rebuild your kernel to block the kernel HID driver, they may work under OpenBSD/NetBSD.
 
+7. CH340 based serialupdi programmer does not work under FreeBSD due to the limitation of FreeBSD CH340 driver.
+
+* https://github.com/avrdudes/avrdude/discussions/1639
+
 # Known issues for bootloaders.
 
 ## General limitation
@@ -69,15 +73,14 @@ https://ports.macports.org/port/avrdude/details/
 **FreeBSD**: Take note FreeBSD project only suppors Release 13.2/14.0 now.
 https://www.freebsd.org/releases/
 
-**DragonFly BSD** 
-
-**Haiku**
-
-**OpenBSD**: HIDAPI based programmer will not work. Take note OpenBSD project only supports most recent releases.
+**OpenBSD**: HIDAPI based programmer will not work. Take note OpenBSD project only supports most recent releases. libserialport based features may not work either.
 https://endoflife.date/openbsd
 
-**NetBSD**: HIDAPI based programmer will not work. Take note NetBSD project now only supports 8.x and 9.x releases.
+**NetBSD**: HIDAPI based programmer will not work. Take note NetBSD project now only supports 8.x and 9.x releases. libserialport based features may not work either.
 https://www.netbsd.org/releases/formal.html
 
-**Solaris**: HIDAPI based programmer will not work.
+**Solaris**: HIDAPI based programmer will not work. libserialport based features may not work either. Not really tested by avrdude project, we rely on the users to report issues 
 
+**DragonFly BSD**: not really tested by avrdude project, we rely on the users to report issues 
+
+**Haiku** not really tested by avrdude project, we rely on the users to report issues 
