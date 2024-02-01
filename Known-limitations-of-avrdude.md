@@ -1,4 +1,9 @@
 
+# Known issues for test-avrdude tool
+
+1. Only bash is supported. Please install bash if your OS does not ship with bash by default.
+2. Please specify `-t .` or `-t c:/tmp` if you use MSYS2 bash or git bash under Windows.
+
 # Known issues for programmers.
 
 1. CH341A:
