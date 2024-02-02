@@ -34,6 +34,10 @@ Under Windows if you use D2XX driver (MSVC build), the speed will be quite slow 
 
 * https://github.com/avrdudes/avrdude/discussions/1412
 
+9. AVR-Doper support is broken in avrdude 6.4 and later
+
+* https://github.com/avrdudes/avrdude/issues/1626 (to be addressed)
+
 # Known issues for bootloaders.
 
 ## General limitation
