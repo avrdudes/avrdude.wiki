@@ -92,10 +92,10 @@ https://www.netbsd.org/releases/formal.html
 
 **Solaris**: HIDAPI based programmer will not work. libserialport based features may not work either. Not really tested by avrdude project, we rely on the users to report issues 
 
-**DragonFly BSD**: not supported. DragonFly BSD have avrdude 7.1 DPorts.
+**DragonFly BSD**: not supported. Mainline git and avrdude 7.3 release will not work under DragonFly BSD (PR is welcome to fix the issue). DragonFly BSD have avrdude 7.1 DPorts.
 
 https://github.com/DragonFlyBSD/DPorts/tree/master/devel/avrdude
 
-**Haiku**: not supported. Mainline git does not build under Haiku. Haiku has avrdude 7.0 port.
+**Haiku**: not supported. Mainline git and avrdude 7.3 release will not build under Haiku (PR is welcome to fix the issue). Haiku has avrdude 7.0 port.
 
 https://depot.haiku-os.org/#!/pkg/avrdude/haikuports/haikuports_x86_64/7/0/-/-/2/x86_64?bcguid=bc156-BTPG
