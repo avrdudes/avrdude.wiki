@@ -90,7 +90,7 @@ https://endoflife.date/openbsd
 **NetBSD**: HIDAPI based programmer will not work. Take note NetBSD project now only supports 8.x and 9.x releases. libserialport based features may not work either.
 https://www.netbsd.org/releases/formal.html
 
-**Solaris**: HIDAPI based programmer will not work. libserialport based features may not work either. Not really tested by avrdude project, we rely on the users to report issues 
+**Solaris/Open Solaris based OS**: not supported. HIDAPI based programmer will not work. libserialport based features may not work either.
 
 **DragonFly BSD**: not supported. Mainline git and avrdude 7.3 release will not work under DragonFly BSD (PR is welcome to fix the issue). DragonFly BSD have avrdude 7.1 DPorts.
 
