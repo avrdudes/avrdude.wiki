@@ -17,7 +17,6 @@ Known limitation for the above MSVC build
 
 2) Using MSYS2 mingw toolchain
 - [avrdude-mingw-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-x86_64.zip) (recommended for Windows users if the msvc x64 version does not work well for you under Windows)
-- [avrdude-mingw-i686.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-i686.zip)
 
 Known limitation of the above MSYS2 mingw build
 * You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eg: ft232h, ft2232h, arduino-ft232r)
