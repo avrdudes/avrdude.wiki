@@ -1,4 +1,4 @@
-Note: some of the info here about libusb under Windows may be outdated.
+**Note: some of the info here about libusb under Windows may be outdated. However, there is no intention to change the offical avrdude Windows binary to use the avrdude-libusb and avrdude-libftdi).**
 
 As AVRDUDE was originally written for Unix-like operating systems, the USB support is based on **libusb**. libusb is a library that provides access to generic USB devices, such as USB-based AVR programmers.
 
