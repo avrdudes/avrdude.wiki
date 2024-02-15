@@ -1,3 +1,5 @@
+Note: some of the info here about libusb under Windows may be outdated.
+
 As AVRDUDE was originally written for Unix-like operating systems, the USB support is based on **libusb**. libusb is a library that provides access to generic USB devices, such as USB-based AVR programmers.
 
 The libusb API has two major revisions: There is the old version **libusb-0.1**, and there is the current version **libusb-1.0**. AVRDUDE uses both the libusb-0.1 and the libusb-1.0 API.
@@ -43,7 +45,7 @@ To summarize:
 ## Assessment
 
 - For AVRDUDE, we have USB devices that use both **WinUSB** and **libusb0.sys**.
-- There is no one-fits-all library that supports the required libusb APIs and both **libusb0.sys** and **WinUSB** drivers: **libusb-win32** supports **libusb0.sys** only, and **libusb** supports **WinUSB** and **libusbK.sys** only.
+- There is no one-fits-all library that supports the required libusb APIs and both **libusb0.sys** and **WinUSB** drivers: **libusb-win32** supports **libusb0.sys** and **libusbK** only, and **libusb** supports **WinUSB** and **libusbK.sys** only.
 - Requiring users to swap the vendor supplied driver to libusb0.sys is not desired. Forcing a non-standard driver upon a device would require users to swap drivers back and forth depending on the tools used.
 - The library **libusb-win32** should no longer be used, because it does not support WinUSB. If your USB devices uses the WinUSB driver, you should use the **[libusb library](https://github.com/libusb/libusb)**. If your USB devices use the Windows HID class driver, you should use **[libhidapi library](https://github.com/libusb/hidapi)**.
 - As **libusb0.sys** is not well supported, it should no longer be used whenever possible. Instead, the Windows build-in driver **WinUSB** should be used.
