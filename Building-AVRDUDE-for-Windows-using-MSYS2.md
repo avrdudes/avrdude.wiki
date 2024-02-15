@@ -52,3 +52,13 @@ cd avrdude
 cmake -G"MSYS Makefiles" -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_mingw64
 cmake --build build_mingw64
 ```
+
+## Known limitations of the MSYS2 mingw build
+
+Known limitation of the above MSYS2 mingw build
+
+1) You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eg: ft232h, ft2232h, arduino-ft232r)
+
+2) https://github.com/avrdudes/avrdude/issues/1271 (timeout may be more likely to happen for urclock in terminal mode)
+
+3) https://github.com/avrdudes/avrdude/issues/1594 (not working with SNAP and PICKit 4 under Windows 7)
