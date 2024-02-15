@@ -4,6 +4,11 @@ MSYS2 can also be used to build native Windows binaries, i.e. executables that d
 
 > The MSYS2 stock libraries, such as libusb-1.0, libusb-win32, or libftdi may require the use of Zadig to switch drivers, whereas the the custom libraries of the [MSVC builds](https://github.com/avrdudes/avrdude/wiki/Building-AVRDUDE-for-Windows-using-Visual-Studio) do not require the switching of drivers as much as possible. The official avrdude Windows release will use MSVC builds. If you have trouble connecting to your USB devices, see [Troubleshooting USB devices in Windows](https://github.com/avrdudes/avrdude/wiki/Troubleshooting-USB-devices-in-Windows).
 
+## Warning
+
+32bit MSYS2 mingw32 build has been removed after avrdude 7.3 release (since commit https://github.com/avrdudes/avrdude/commit/cdfc88dfc47dffc4322993b9c32e84bbc41e4bf6) because MSYS2 removed 32bit binaries for libusb, libusb-compat-git and libftdi.
+
+
 ## Prerequisites
 
 Update the package database first:
