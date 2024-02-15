@@ -1,5 +1,7 @@
 **Note: some of the info here about libusb under Windows may be outdated. However, there is no intention to change the offical avrdude Windows binary to use the avrdude-libusb and avrdude-libftdi).**
 
+## libusb, libusb0.sys and libusbK.sys
+
 As AVRDUDE was originally written for Unix-like operating systems, the USB support is based on **libusb**. libusb is a library that provides access to generic USB devices, such as USB-based AVR programmers.
 
 The libusb API has two major revisions: There is the old version **libusb-0.1**, and there is the current version **libusb-1.0**. AVRDUDE uses both the libusb-0.1 and the libusb-1.0 API.
@@ -10,7 +12,7 @@ In order to support Windows, the libusb API had been ported to Windows by the li
 
 Somewhere in 2005, Microsoft realized that, in addition to the well known USB class drivers, there was a need for a generic USB driver. Microsoft created a driver called **WinUSB**, which was released as a built-in system component for Windows XP and Windows Vista. The driver can be used by device vendors via a signed driver INF file. Since Windows 8.1, vendors can add a special [Microsoft OS descriptor](https://docs.microsoft.com/en-us/windows-hardware/drivers/usbcon/microsoft-defined-usb-descriptors) to their devices firmware, which causes the WinUSB driver to load automatically.
 
-## Situation today on Linux
+## Situation today on Linux, macOS and BSDs
 
 On Linux (or other Unix-like systems supporting libusb), you need to install the package **[libusb-dev](https://pkgs.org/search/?q=libusb)**. Then, you are pretty much done. You will get support for both **libusb-0.1** and **libusb-1.0** API, with the respective headers and libraries installed, and you can simply build and use AVRDUDE.
 
