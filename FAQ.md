@@ -30,6 +30,14 @@ https://avrdudes.github.io/avrdude/
 Latest binary snapshots are linked here, for Linux, macOS and Windows.
 https://github.com/avrdudes/avrdude/wiki/Getting-Nightly-Builds-for-AVRDUDE
 
+## I am new to avrdude and I do not have a programmer, what are the recommended programmers to be used with avrdude?
+
+avrdude supports many programmers. Here are some examples of low cost and well-supported programmers.
+1) usbasp, usbtinyisp, stk500v2 clones, AVRISPmkII clones, etc, for classic AVRs
+2) AVRISP mkII clones also support xMega AVRs
+3) serialupdi for new UPDI parts; jtag2updi can be used as well but it does not support newer UPDI parts.
+4) If you prefer official tools from Microchip, then SNAP is also well supported. PICKit 4 is also well supported but it is more expensive and considered EOL by Microchip.
+
 ## How to read the fuse settings with avrdude 7.0 and later?
 * https://github.com/avrdudes/avrdude/issues/965
 
