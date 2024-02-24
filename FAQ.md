@@ -38,7 +38,7 @@ avrdude supports many programmers. Here are some examples of low cost and well-s
 3) serialupdi for new UPDI parts; jtag2updi can be used as well but it does not support newer UPDI parts.
 4) If you prefer official tools from Microchip, then SNAP is also well supported. PICKit 4 is also well supported but it is more expensive and considered EOL by Microchip.
 
-## I have got the programmer working. Now I want to try using bootloader. which bootloader should I use?
+## I have got the programmer working. Now I want to try using bootloader. Which bootloader should I use?
 
 Survey of AVR bootloaders:
 * https://github.com/avrdudes/avrdude/discussions/1058#discussioncomment-3348868
@@ -50,6 +50,19 @@ For xmega, you may want to try xboot (AVR109 based)
 For UPDI parts, you may want to try optiboot_x and optiboot_dx.
 
 If you use USB AVRs, you may want to try Caterina (AVR109 based) or FLIP1/FLIP2 (Atmel extension to USB DFU).
+
+## Which USB to Serial chips are recommended?
+
+As long as your USB to Serial chips are supported by the OS, they should work with avrdude. Typically the default baud rate for most programmers is 115200. 500K baud or lower are typically a good one to use if you want to go with high speed if the programmer or bootloader supports it.  1M baud or 2M baud may work as well for some programmers/bootloaders. 
+
+Notes.
+* CH340 -- the max supported baud rate recommended by WCH is 500k dual direction. 1M baud will usually work but 2M baud may be flaky.
+* FT232RL -- you may want to change the default latency from 16ms to 1ms. The chip supports up to 12M baud.
+* FT232H/FT2232H -- you may want to change the default latency from 16ms to 1ms. The chip supports up to 12M baud.
+* CP2102 or similar -- the max supported baud rate is 921600.
+* CH343 -- the max supported baud rate recommended by WCH is 3Mbps and HW flow control is required.
+* HT42B534 -- the chip supports up to 3M baud
+* PL2303HXD -- the chip supports up to 12M baud (??)
 
 ## How to read the fuse settings with avrdude 7.0 and later?
 * https://github.com/avrdudes/avrdude/issues/965
