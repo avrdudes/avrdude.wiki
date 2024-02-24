@@ -56,13 +56,29 @@ If you use USB AVRs, you may want to try Caterina (AVR109 based) or FLIP1/FLIP2 
 As long as your USB to Serial chips are supported by the OS, they should work with avrdude. Typically the default baud rate for most programmers is 115200. 500K baud or lower are typically a good one to use if you want to go with high speed if the programmer or bootloader supports it.  1M baud or 2M baud may work as well for some programmers/bootloaders. 
 
 Notes.
-* CH340 -- the max supported baud rate recommended by WCH is 500k dual direction. 1M baud will usually work but 2M baud may be flaky.
-* FT232RL -- you may want to change the default latency from 16ms to 1ms. The chip supports up to 12M baud.
-* FT232H/FT2232H -- you may want to change the default latency from 16ms to 1ms. The chip supports up to 12M baud.
+* CH340 -- the max supported baud rate recommended by WCH is 500k dual direction. 1M baud will usually work but 2M baud has been known to not work reliably.
+* FT232RL -- you may want to change the latency timer from the default 16ms to 1ms. The chip supports up to 12M baud.
+* FT232H/FT2232H -- you may want to  the latency timer from the default 16ms to 1ms. The chip supports up to 12M baud.
 * CP2102 or similar -- the max supported baud rate is 921600.
 * CH343 -- the max supported baud rate recommended by WCH is 3Mbps and HW flow control is required.
 * HT42B534 -- the chip supports up to 3M baud
 * PL2303HXD -- the chip supports up to 12M baud (??)
+
+## How to change the latency timer of FTDI USB to Serial chips (eg: FT232RL, FT232H, FT2232H) from the default 16ms to 1ms
+
+Under Windows, go to Device Manager "Ports (COM & LPT)" and find the corresponding USB to Serial Port, in the "Advance Settings", change the latency timer value from 16ms to 1ms.
+
+More details with screenshots.
+https://github.com/avrdudes/avrdude/discussions/1022#discussioncomment-8576777
+
+For Linux, run with the root permission.
+
+```
+cat /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
+echo 1 > /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
+```
+
+Note: .Replace ttyUSB0 with the right port for your system).
 
 ## How to read the fuse settings with avrdude 7.0 and later?
 * https://github.com/avrdudes/avrdude/issues/965
