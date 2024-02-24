@@ -57,14 +57,14 @@ As long as your USB to Serial chips are supported by the OS, they should work wi
 
 Notes:
 * CH340 -- the max supported baud rate recommended by WCH is 500k dual direction. 1M baud will usually work but 2M baud has been known to not work reliably.
-* FT232RL -- you may want to change the latency timer from the default 16ms to 1ms. The chip supports up to 12M baud.
+* FT232RL -- you may want to change the latency timer from the default 16ms to 1ms. The chip supports up to 3M baud.
 * FT232H/FT2232H -- you may want to  the latency timer from the default 16ms to 1ms. The chip supports up to 12M baud.
 * CP2102 or similar -- the max supported baud rate is 921600.
 * CH343 -- the max supported baud rate recommended by WCH is 3Mbps and HW flow control is required.
 * HT42B534 -- the chip supports up to 3M baud (not so commonly available)
 * PL2303HXD -- the chip supports up to 12M baud. Older version of PL2303 chip may not work under Windows so it is better to avoid them.
 
-## How to change the latency timer of FTDI USB to Serial chips (eg: FT232RL, FT232H, FT2232H) from the default 16ms to 1ms
+## How to change the latency timer of FTDI USB to Serial chips (eg: FT232RL, FT232H, FT2232H) from the default 16ms to 1ms?
 
 Under Windows, go to Device Manager "Ports (COM & LPT)" and find the corresponding USB to Serial Port, in the "Advance Settings", change the latency timer value from 16ms to 1ms.
 
@@ -125,7 +125,7 @@ avrdude -v -pm32u4 -cusbasp -U{eeprom,flash,{l,h,e}fuse,lock}:w:"$1":e "${@:2}"
 Please refer to the following discussion for the tips under different OS.
 * https://github.com/avrdudes/avrdude/discussions/1443
 
-PR #1507 has been merged to address this issue. It will be included in avrdude 7.3 release.
+PR #1507 has been merged to address this issue. It has been included in avrdude 7.3 release. Take note you need to use MSYS2 mingw binaries with libserialport support under Windows.
 * https://github.com/avrdudes/avrdude/pull/1507
 
 ## New version 3.8 drivers for CH340 under Windows may cause troubles, please downgrade to version 3.5
