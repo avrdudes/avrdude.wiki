@@ -38,6 +38,19 @@ avrdude supports many programmers. Here are some examples of low cost and well-s
 3) serialupdi for new UPDI parts; jtag2updi can be used as well but it does not support newer UPDI parts.
 4) If you prefer official tools from Microchip, then SNAP is also well supported. PICKit 4 is also well supported but it is more expensive and considered EOL by Microchip.
 
+## I have got the programmer working. Now I want to try using bootloader. which bootloader should I use?
+
+Survey of AVR bootloaders:
+* https://github.com/avrdudes/avrdude/discussions/1058#discussioncomment-3348868
+
+We recommend urboot for classic AVR chips.
+
+For xmega, you may want to try xboot (AVR109 based)
+
+For UPDI parts, you may want to try optiboot_x and optiboot_dx.
+
+If you use USB AVRs, you may want to try Caterina (AVR109 based) or FLIP1/FLIP2 (Atmel extension to USB DFU).
+
 ## How to read the fuse settings with avrdude 7.0 and later?
 * https://github.com/avrdudes/avrdude/issues/965
 
