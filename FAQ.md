@@ -135,3 +135,8 @@ Please refer to the following issue. It has the driver attached as well.
 
 ## CH340 based serialupdi programmers does not work under FreeBSD due to the driver limitation (Still an issue in FreeBSD 14).
 * https://github.com/avrdudes/avrdude/discussions/1639
+
+## How to troubleshooting a potential programming issue? 
+
+The following is a good example for jtag2updi.
+* https://github.com/avrdudes/avrdude/discussions/1666#discussioncomment-8381623
