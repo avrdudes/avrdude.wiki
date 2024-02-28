@@ -64,6 +64,8 @@ Notes:
 * HT42B534 -- the chip supports up to 3M baud (not so commonly available)
 * PL2303HXD -- the chip supports up to 12M baud. Older version of PL2303 chip may not work under Windows so it is better to avoid them.
 
+It is also good to get USB to TTL adapters which have DTR and/or RTS pin if you work with bootloaders like urboot, Optiboot or Wiring.
+
 ## How to change the latency timer of FTDI USB to Serial chips (eg: FT232RL, FT232H, FT2232H) from the default 16ms to 1ms?
 
 Under Windows, go to Device Manager "Ports (COM & LPT)" and find the corresponding USB to Serial Port, in the "Advance Settings", change the latency timer value from 16ms to 1ms.
