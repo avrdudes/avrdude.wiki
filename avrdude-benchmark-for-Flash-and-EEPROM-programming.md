@@ -2,7 +2,7 @@ To be updated.
 
 ## Methodolody
 
-* #1709
+* [PR #1709](https://github.com/avrdudes/avrdude/pull/1709)
 
 ## Results
 
