@@ -5,16 +5,12 @@ To be updated.
 `tools/test-avrdude -b` generates an output for which benchmark tables can be filtered. For example,
 
 ```
-tools/test-avrdude -b -d 0 \
+./test-avrdude -e ./avrdude.exe -b -d 0 -t .\
  -p "-c urclock -P COM20 -p ATmega328P -b 2000000" \
  -p "-c urclock -P COM20 -p ATmega328P -b 1000000" \
  -p "-c urclock -P COM20 -p ATmega328P -b 500000" \
  -p "-c urclock -P COM20 -p ATmega328P -b 250000" \
- -p "-c urclock -P COM20 -p ATmega328P -b 115200" >/tmp/benchmarks
-
-grep '^|' /tmp/benchmarks
-
-to see just the table
+ -p "-c urclock -P COM20 -p ATmega328P -b 115200" | grep -v ^'[^T |]'
 ```
 
 ## Results
@@ -38,7 +34,7 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|urclock|ATmega328P| 2.17 s| 1.86 s| 1.28 s| 0.58 s| -b 250000 `urboot u7.7 -eu-jPrac`|
 |✅|urclock|ATmega328P| 2.76 s| 3.49 s| 1.34 s| 0.81 s| -b 115200 `urboot u7.7 -eu-jPrac`|
 
-### avrdude MSVC64 binary, Arduino Mega2560 Clone CH340
+### avrdude MSVC64 binary, Arduino Mega2560 Clone with CH340 USB to Serial CHip
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
