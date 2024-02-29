@@ -28,7 +28,7 @@ The benchmark shows the wall clock time of avrdude carrying out the following ta
 
 The sketch and data payload is roughly one sixth of the respective memory size
 
-### avrdude 7.3 MSVC64 binary under Windows, Arduino Uno Rev 3 clone using ATmega16U2 as the USB to Serial chip 
+### avrdude 7.3 MSVC64 Windows binary, Arduino Uno Rev 3 clone using ATmega16U2 as the USB to Serial chip 
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
@@ -38,7 +38,17 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|urclock|ATmega328P| 2.17 s| 1.86 s| 1.28 s| 0.58 s| -b 250000 `urboot u7.7 -eu-jPrac`|
 |✅|urclock|ATmega328P| 2.76 s| 3.49 s| 1.34 s| 0.81 s| -b 115200 `urboot u7.7 -eu-jPrac`|
 
-### avrdude 7.3 MSVC64 binary, Arduino Mega2560 Clone with CH340 USB to Serial CHip
+### avrdude 7.3 MSVC64 Windows binary, Arduino Nano clone using FT232RL as the USB to Serial chip 
+
+| | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
+|:-:|--:|--:|--:|--:|--:|--:|:--|
+|✅|urclock|ATmega328P| 2.04 s| 0.90 s| 1.35 s| 0.71 s| -b 2000000 u7.7 weu-jPrac|
+|✅|urclock|ATmega328P| 2.09 s| 1.02 s| 1.35 s| 0.71 s| -b 1000000 u7.7 weu-jPrac|
+|✅|urclock|ATmega328P| 2.23 s| 1.47 s| 1.35 s| 0.73 s| -b 500000 u7.7 weu-jPrac|
+|✅|urclock|ATmega328P| 2.48 s| 2.08 s| 1.36 s| 0.74 s| -b 250000 u7.7 weu-jPrac|
+|✅|urclock|ATmega328P| 3.02 s| 3.68 s| 1.43 s| 0.97 s| -b 115200 u7.7 weu-jPrac|
+
+### avrdude 7.3 MSVC64 Windows binary, Arduino Mega2560 Clone with CH340 USB to Serial CHip
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
@@ -47,7 +57,7 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|urclock|m2560|10.51 s|13.13 s| 4.13 s| 1.59 s| -b 250000|
 |✅|urclock|m2560|14.73 s|25.41 s| 4.25 s| 2.05 s| -b 115200|
 
-### avrdude 7.3 MSVC64 binary under Windows, USBAsp (ATmega8A based)
+### avrdude 7.3 MSVC64 Windows binary, USBasp (ATmega8A based)
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
@@ -57,7 +67,7 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|usbasp|ATmega328P| 3.81 s| 8.77 s| 3.10 s| 0.78 s| -B 2|
 |✅|usbasp|ATmega328P| 4.80 s| 9.82 s| 3.12 s| 0.85 s| -B 4|
 
-### avrdude 7.3 MSVC64 binary under Windows, USBtinyISP (ATtiny2313A based)
+### avrdude 7.3 MSVC64 Windows binary, USBtinyISP (ATtiny2313A based)
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
