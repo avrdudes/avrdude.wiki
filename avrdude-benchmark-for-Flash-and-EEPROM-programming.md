@@ -1,4 +1,3 @@
-To be updated.
 
 ## Methodolody
 
@@ -24,7 +23,7 @@ The benchmark shows the wall clock time of avrdude carrying out the following ta
 
 The sketch and data payload is roughly one sixth of the respective memory size
 
-### avrdude MSVC64 binary under Windows, Arduino Uno Rev 3 clone using ATmega16U2 as the USB to Serial chip 
+### avrdude 7.3 MSVC64 binary under Windows, Arduino Uno Rev 3 clone using ATmega16U2 as the USB to Serial chip 
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
@@ -34,7 +33,7 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|urclock|ATmega328P| 2.17 s| 1.86 s| 1.28 s| 0.58 s| -b 250000 `urboot u7.7 -eu-jPrac`|
 |✅|urclock|ATmega328P| 2.76 s| 3.49 s| 1.34 s| 0.81 s| -b 115200 `urboot u7.7 -eu-jPrac`|
 
-### avrdude MSVC64 binary, Arduino Mega2560 Clone with CH340 USB to Serial CHip
+### avrdude 7.3 MSVC64 binary, Arduino Mega2560 Clone with CH340 USB to Serial CHip
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
@@ -43,7 +42,7 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|urclock|m2560|10.51 s|13.13 s| 4.13 s| 1.59 s| -b 250000|
 |✅|urclock|m2560|14.73 s|25.41 s| 4.25 s| 2.05 s| -b 115200|
 
-### avrdude MSVC64 binary under Windows, usbasp
+### avrdude 7.3 MSVC64 binary under Windows, USBAsp (ATmega8A based)
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
@@ -53,3 +52,10 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|usbasp|ATmega328P| 3.81 s| 8.77 s| 3.10 s| 0.78 s| -B 2|
 |✅|usbasp|ATmega328P| 4.80 s| 9.82 s| 3.12 s| 0.85 s| -B 4|
 
+### avrdude 7.3 MSVC64 binary under Windows, USBtinyISP (ATtiny2313A based)
+
+| | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
+|:-:|--:|--:|--:|--:|--:|--:|:--|
+|✅|usbtiny|m328p| 3.54 s| 8.97 s| 1.38 s| 0.56 s| -B 0.25|
+|✅|usbtiny|m328p| 3.56 s| 8.73 s| 1.36 s| 0.56 s| -B 0.5|
+|✅|usbtiny|m328p| 3.53 s| 8.98 s| 1.39 s| 0.57 s| -B 1|
