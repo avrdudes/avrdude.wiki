@@ -48,3 +48,12 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|usbasp|ATmega328P| 3.10 s| 6.72 s| 3.03 s| 0.68 s| -B 1|
 |✅|usbasp|ATmega328P| 3.81 s| 8.77 s| 3.10 s| 0.78 s| -B 2|
 |✅|usbasp|ATmega328P| 4.80 s| 9.82 s| 3.12 s| 0.85 s| -B 4|
+
+3) avrdude MSVC64 binary, Arduino Mega2560 Clone CH340
+
+| | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
+|:-:|--:|--:|--:|--:|--:|--:|:--|
+|✅|urclock|m2560| 7.78 s| 4.83 s| 4.08 s| 1.44 s| -b 1000000|
+|✅|urclock|m2560| 8.68 s| 7.56 s| 4.11 s| 1.37 s| -b 500000|
+|✅|urclock|m2560|10.51 s|13.13 s| 4.13 s| 1.59 s| -b 250000|
+|✅|urclock|m2560|14.73 s|25.41 s| 4.25 s| 2.05 s| -b 115200|
