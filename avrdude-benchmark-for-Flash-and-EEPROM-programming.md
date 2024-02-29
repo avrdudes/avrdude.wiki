@@ -17,7 +17,6 @@ grep '^|' /tmp/benchmarks
 to see just the table
 ```
 
-
 ## Results
 
 The benchmark shows the wall clock time of avrdude carrying out the following tasks
@@ -29,7 +28,7 @@ The benchmark shows the wall clock time of avrdude carrying out the following ta
 
 The sketch and data payload is roughly one sixth of the respective memory size
 
-1) The following is with avrdude MSVC64 binary, Arduino Uno Rev 3 clone using ATmega16U2 as the USB to Serial chip 
+### avrdude MSVC64 binary under Windows, Arduino Uno Rev 3 clone using ATmega16U2 as the USB to Serial chip 
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
@@ -39,7 +38,16 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|urclock|ATmega328P| 2.17 s| 1.86 s| 1.28 s| 0.58 s| -b 250000 `urboot u7.7 -eu-jPrac`|
 |✅|urclock|ATmega328P| 2.76 s| 3.49 s| 1.34 s| 0.81 s| -b 115200 `urboot u7.7 -eu-jPrac`|
 
-2) The following is with avrdude MSVC64 binary, usbasp
+### avrdude MSVC64 binary, Arduino Mega2560 Clone CH340
+
+| | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
+|:-:|--:|--:|--:|--:|--:|--:|:--|
+|✅|urclock|m2560| 7.78 s| 4.83 s| 4.08 s| 1.44 s| -b 1000000|
+|✅|urclock|m2560| 8.68 s| 7.56 s| 4.11 s| 1.37 s| -b 500000|
+|✅|urclock|m2560|10.51 s|13.13 s| 4.13 s| 1.59 s| -b 250000|
+|✅|urclock|m2560|14.73 s|25.41 s| 4.25 s| 2.05 s| -b 115200|
+
+### avrdude MSVC64 binary under Windows, usbasp
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
@@ -49,11 +57,3 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|usbasp|ATmega328P| 3.81 s| 8.77 s| 3.10 s| 0.78 s| -B 2|
 |✅|usbasp|ATmega328P| 4.80 s| 9.82 s| 3.12 s| 0.85 s| -B 4|
 
-3) avrdude MSVC64 binary, Arduino Mega2560 Clone CH340
-
-| | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
-|:-:|--:|--:|--:|--:|--:|--:|:--|
-|✅|urclock|m2560| 7.78 s| 4.83 s| 4.08 s| 1.44 s| -b 1000000|
-|✅|urclock|m2560| 8.68 s| 7.56 s| 4.11 s| 1.37 s| -b 500000|
-|✅|urclock|m2560|10.51 s|13.13 s| 4.13 s| 1.59 s| -b 250000|
-|✅|urclock|m2560|14.73 s|25.41 s| 4.25 s| 2.05 s| -b 115200|
