@@ -1,4 +1,9 @@
 
+## Note
+
+* Speed is usually not the most important factor when choosing a programmer or bootloader. Stability may be more important. In terms of programmer, budget may play a key role in selecting the programmer. In terms of bootloaders, code size may be an important factor to consider.
+* This page will focus on the programmer and bootloader mentioned in the [FAQ](https://github.com/avrdudes/avrdude/wiki/FAQ).
+
 ## Methodolody
 
 `tools/test-avrdude -b` generates an output for which benchmark tables can be filtered. For example,
