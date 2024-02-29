@@ -42,11 +42,11 @@ The sketch and data payload is roughly one sixth of the respective memory size
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
-|✅|urclock|ATmega328P| 2.04 s| 0.90 s| 1.35 s| 0.71 s| -b 2000000 u7.7 weu-jPrac|
-|✅|urclock|ATmega328P| 2.09 s| 1.02 s| 1.35 s| 0.71 s| -b 1000000 u7.7 weu-jPrac|
-|✅|urclock|ATmega328P| 2.23 s| 1.47 s| 1.35 s| 0.73 s| -b 500000 u7.7 weu-jPrac|
-|✅|urclock|ATmega328P| 2.48 s| 2.08 s| 1.36 s| 0.74 s| -b 250000 u7.7 weu-jPrac|
-|✅|urclock|ATmega328P| 3.02 s| 3.68 s| 1.43 s| 0.97 s| -b 115200 u7.7 weu-jPrac|
+|✅|urclock|ATmega328P| 2.04 s| 0.90 s| 1.35 s| 0.71 s| -b 2000000 `urboot u7.7 weu-jPrac`|
+|✅|urclock|ATmega328P| 2.09 s| 1.02 s| 1.35 s| 0.71 s| -b 1000000 `urboot u7.7 weu-jPrac`|
+|✅|urclock|ATmega328P| 2.23 s| 1.47 s| 1.35 s| 0.73 s| -b 500000 `urboot u7.7 weu-jPrac`|
+|✅|urclock|ATmega328P| 2.48 s| 2.08 s| 1.36 s| 0.74 s| -b 250000 `urboot u7.7 weu-jPrac`|
+|✅|urclock|ATmega328P| 3.02 s| 3.68 s| 1.43 s| 0.97 s| -b 115200 `urboot u7.7 weu-jPrac|
 
 ### avrdude 7.3 MSVC64 Windows binary, Arduino Mega2560 Clone with CH340 USB to Serial CHip
 
