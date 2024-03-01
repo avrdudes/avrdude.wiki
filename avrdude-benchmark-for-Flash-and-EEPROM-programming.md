@@ -57,7 +57,7 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|urclock|m2560|10.51 s|13.13 s| 4.13 s| 1.59 s| -b 250000|
 |✅|urclock|m2560|14.73 s|25.41 s| 4.25 s| 2.05 s| -b 115200|
 
-### avrdude 7.3 MSVC64 Windows binary, USBasp (ATmega8A based)
+### avrdude 7.3 MSVC64 Windows binary, USBasp (ATmega8A based) and USBtinyISP (ATtiny2313A based)
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
@@ -66,11 +66,6 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|usbasp|ATmega328P| 3.10 s| 6.72 s| 3.03 s| 0.68 s| -B 1|
 |✅|usbasp|ATmega328P| 3.81 s| 8.77 s| 3.10 s| 0.78 s| -B 2|
 |✅|usbasp|ATmega328P| 4.80 s| 9.82 s| 3.12 s| 0.85 s| -B 4|
-
-### avrdude 7.3 MSVC64 Windows binary, USBtinyISP (ATtiny2313A based)
-
-| | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
-|:-:|--:|--:|--:|--:|--:|--:|:--|
-|✅|usbtiny|m328p| 3.54 s| 8.97 s| 1.38 s| 0.56 s| -B 0.25|
-|✅|usbtiny|m328p| 3.56 s| 8.73 s| 1.36 s| 0.56 s| -B 0.5|
-|✅|usbtiny|m328p| 3.53 s| 8.98 s| 1.39 s| 0.57 s| -B 1|
+|✅|usbtiny|ATmega328P| 3.54 s| 8.97 s| 1.38 s| 0.56 s| -B 0.25|
+|✅|usbtiny|ATmega328P| 3.56 s| 8.73 s| 1.36 s| 0.56 s| -B 0.5|
+|✅|usbtiny|ATmega328P| 3.53 s| 8.98 s| 1.39 s| 0.57 s| -B 1|
