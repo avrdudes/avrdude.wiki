@@ -46,6 +46,10 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|urclock|ATmega2560| 8.68 s| 7.56 s| 4.11 s| 1.37 s| -b 500000 `urboot u7.7 weu-jPrac`, CH340|
 |✅|urclock|ATmega2560|10.51 s|13.13 s| 4.13 s| 1.59 s| -b 250000 `urboot u7.7 weu-jPrac`, CH340|
 |✅|urclock|ATmega2560|14.73 s|25.41 s| 4.25 s| 2.05 s| -b 115200 `urboot u7.7 weu-jPrac`, CH340|
+|✅|urclock|ATmega2560| 8.36 s| 6.49 s| 4.42 s| 2.29 s| -b 1000000 `urboot u7.7 wes-hprac`, CH340, STK500v1|
+|✅|urclock|ATmega2560| 9.31 s| 9.40 s| 4.41 s| 2.37 s| -b 500000 `urboot u7.7 wes-hprac`, CH340, STK500v1|
+|✅|urclock|ATmega2560|11.22 s|14.94 s| 4.52 s| 2.56 s| -b 250000 `urboot u7.7 wes-hprac`, CH340, STK500v1|
+|✅|urclock|ATmega2560|15.49 s|27.65 s| 4.79 s| 3.15 s| -b 115200 `urboot u7.7 wes-hprac`, CH340, STK500v1|
 
 ### avrdude 7.3 MSVC64 Windows binary, USBasp (ATmega8A based) and USBtinyISP (ATtiny2313A based)
 
