@@ -1,8 +1,9 @@
 
 ## Note
 
-1. Speed is usually not the most important factor when choosing a programmer or bootloader. Stability may be more important. In terms of programmer, budget may play a key role in selecting the programmer. In terms of bootloaders, code size may be an important factor to consider.
-1. This page will focus on the programmers and bootloader mentioned in the [FAQ](https://github.com/avrdudes/avrdude/wiki/FAQ). They are from either Microchip, or from the community (with hardware design and/or firmware source codes available).
+1. 1. Speed is usually not the most important factor when choosing a programmer or bootloader. Stability may be more important. In terms of programmer, budget may play a key role in selecting the programmer. In terms of bootloaders, code size may be an important factor to consider.
+1. 1. This page will focus on the programmers and bootloader mentioned in the [FAQ](https://github.com/avrdudes/avrdude/wiki/FAQ). They are from either Microchip, or from the community (with hardware design and/or firmware source codes available).
+1. The test results below are only for reference.
 
 ## Methodolody
 
@@ -53,6 +54,7 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|wiring|ATmega2560|12.41 s|31.17 s| 5.62 s| 4.37 s| -b 115200 -D, MegaCore wiring bootloader, CH340, STK500v2|
 |✅|urclock|ATmega328P| 9.38 s| 4.60 s|--|--| -b 115200 old `Optiboot o4.4 --s-h-r--`, FT232RL, STK500v1|
 |✅|arduino|ATmega328P| 2.92 s| 5.08 s|--|--| -b 115200 old `Optiboot o4.4 --s-h-r--`, FT232RL, STK500v1|
+|✅|urclock|ATmega328P| 4.38 s| 1.38 s|--|--| -b 1000000 -xbootsize=512 MiniCore `Optiboot o8.0 -?s-?-r--`, FT232RL, STK500v1|
 |✅|arduino|ATmega328P| 1.98 s| 2.07 s|--|--| -b 1000000 MiniCore `Optiboot o8.0 -?s-?-r--`, FT232RL, STK500v1|
 
 ### avrdude 7.3 MSVC64 Windows binary, programmers.
