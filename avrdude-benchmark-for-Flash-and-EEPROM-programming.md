@@ -50,9 +50,9 @@ The sketch and data payload is roughly one sixth of the respective memory size
 |✅|urclock|ATmega2560| 9.31 s| 9.40 s| 4.41 s| 2.37 s| -b 500000 `urboot u7.7 wes-hprac`, CH340, STK500v1|
 |✅|urclock|ATmega2560|11.22 s|14.94 s| 4.52 s| 2.56 s| -b 250000 `urboot u7.7 wes-hprac`, CH340, STK500v1|
 |✅|urclock|ATmega2560|15.49 s|27.65 s| 4.79 s| 3.15 s| -b 115200 `urboot u7.7 wes-hprac`, CH340, STK500v1|
-|✅|wiring|ATmega2560|12.41 s|31.17 s| 5.62 s| 4.37 s| -b 115200 -D, CH340, STK500v2|
-|✅|urclock|ATmega328P| 9.38 s| 4.60 s|--|--| -b 115200 old `Optboot o4.4 --s-h-r--`, FT232RL, STK500v1|
-|✅|arduino|ATmega328P| 2.92 s| 5.08 s|--|--| -b 115200 old `Optboot o4.4 --s-h-r--`, FT232RL, STK500v1|
+|✅|wiring|ATmega2560|12.41 s|31.17 s| 5.62 s| 4.37 s| -b 115200 -D, MegaCore wiring bootloader, CH340, STK500v2|
+|✅|urclock|ATmega328P| 9.38 s| 4.60 s|--|--| -b 115200 old `Optiboot o4.4 --s-h-r--`, FT232RL, STK500v1|
+|✅|arduino|ATmega328P| 2.92 s| 5.08 s|--|--| -b 115200 old `Optiboot o4.4 --s-h-r--`, FT232RL, STK500v1|
 |✅|arduino|ATmega328P| 1.98 s| 2.07 s|--|--| -b 1000000 MiniCore `Optiboot o8.0 -?s-?-r--`, FT232RL, STK500v1|
 
 ### avrdude 7.3 MSVC64 Windows binary, programmers.
