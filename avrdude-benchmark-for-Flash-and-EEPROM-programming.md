@@ -72,7 +72,10 @@ Note: USBasp (ATmega8A based) and USBtinyISP (ATtiny2313A based)
 |✅|usbtiny|ATmega328P| 3.53 s| 8.98 s| 1.39 s| 0.57 s| -B 1|
 
 ## avrdude 7.3 under Ubuntu 20.04 Linux, programmers
-Note: USBasp (ATmega8A based) and USBtinyISP (ATtiny2313A based)
+Note: 
+USBasp (ATmega8A based)
+USBtinyISP (ATtiny2313A based)
+STK500v2 clone (ATmega8535 based using original firmware, CH340 USB to Serial chip)
 
 | | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
 |:-:|--:|--:|--:|--:|--:|--:|:--|
@@ -81,3 +84,8 @@ Note: USBasp (ATmega8A based) and USBtinyISP (ATtiny2313A based)
 |✅|usbasp|m328p| 2.65 s| 6.70 s| 3.01 s| 0.66 s| -B 1 Ubuntu_Linux_20.04|
 |✅|usbasp|m328p| 3.44 s| 8.67 s| 3.08 s| 0.75 s| -B 2 Ubuntu_Linux_20.04|
 |✅|usbasp|m328p| 4.25 s| 9.72 s| 3.09 s| 0.78 s| -B 4 Ubuntu_Linux_20.04|
+|✅|stk500v2|m328p| 2.73 s| 5.73 s| 1.86 s| 2.96 s| -B 0.25 Ubuntu_Linux_20.04|
+|✅|stk500v2|m328p| 2.74 s| 5.65 s| 1.85 s| 2.95 s| -B 0.5 Ubuntu_Linux_20.04|
+|✅|stk500v2|m328p| 3.08 s| 5.92 s| 1.88 s| 2.98 s| -B 1 Ubuntu_Linux_20.04|
+|✅|stk500v2|m328p| 3.08 s| 5.95 s| 1.88 s| 3.00 s| -B 2 Ubuntu_Linux_20.04|
+|✅|stk500v2|m328p| 5.52 s|12.96 s| 2.01 s| 3.08 s| -B 4 Ubuntu_Linux_20.04|
