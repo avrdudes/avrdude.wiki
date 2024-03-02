@@ -1,8 +1,8 @@
 
 ## Note
 
-1. 1. Speed is usually not the most important factor when choosing a programmer or bootloader. Stability may be more important. In terms of programmer, budget may play a key role in selecting the programmer. In terms of bootloaders, code size may be an important factor to consider.
-1. 1. This page will focus on the programmers and bootloader mentioned in the [FAQ](https://github.com/avrdudes/avrdude/wiki/FAQ). They are from either Microchip, or from the community (with hardware design and/or firmware source codes available).
+1. Speed is usually not the most important factor when choosing a programmer or bootloader. Stability may be more important. In terms of programmer, budget may play a key role in selecting the programmer. In terms of bootloaders, code size may be an important factor to consider.
+1. This page will focus on the programmers and bootloader mentioned in the [FAQ](https://github.com/avrdudes/avrdude/wiki/FAQ). They are from either Microchip, or from the community (with hardware design and/or firmware source codes available).
 1. The test results below are only for reference.
 
 ## Methodolody
@@ -70,3 +70,14 @@ Note: USBasp (ATmega8A based) and USBtinyISP (ATtiny2313A based)
 |✅|usbtiny|ATmega328P| 3.54 s| 8.97 s| 1.38 s| 0.56 s| -B 0.25|
 |✅|usbtiny|ATmega328P| 3.56 s| 8.73 s| 1.36 s| 0.56 s| -B 0.5|
 |✅|usbtiny|ATmega328P| 3.53 s| 8.98 s| 1.39 s| 0.57 s| -B 1|
+
+## avrdude 7.3 under Ubuntu 20.04 Linux, programmers
+Note: USBasp (ATmega8A based) and USBtinyISP (ATtiny2313A based)
+
+| | `-c pgm` | `-p part` | Fl-ewv | Fl-r | EE-wv | EE-r | Comments |
+|:-:|--:|--:|--:|--:|--:|--:|:--|
+|✅|usbasp|m328p| 2.24 s| 5.32 s| 3.01 s| 0.65 s| -B 0.25 Ubuntu_Linux_20.04|
+|✅|usbasp|m328p| 2.24 s| 5.32 s| 3.00 s| 0.66 s| -B 0.5 Ubuntu_Linux_20.04|
+|✅|usbasp|m328p| 2.65 s| 6.70 s| 3.01 s| 0.66 s| -B 1 Ubuntu_Linux_20.04|
+|✅|usbasp|m328p| 3.44 s| 8.67 s| 3.08 s| 0.75 s| -B 2 Ubuntu_Linux_20.04|
+|✅|usbasp|m328p| 4.25 s| 9.72 s| 3.09 s| 0.78 s| -B 4 Ubuntu_Linux_20.04|
