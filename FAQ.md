@@ -63,10 +63,11 @@ Notes:
 * Silabs CP2102N -- the max supported baud rate is 3M baud.
 * WCH CH340 -- the max supported baud rate recommended by WCH is 500k dual direction. 1M baud will usually work but 2M baud has been known to not work reliably.
 * WCH CH343 -- the max supported baud rate recommended by WCH is 3Mbps and HW flow control is required.
-* Holtek HT42B534 -- the chip supports up to 3M baud (not so commonly available)
+* Holtek HT42B534 -- the chip supports up to 3M baud
 * Prolific PL2303TA/HXD/GS/GC/GE -- the chip supports up to 12M baud. Older version of PL2303 chip like PL2303HXA/XA are obsoleted and may not work under Windows, so it is better to avoid them.
 * Microchip MCP2200 -- the max supported baud rate is 1M baud
 * Maxlinear XR21B1420 -- the max supported baud rate is 3M baud
+* Infineon (Cypress) CY7C65213/213A1 CY7C65223/D -- the max supported baud rate is 3M baud
 
 It is also good to get USB to TTL adapters which have DTR and/or RTS pin if you work with bootloaders like urboot, Optiboot or Wiring.
 
