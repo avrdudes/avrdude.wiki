@@ -56,13 +56,17 @@ If you use USB AVRs, you may want to try Caterina (AVR109 based) or FLIP1/FLIP2 
 As long as your USB to Serial chips are supported by the OS, they should work with avrdude. Typically the default baud rate for most programmers is 115200. 500K baud or lower are typically a good one to use if you want to go with high speed if the programmer or bootloader supports it.  1M baud or 2M baud may work as well for some programmers/bootloaders. 
 
 Notes:
-* CH340 -- the max supported baud rate recommended by WCH is 500k dual direction. 1M baud will usually work but 2M baud has been known to not work reliably.
-* FT232RL -- you may want to change the latency timer from the default 16ms to 1ms. The chip supports up to 3M baud.
-* FT232H/FT2232H -- you may want to  the latency timer from the default 16ms to 1ms. The chip supports up to 12M baud.
-* CP2102 or similar -- the max supported baud rate is 921600.
-* CH343 -- the max supported baud rate recommended by WCH is 3Mbps and HW flow control is required.
-* HT42B534 -- the chip supports up to 3M baud (not so commonly available)
-* PL2303HXD -- the chip supports up to 12M baud. Older version of PL2303 chip may not work under Windows so it is better to avoid them.
+
+* FTDI FT232RL -- you may want to change the latency timer from the default 16ms to 1ms. The chip supports up to 3M baud.
+* FTDI FT232H/FT2232H -- you may want to  the latency timer from the default 16ms to 1ms. The chip supports up to 12M baud.
+* Silabs CP2102 or similar -- the max supported baud rate is 921600.
+* Silabs CP2102N -- the max supported baud rate is 3M baud.
+* WCH CH340 -- the max supported baud rate recommended by WCH is 500k dual direction. 1M baud will usually work but 2M baud has been known to not work reliably.
+* WCH CH343 -- the max supported baud rate recommended by WCH is 3Mbps and HW flow control is required.
+* Holtek HT42B534 -- the chip supports up to 3M baud (not so commonly available)
+* Prolific PL2303TA/HXD/GS/GC/GE -- the chip supports up to 12M baud. Older version of PL2303 chip like PL2303HXA/XA are obsoleted and may not work under Windows, so it is better to avoid them.
+* Microchip MCP2200 -- the max supported baud rate is 1M baud
+* Maxlinear XR21B1420 -- the max supported baud rate is 3M baud
 
 It is also good to get USB to TTL adapters which have DTR and/or RTS pin if you work with bootloaders like urboot, Optiboot or Wiring.
 
