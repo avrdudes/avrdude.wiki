@@ -20,14 +20,14 @@ pacman -Syu
 For 32-bit builds, use the [MINGW32](https://www.msys2.org/docs/environments/) environment and install
 
 ```console
-pacman -S --needed base-devel git mingw-w64-i686-gcc mingw-w64-i686-cmake
+pacman -S --needed base-devel git mingw-w64-i686-gcc mingw-w64-i686-cmake mingw-w64-i686-pkgconf
 pacman -S --needed mingw-w64-i686-libelf mingw-w64-i686-libusb mingw-w64-i686-libusb-compat-git mingw-w64-i686-libusb-win32 mingw-w64-i686-hidapi mingw-w64-i686-libftdi mingw-w64-i686-readline mingw-w64-i686-ncurses mingw-w64-i686-termcap mingw-w64-i686-libserialport
 ```
 
 For 64-bit builds, use the [MINGW64](https://www.msys2.org/docs/environments/) environment and install
 
 ```console
-pacman -S --needed base-devel git mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake
+pacman -S --needed base-devel git mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-pkgconf
 pacman -S --needed mingw-w64-x86_64-libelf mingw-w64-x86_64-libusb mingw-w64-x86_64-libusb-compat-git mingw-w64-x86_64-libusb-win32 mingw-w64-x86_64-hidapi mingw-w64-x86_64-libftdi mingw-w64-x86_64-readline mingw-w64-x86_64-ncurses mingw-w64-x86_64-termcap mingw-w64-x86_64-libserialport
 ```
 
