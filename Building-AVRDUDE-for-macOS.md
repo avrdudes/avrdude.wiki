@@ -7,6 +7,8 @@ The following things are needed to build AVRDUDE on MacOS:
 * A C compiler; either full XCode, or the XCode Command Line tools
 * cmake, pkg-config, hidapi, libftdi1, libusb, libelf, libserialport (libserialport is not available with MacPorts, so you have to build from source)
 
+(note: alternative to pkg-config is pkgconf, both should work but you can install one of them).
+
 Minimum required version for CMake is 3.14.
 
 The following two build systems are supported.
