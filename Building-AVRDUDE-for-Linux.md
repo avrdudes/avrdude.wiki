@@ -3,7 +3,7 @@
 To build AVRDUDE for Linux, you need to install the following packages. 
 
 ```console
-gcc g++ git cmake flex bison libelf libusb libhidapi libftdi1 readline libserialport
+gcc g++ git cmake pkg-config flex bison libelf libusb libhidapi libftdi1 readline libserialport
 ```
 
 Minimum required version for CMake is 3.14.
