@@ -12,6 +12,7 @@ To build AVRDUDE in Cygwin, you need the following packages installed:
 - gcc
 - git
 - cmake
+- pkg-config
 - flex
 - bison
 - libelf-devel
