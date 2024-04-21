@@ -147,3 +147,7 @@ Please refer to the following issue. It has the driver attached as well.
 
 The following is a good example for jtag2updi.
 * https://github.com/avrdudes/avrdude/discussions/1666#discussioncomment-8381623
+
+## I have the official STK500 board, shall I run V1 FW or V2 FW?
+
+It is strongly recommended that you upgrade to V2 FW. Some of the classic AVR chips may not be supported by V1 FW (eg: ATmega32U4).
