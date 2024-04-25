@@ -2,7 +2,6 @@
 
 <h2>Update version info</h2>
 
-*  `src/configure.ac` – for autotools, remove and date tag
 *  `CMakeLists.txt` – for CMake
 *  `NEWS` – "changes since <oldvers>" => "changes in <newvers>"
 *  `git commit -a`
