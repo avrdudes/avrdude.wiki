@@ -76,7 +76,7 @@ there from a branch named `onlinedocs`.
 
 <h2>Increment libavrdude version</h2>
 
- * $EDITOR src/CMakeLists.txt # for VERSION and SOVERSION
- * $EDITOR src/Makefile.am    # for libavrdude_la_LDFLAGS
+ * `$EDITOR src/CMakeLists.txt` # for VERSION and SOVERSION
+ * `$EDITOR src/Makefile.am`    # for libavrdude_la_LDFLAGS
  * `git commit src/CMakeLists.txt src/Makefile.am -m"Increment libavrdude version"`
  * `git push`
