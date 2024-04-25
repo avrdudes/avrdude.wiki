@@ -73,3 +73,10 @@ there from a branch named `onlinedocs`.
 * verify they are correct (unpack, and compare against local tree ...)
 * `gpg --sign --detach` for both archives
 * include GPG signatures in release assets
+
+<h2>Increment libavrdude version</h2>
+
+ * $EDITOR src/CMakeLists.txt # for VERSION and SOVERSION
+ * $EDITOR src/Makefile.am    # for libavrdude_la_LDFLAGS
+ * `git commit src/CMakeLists.txt src/Makefile.am -m"Increment libavrdude version"`
+ * `git push`
