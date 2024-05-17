@@ -1,4 +1,4 @@
-**Note: some of the info here about libusb under Windows may be outdated. However, there is no intention to change the offical avrdude Windows binary to use the avrdude-libusb and avrdude-libftdi).**
+**Note: some of the info here about libusb under Windows may be outdated. However, there is no intention to change the offical avrdude Windows MSVC binaries to use the avrdude-libusb and avrdude-libftdi.**
 
 ## libusb, libusb0.sys and libusbK.sys
 
@@ -50,7 +50,6 @@ To summarize:
 - There is no one-fits-all library that supports the required libusb APIs and both **libusb0.sys** and **WinUSB** drivers: **libusb-win32** supports **libusb0.sys** and **libusbK** only, and **libusb** supports **WinUSB** and **libusbK.sys** only.
 - Requiring users to swap the vendor supplied driver to libusb0.sys is not desired. Forcing a non-standard driver upon a device would require users to swap drivers back and forth depending on the tools used.
 - The library **libusb-win32** should no longer be used, because it does not support WinUSB. If your USB devices uses the WinUSB driver, you should use the **[libusb library](https://github.com/libusb/libusb)**. If your USB devices use the Windows HID class driver, you should use **[libhidapi library](https://github.com/libusb/hidapi)**.
-- As **libusb0.sys** is not well supported, it should no longer be used whenever possible. Instead, the Windows build-in driver **WinUSB** should be used.
 
 ## Recommendation to USB device vendors
 
