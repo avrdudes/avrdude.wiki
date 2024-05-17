@@ -13,13 +13,13 @@ Minimum required version for CMake is 3.14.
 For instance, for Debian based systems, you would run:
 
 ```console
-sudo apt-get install build-essential git cmake flex bison libelf-dev libusb-dev libhidapi-dev libftdi1-dev libreadline-dev libserialport-dev
+sudo apt-get install build-essential git cmake flex bison pkg-config libelf-dev libusb-dev libhidapi-dev libftdi1-dev libreadline-dev libserialport-dev
 ```
 
 For RPM based systems, you would run:
 
 ```console
-sudo dnf install gcc-c++ git cmake flex bison elfutils-libelf-devel libusb-devel hidapi-devel libftdi-devel readline-devel libserialport-devel
+sudo dnf install gcc-c++ git cmake flex bison pkg-config elfutils-libelf-devel libusb-devel hidapi-devel libftdi-devel readline-devel libserialport-devel
 ```
 
 ## Build Instructions
