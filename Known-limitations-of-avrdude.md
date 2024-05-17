@@ -68,18 +68,19 @@ https://github.com/avrdudes/avrdude/issues/1379
 
 2) OS up to 10 years old may still work fine but you may need to upgrade the dependancies involved in order to build from source codes. 
 
-3) Certain feature of avrdude may not work if the underlying library used are not supported in the OS (eg: hidapi, libserialport, libusb, libftdi GNU Readline or libedit).
+3) Certain feature of avrdude may not work if the underlying library used are not supported in the OS (eg: hidapi, libserialport, libusb, libftdi, GNU Readline or libedit).
 
-**Windows:** Windows 7 onwards (take note Microsoft does not support Windows 7/8/8.1 as of Jan 2024). Windows 7 was released in 2009.
+**Windows:** Windows 10 onwards. Take note Microsoft does not support Windows 7/8/8.1 as of Jan 2024. Windows 7 was released in 2009. However, avrdude may still work under Windows 7/8/8.1 even though they are not tested for release. Pull requests may be accepted to fix issues related to Windows 7/8/8.1 if passing the reviews from the maintainers.
 
-**Linux:** Ubuntu 16.04 and later (older version may still work)
+**Linux:** Ubuntu 16.04 and later (older version may still work). Exception: linuxgpio is only supported from Ubuntu 20.04 onwards.
 * https://github.com/avrdudes/avrdude/discussions/1433
 
 You may need pretty recent version of libgpiod if you want to get Linux GPIO to work with git main.
 * https://github.com/avrdudes/avrdude/issues/1446
 
-**macOS**: Mac OS X Snow Leopard (10.6) i386/x64 (not so sure about PPC) and later, macOS on x64 and Apple Silicon. Take note Apple only support macOS 12/13/14 now.
+**macOS**: Mac OS X Snow Leopard (10.6) i386/x64 and later, macOS on x64 and Apple Silicon. Take note Apple only support macOS 12/13/14 now. Homebrew may support macOS 12/13/14 only.
 https://ports.macports.org/port/avrdude/details/
+https://docs.brew.sh/Installation)
 
 **FreeBSD**: Take note FreeBSD project only suppors Release 13.2/14.0 now.
 https://www.freebsd.org/releases/
@@ -87,7 +88,7 @@ https://www.freebsd.org/releases/
 **OpenBSD**: HIDAPI based programmer will not work. Take note OpenBSD project only supports most recent releases. libserialport based features may not work either.
 https://endoflife.date/openbsd
 
-**NetBSD**: HIDAPI based programmer will not work. Take note NetBSD project now only supports 8.x and 9.x releases. libserialport based features may not work either.
+**NetBSD**: HIDAPI based programmer will not work. Take note NetBSD project now only supports 9.x and 10.x releases. libserialport based features may not work either.
 https://www.netbsd.org/releases/formal.html
 
 **Solaris/Open Solaris based OS**: not supported. HIDAPI based programmer will not work. libserialport based features may not work either.
