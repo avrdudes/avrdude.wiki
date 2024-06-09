@@ -53,6 +53,8 @@ there from a branch named `onlinedocs`.
 
 
 * `git checkout onlinedocs`
+* `git merge main`
+* `cp LICENSE docs/LICENSE.txt; git commit -a` – in case `LICENSE` has changed
 * `mkdir docs/`_newrelease_ – no `v` here, just major dot minor number
 * `cd docs/`_newrelease_
 * `cp ../../src/doc/avrdude-html/* .` – the docs previously built
