@@ -21,7 +21,7 @@ The following two build systems are supported.
 To build AVRDUDE for macOS using MacPorts, run the following commands:
 
 ```console
-port install cmake pkg-config hidapi libftdi1 libusb libelf libserialport
+port install cmake pkg-config hidapi libftdi1 libusb libusb-compat libelf libserialport
 git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 ./build.sh
@@ -30,7 +30,7 @@ cd avrdude
 To build AVRDUDE for macOS using Homebrew for macOS Intel or macOS Apple Silicon, run the following commands:
 
 ```console
-brew install cmake pkg-config hidapi libftdi libusb libelf libserialport
+brew install cmake pkg-config hidapi libftdi libusb libusb-compat libelf libserialport
 git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 ./build.sh
@@ -44,7 +44,7 @@ In case you still prefer to use GNU Readline, you can follow the instructions be
 
 [Homebrew](https://brew.sh/):
 ```console
-brew install cmake hidapi libftdi libusb libelf readline libserialport
+brew install cmake hidapi libftdi libusb libusb-compat libelf readline libserialport
 git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 (for macOS Intel)
@@ -57,7 +57,7 @@ cmake --build build_darwin
 
 [MacPorts](https://www.macports.org):
 ```console
-port install cmake hidapi libftdi1 libusb libelf readline libserialport
+port install cmake hidapi libftdi1 libusb libusb-compat libelf readline libserialport
 git clone https://github.com/avrdudes/avrdude.git
 cd avrdude
 cmake -D CMAKE_C_FLAGS=-I/opt/local/include -D CMAKE_EXE_LINKER_FLAGS=-L/opt/local/lib -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_darwin
