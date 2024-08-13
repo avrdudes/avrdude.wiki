@@ -121,3 +121,13 @@ Removing: /Users/mcuee/Library/Caches/Homebrew/avrdude--7.3... (1.6MB)
 
 From now on, you can use `brew reinstall avrdude` to catch up with git main.
 
+## Building using auto-tools.
+```
+./bootstrap
+./configure CFLAGS=-I/opt/homebrew/include LDFLAGS=-L/opt/homebrew/lib (Homebrew Apple Silicon)
+./configure CFLAGS=-I/usr/local/include LDFLAGS=-L/usr/local/lib (Homebrew x86_64)
+./configure CFLAGS=-I/opt/local/include LDFLAGS=-L/opt/local/lib (MacPorts)
+make
+```
+
+For the next build, you may want to run `make clean` first.
