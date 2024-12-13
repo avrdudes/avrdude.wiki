@@ -36,7 +36,7 @@ Under Windows if you use D2XX driver (MSVC build), the speed will be quite slow 
 
 9. AVR-Doper support for hidusb is broken (avrdude 6.4 to 8.0 only)
 
-* https://github.com/avrdudes/avrdude/issues/1626 (to be addressed)
+* https://github.com/avrdudes/avrdude/issues/1626 (now addressed)
 
 # Known issues for bootloaders.
 
