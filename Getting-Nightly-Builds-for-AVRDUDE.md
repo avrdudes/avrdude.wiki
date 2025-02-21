@@ -44,3 +44,6 @@ Known limitation for the above build
 * https://github.com/arduino/crossbuild/issues/13 (no libserialport support as of now)
 * You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eg: ft232h, ft2232h, arduino-ft232r) under Windows
 * https://github.com/avrdudes/avrdude/issues/1271 (timeout may be more likely to happen for urclock in terminal mode)
+* Notes for the macOS binary:
+The macOS binary is static linked to dependency libraries. You may need to follow the guide below to allow the execution of the binary under macOS.
+https://support.apple.com/en-sg/guide/mac-help/mh40617/mac
