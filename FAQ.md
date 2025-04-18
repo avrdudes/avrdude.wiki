@@ -151,3 +151,23 @@ The following is a good example for jtag2updi.
 ## I have the official STK500 board, shall I run V1 FW or V2 FW?
 
 It is strongly recommended that you upgrade to V2 FW. Some of the classic AVR chips may not be supported by V1 FW (eg: ATmega32U4).
+
+## How do I build avrdude Python binding and GUI under Linux?
+
+Example for Ubuntu 24.04, on top of the normal avrdude build instructions.
+```
+sudo apt install python3-venv python3-pip
+python3 -m venv py312venv
+. ./py312venv/bin/activate
+pip install pyside6
+cd avrdude (avrdude local directory)
+./build.sh
+sudo cmake --build build_linux --target install
+python3 /usr/local/share/avrdude/adgui.py
+```
+
+## How do I build avrdude Python binding and GUI under Windows with Visual Studio?
+
+Please refer to this comment.
+https://github.com/avrdudes/avrdude/pull/1971#issuecomment-2803650696
+
