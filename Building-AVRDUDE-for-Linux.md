@@ -19,7 +19,7 @@ sudo apt-get install build-essential git cmake flex bison pkg-config libelf-dev 
 For RPM based systems, you would run:
 
 ```console
-sudo dnf install gcc-c++ git cmake flex bison pkg-config elfutils-libelf-devel libusb-devel hidapi-devel libftdi-devel readline-devel libserialport-devel
+sudo dnf install gcc-c++ git cmake flex bison pkg-config elfutils-libelf-devel libusb-compat-0.1-devel hidapi-devel libftdi-devel readline-devel libserialport-devel
 ```
 
 ## Build Instructions
