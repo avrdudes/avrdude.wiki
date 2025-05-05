@@ -22,6 +22,7 @@
 - [Building AVRDUDE for macOS](Building-AVRDUDE-for-macOS)
 - [Building AVRDUDE for FreeBSD](Building-AVRDUDE-for-FreeBSD)
 - [Building AVRDUDE for OpenBSD](Building-AVRDUDE-for-OpenBSD)
+- [Building AVRDUDE for NetBSD](Building-AVRDUDE-for-NetBSD)
 - [Building AVRDUDE for Windows using Visual Studio](Building-AVRDUDE-for-Windows-using-Visual-Studio)
 - [Building AVRDUDE for Windows using MSYS2](Building-AVRDUDE-for-Windows-using-MSYS2)
 - [Building AVRDUDE for Windows using Cygwin](Building-AVRDUDE-for-Windows-using-Cygwin)
