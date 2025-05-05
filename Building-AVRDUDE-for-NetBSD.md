@@ -5,7 +5,7 @@ On NetBSD, you can normally install AVRDUDE through the pkgsrc subsystem, as `cr
 To build AVRDUDE yourself for NetBSD, you need to install the following packages:
 
 ```console
-pkgin install cmake pkgconf libusb1 libusb-compat libftdi1 libhidapi readline
+pkgin install cmake pkgconf libusb1 libusb-compat libftdi1 libhidapi readline ncurses
 ```
 
 Note: libserialport is not available under pkgsrc, so you need to build from source.
