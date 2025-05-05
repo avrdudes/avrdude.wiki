@@ -25,5 +25,5 @@ cd avrdude
 To install a local build on your system, run the following commands:
 
 ```console
-sudo cmake --build build_openbsd --target install
+doas cmake --build build_openbsd --target install
 ```
