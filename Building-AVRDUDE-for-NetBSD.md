@@ -10,6 +10,15 @@ pkgin install cmake pkgconf libusb1 libusb-compat libftdi1 libhidapi readline nc
 
 Note: libserialport is not available under pkgsrc, so you need to build from source.
 
+```console
+git clone https://github.com/sigrokproject/libserialport.git
+cd libserialport
+./autogen.sh
+./configure --prefix=/usr/pkg
+make
+doas make install
+```
+
 Minimum required version for CMake is 3.14.
 
 ## Build Instructions
@@ -27,5 +36,5 @@ cd avrdude
 To install a local build on your system, run the following commands:
 
 ```console
-sudo cmake --build build_netbsd --target install
+doas cmake --build build_netbsd --target install
 ```
