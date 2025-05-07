@@ -70,3 +70,24 @@ cd src
 ./configure
 make
 ```
+
+At the end of the `configure` command, a configuration summary is issued, like this:
+
+```console
+Configuration summary:
+----------------------
+DO HAVE    libelf
+DO HAVE    libusb
+DO HAVE    libusb_1_0
+DO HAVE    libftdi1
+DON'T HAVE libftdi
+DO HAVE    libhid
+DO HAVE    libhidapi
+DO HAVE    libreadline
+DO HAVE    libserialport
+DO HAVE    pthread
+DISABLED   doc
+DISABLED   parport
+DISABLED   linuxgpio
+DISABLED   linuxspi
+```
