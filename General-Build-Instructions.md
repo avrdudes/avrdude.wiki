@@ -39,19 +39,19 @@ cmake --build build_linux
 At the end of the CMake configuration, a configuration summary is issued, like this:
 
 ```console
-Configuration summary:
-----------------------
-DO HAVE    libelf
-DO HAVE    libusb
-DO HAVE    libusb_1_0
-DO HAVE    libftdi1
-DON'T HAVE libftdi
-DON'T HAVE libhid
-DO HAVE    libhidapi
-DISABLED   doc
-DISABLED   parport
-DISABLED   linuxgpio
-DISABLED   linuxspi
+-- DO HAVE    libelf
+-- DO HAVE    libusb
+-- DO HAVE    libusb_1_0
+-- DO HAVE    libhidapi
+-- DON'T HAVE libftdi
+-- DO HAVE    libftdi1
+-- DO HAVE    libreadline
+-- DO HAVE    libserialport
+-- DISABLED   doc
+-- DISABLED   parport
+-- DISABLED   linuxgpio
+-- DISABLED   linuxspi
+-- DO HAVE    swig+Python3
 ```
 
 Make sure all the features you are interested in have been found.
