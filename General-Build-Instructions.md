@@ -25,7 +25,7 @@ When you configure the project using CMake, use the [-D option](https://cmake.or
 ### Example
 
 ```console
-cmake -D CMAKE_BUILD_TYPE=Release -D HAVE_LINUXGPIO=ON -B build_linux
+cmake -D CMAKE_BUILD_TYPE=RelWithDebInfo -B build_linux
 ```
 
 ## Building
