@@ -62,7 +62,15 @@ Make sure all the features you are interested in have been found.
 ./build.sh
 ```
 
-## Alternative configure and build option using build.sh (not working for MSVC build)
+## Alternative configure and build option using auto-tools (not working for MSVC build)
+
+Depending on your requirements, the following prerequisites are needed:
+
+* libelf including header files (for directly reading ELF files)
+* libusb 0.1 or 1.0 (or compatible), including header files
+* libftdi or libftdi1 (for direct access to FTDI devices)
+* libhidapi or libhid (for access to recent Atmel/Microchip dongles)
+* automake, autoconf and libtool
 
 ```console
 cd src
