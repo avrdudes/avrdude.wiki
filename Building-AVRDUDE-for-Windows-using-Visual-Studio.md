@@ -46,10 +46,13 @@ The most current build instructions for Microsoft Visual C can be viewed in the 
 ## Know limitations of Visual Studio build
 
 If you encounter the following issue under Windows, you may want to try out MSYS2 mingw64 build.
-https://github.com/avrdudes/avrdude/issues/1552 (no libserialport support)
 
-1) https://github.com/avrdudes/avrdude/issues/1253 (slow speed when using arduino-ft232r or similar programmer)
+1) https://github.com/avrdudes/avrdude/issues/1552 (no libserialport support)
 
-2) https://github.com/avrdudes/avrdude/issues/968 (not working with USB Composite Device programer like USBASP with the FW from https://github.com/dioannidis/usbasp)
+2) https://github.com/avrdudes/avrdude/issues/1253 (slow speed when using arduino-ft232r or similar programmer)
 
-3) https://github.com/avrdudes/avrdude/discussions/1440 (no support of CH341A)
+3) https://github.com/avrdudes/avrdude/issues/968 (not working with USB Composite Device programer like USBASP with the FW from https://github.com/dioannidis/usbasp)
+
+4) https://github.com/avrdudes/avrdude/discussions/1440 (no support of CH341A)
+
+5) https://github.com/avrdudes/avrdude/discussions/1956#discussioncomment-13017813 (no support of PICkit 5)
