@@ -1,6 +1,6 @@
-AVRDUDE uses [CMake](https://cmake.org/) for building from source.
+AVRDUDE mainly uses [CMake](https://cmake.org/) for building from source. autotools build is also supported.
 
-## Prerequisites
+## Prerequisites for CMake
 
 Depending on your requirements, the following prerequisites are needed:
 
@@ -10,7 +10,7 @@ Depending on your requirements, the following prerequisites are needed:
 * libhidapi or libhid (for access to recent Atmel/Microchip dongles)
 * CMake version 3.14 or later
 
-## Configuration Options
+## Configuration Options for CMake
 
 When building AVRDUDE, you have a few customizations options to choose from that enable additional programmers in AVRDUDE:
 
