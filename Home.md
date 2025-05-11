@@ -17,7 +17,8 @@
 ### For Developers and Testers
 
 - [Getting Nightly Builds for AVRDUDE](Getting-Nightly-Builds-for-AVRDUDE)
-- [General Build Instructions](General-Build-Instructions)
+- [General Build Instructions Using CMake](General-Build-Instructions-Using-CMake)
+- [General Build Instructions Using Auto-tools](General-Build-Instructions-Using-Auto‐tools)
 - [Building AVRDUDE for Linux](Building-AVRDUDE-for-Linux)
 - [Building AVRDUDE for macOS](Building-AVRDUDE-for-macOS)
 - [Building AVRDUDE for FreeBSD](Building-AVRDUDE-for-FreeBSD)
