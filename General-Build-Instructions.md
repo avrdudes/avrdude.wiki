@@ -75,7 +75,10 @@ Depending on your requirements, the following prerequisites are needed:
 ```console
 cd src
 ./bootstrap
-./configure
+./configure (for Linux and Windows MSYS2 mingw64)
+CFLAGS=-I/usr/local/include LDFLAGS=-L/usr/local/lib ./configure (for macOS Macports, FreeBSD and OpenBSD)
+CFLAGS=-I/usr/pkg/include LDFLAGS=-L/usr/pkg/lib ./configure (for NetBSD)
+CFLAGS=-I/opt/homebrew/include LDFLAGS=-L/opt/homebrew/lib ./configure (for macOS Homebrew)
 make
 ```
 
