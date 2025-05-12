@@ -12,7 +12,10 @@ Depending on your requirements, the following prerequisites are needed:
 ```console
 cd src
 ./bootstrap
-./configure                                                                #(for Linux and Windows MSYS2 mingw64)
+./configure                                                                #(for Linux)
+./configure --prefix=/mingw64                                              #(for Windows MSYS2 mingw64)
+./configure --prefix=/ucrt64                                               #(for Windows MSYS2 ucrt64)
+./configure --prefix=/clang64                                              #(for Windows MSYS2 clang64)
 CFLAGS=-I/usr/local/include LDFLAGS=-L/usr/local/lib ./configure           #(for macOS Macports, FreeBSD and OpenBSD)
 CFLAGS=-I/usr/pkg/include LDFLAGS=-L/usr/pkg/lib ./configure               #(for NetBSD)
 CFLAGS=-I/opt/homebrew/include LDFLAGS=-L/opt/homebrew/lib ./configure     #(for macOS Homebrew)
@@ -40,3 +43,14 @@ DISABLED   parport
 DISABLED   linuxgpio
 DISABLED   linuxspi
 ```
+
+Installation method. 
+
+The following command will usually work for Linux (using sudo or run as root), macOS Macports and FreeBSD/OpenBSD/NetBSD (using sudo or doas, or run as root). It also works for Windows MSYS2 if you want to run the avrdude binary from within Windows MSYS2. 
+```console
+make install
+```
+
+If you do not want to use the above method, the avrdude binary and avrdude.conf file will be located in the same src directory. You can copy them to a directory in the PATH to run them.
+
+For macOS Homebrew, the above `make install` command will not work. It is better to copy the binary to a directory in the PATH to run them.
