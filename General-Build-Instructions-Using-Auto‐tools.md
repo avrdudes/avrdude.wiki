@@ -17,6 +17,7 @@ CFLAGS=-I/usr/local/include LDFLAGS=-L/usr/local/lib ./configure           #(for
 CFLAGS=-I/usr/pkg/include LDFLAGS=-L/usr/pkg/lib ./configure               #(for NetBSD)
 CFLAGS=-I/opt/homebrew/include LDFLAGS=-L/opt/homebrew/lib ./configure     #(for macOS Homebrew)
 make
+make LIBTOOL=/usr/bin/libtool     #(for OpenBSD only, to fix a potential issue mentioned in Issue #1985)
 ```
 
 At the end of the `configure` command, a configuration summary is issued, like this:
