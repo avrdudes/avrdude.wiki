@@ -51,6 +51,4 @@ The following command will usually work for Linux (using sudo or run as root), m
 make install
 ```
 
-If you do not want to use the above method, the avrdude binary and avrdude.conf file will be located in the same src directory. You can copy them to a directory in the PATH to run them.
-
-For macOS Homebrew, the above `make install` command will not work. It is better to copy the binary to a directory in the PATH to run them.
+If you do not want to use the above method, the `avrdude` binary and `avrdude.conf` configuration file will be located in the same src directory. You can copy them to a directory in the `PATH` to run them. We recommend this method for Windows users and macOS Homebrew users. Take note for macOS Homebrew, the above `make install` command will not work.
