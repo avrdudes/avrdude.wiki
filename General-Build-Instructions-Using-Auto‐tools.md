@@ -1,3 +1,4 @@
+avrdude main uses CMake as the building tool. But some users may still want to use the Auto-tools, which is still supported.
 
 ## Alternative configure and build option using auto-tools (not working for MSVC build)
 
@@ -44,7 +45,7 @@ DISABLED   linuxgpio
 DISABLED   linuxspi
 ```
 
-Installation method. 
+### Installation method. 
 
 The following command will usually work for Linux (using sudo or run as root), macOS Macports and FreeBSD/OpenBSD/NetBSD (using sudo or doas, or run as root). It also works for Windows MSYS2 if you want to run the avrdude binary from within Windows MSYS2. 
 ```console
