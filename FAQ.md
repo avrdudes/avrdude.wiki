@@ -21,9 +21,21 @@ https://avrdudes.github.io/avrdude/
 * Output of the command
 * Please try to use the latest released version
 * You may be requested to try out git main as well
-* Sometimes it also helps us if you upload a file with the `-vv` or `-vvvv` output
-* Sometimes it also helps us if you post the hex file used (if you are okay to share the hex file)
 * What you would have expected to happen
+* Sometimes it also helps us if you upload the hex file used (if you are okay to share the hex file)
+* It also helps us if you upload a file with the `-vv` or `-vvvv` output. Capture the full debug output using `-l debug.log` and [upload the `debug.log` file](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files). Alternatively, cut and paste the complete debug log into the issue comment box using the details markup and three-backticks section for literal display like so:
+
+````
+<details>
+<summary> My optional headline </summary>
+
+```
+Cut and paste the full log
+```
+
+</details>
+````
+
 
 ## I do not want to build from source, where can I get the binaries for git main?
 
