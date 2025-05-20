@@ -198,3 +198,9 @@ Example for Fedora 42, on top of the normal avrdude build instructions.
 Please refer to this comment.
 https://github.com/avrdudes/avrdude/pull/1971#issuecomment-2803650696
 
+## My Microchip tools cannot program a new AVR part, what can I do?
+
+You may need to check the FW version of your Microchip tools. You may need to go to Microchip MPLABX to update the FW.
+Example:
+* https://github.com/avrdudes/avrdude/issues/1995
+
