@@ -50,7 +50,7 @@ Recommendation from avrdude project is to use [urboot bootloader](https://github
 1) Arduino version of optiboot for Uno/Nano/etc is very old (4.4) and does not support EEPROM
 * https://github.com/avrdudes/avrdude/issues/1377
 
-2) Optiboot may have issues with EEPROM support
+2) Optiboot may have issues with EEPROM support.
 
 3) Optiboot may be prone to timeout in terminal mode. You may want to use `-c urclock` to help here.
 
@@ -61,6 +61,9 @@ Recommendation from avrdude project is to use [urboot bootloader](https://github
 https://github.com/avrdudes/avrdude/issues/1379
 
 6) urboot is usually good not to time out in terminal mode, but under Windows there may still timeout issues (Windows limitations).
+
+7) Optiboot may have issues with more difficult hex files, like those with holes inside.
+* https://github.com/avrdudes/avrdude/issues/1898
 
 # OS Support limitations for avrdude 7.0 and above 
 
