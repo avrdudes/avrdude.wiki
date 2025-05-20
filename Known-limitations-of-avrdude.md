@@ -38,6 +38,10 @@ Under Windows if you use D2XX driver (MSVC build), the speed will be quite slow 
 
 * https://github.com/avrdudes/avrdude/issues/1626 (now addressed)
 
+10) Knows limitation of the Windows MSVC build and MinGW with regard to programmers.
+
+https://github.com/avrdudes/avrdude/wiki/Getting-Nightly-Builds-for-AVRDUDE#windows-static-linking-to-dependancies
+
 # Known issues for bootloaders.
 
 ## General limitation
