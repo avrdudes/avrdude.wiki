@@ -99,12 +99,33 @@ echo 1 > /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
 
 Note: .Replace ttyUSB0 with the right port for your system).
 
-## How to read the fuse settings with avrdude 7.0 and later?
+## How to read the fuse/configuration settings with avrdude 7.0 and later?
 * https://github.com/avrdudes/avrdude/issues/965
 
 If you want to do more, try "terminal mode" (-t). You can browse around interactively through your device, including the fuse values. Non-interactively, it would need -U options, like:
 
 `avrdude … -U lfuse:r:-:h -U hfuse:r:-:h -U efuse:r:-:h`
+
+avrdude version 7.2 and later.
+```
+C:\work\avr\avrdude_bin> .\avrdude.exe -C .\avrdude.conf -c usbasp -p m328p -T config
+config sut_cksel=intrcosc_8mhz_6ck_14ck_65ms # 34
+config ckout=co_disabled # 1
+config ckdiv8=by_8 # 0
+config bootrst=application # 1
+config bootsz=bs_256w # 3
+config eesave=ee_preserved # 0
+config wdton=wdt_programmable # 1
+config spien=isp_enabled # 0
+config dwen=dw_off # 1
+config rstdisbl=external_reset # 1
+config bodlevel=bod_2v7 # 5
+config lb=no_lock # 3
+config blb0=no_lock_in_app # 3
+config blb1=no_lock_in_boot # 3
+
+Avrdude done.  Thank you.
+```
 
 ## optiboot timeout too fast, how to use it effectively in terminal mode?
 * https://github.com/avrdudes/avrdude/issues/1129
