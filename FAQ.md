@@ -225,9 +225,9 @@ You may need to check the FW version of your Microchip tools. You may need to go
 Example:
 * https://github.com/avrdudes/avrdude/issues/1995
 
-## I have some strange display related problems with Windows Terminal, what should I do?
+## The Windows terminal displays `!=` as `≠`, `<=` as `≤` etc, what can I do?
 
-Indeed Windows Terminal can be too smart to create issues, you may want to use Windows Console Host as the default terminal applications to handle Command Line applications. Please still report the issues and the avrdude project will see if it is possible to work around the issue or not.
+Indeed, the Windows terminal can make these unwarranted replacements. In most cases these are harmless, but sometimes this can lead to misunderstandings, eg, when AVRDUDE describes a syntax as `<property>=`.You may want to use Windows Console Host as the default terminal to handle Command Line applications such as AVRDUDE. If you know of ways to tell the Windows terminal how to avoid these replacements, please let us know so we can document this.
 
 Reference:
 * https://github.com/avrdudes/avrdude/pull/1992
