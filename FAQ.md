@@ -225,3 +225,9 @@ You may need to check the FW version of your Microchip tools. You may need to go
 Example:
 * https://github.com/avrdudes/avrdude/issues/1995
 
+## I have some strange display related problems with Windows Terminal, what should I do?
+
+Indeed Windows Terminal can be too smart to create issues, you may want to use Windows Console Host as the default terminal applications to handle Command Line applications. Please still report the issues and the avrdude project will see if it is possible to work around the issue or not.
+
+Reference:
+* https://github.com/avrdudes/avrdude/pull/1992
