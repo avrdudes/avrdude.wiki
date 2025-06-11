@@ -231,3 +231,11 @@ Indeed, the Windows terminal can make these unwarranted replacements. In most ca
 
 Reference:
 * https://github.com/avrdudes/avrdude/pull/1992
+
+## AVR JTAGICE mkII and AVR Dragon may have issues programming chips like ATmega328PB, what can I do?
+
+You can try to reduce the ISP clock speed, `-B8` may help.
+
+Reference:
+* https://github.com/avrdudes/avrdude/issues/2013
+
