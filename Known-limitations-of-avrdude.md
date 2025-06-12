@@ -89,11 +89,15 @@ You may need pretty recent version of libgpiod if you want to get Linux GPIO to 
 https://ports.macports.org/port/avrdude/details/
 https://docs.brew.sh/Installation)
 
-**FreeBSD**: Take note FreeBSD project only suppors Release 13.2/14.0 now.
+**FreeBSD**: Take note FreeBSD project only supports Release 13.x/14.x now.
 https://www.freebsd.org/releases/
 
 **OpenBSD**: HIDAPI based programmer will not work. Take note OpenBSD project only supports most recent releases. libserialport based features may not work either.
 https://endoflife.date/openbsd
+
+Urboot autobaud FW for Arduino Uno/Mega with ATmega16U2 based USB Serial FW may not work well under OpenBSD. Optiboot is worse.
+
+* https://github.com/avrdudes/avrdude/issues/2012#issuecomment-2964003249
 
 **NetBSD**: HIDAPI based programmer will not work. Take note NetBSD project now only supports 9.x and 10.x releases. libserialport based features may not work either.
 https://www.netbsd.org/releases/formal.html
