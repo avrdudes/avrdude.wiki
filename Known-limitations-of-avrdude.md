@@ -42,6 +42,14 @@ Under Windows if you use D2XX driver (MSVC build), the speed will be quite slow 
 
 https://github.com/avrdudes/avrdude/wiki/Getting-Nightly-Builds-for-AVRDUDE#windows-static-linking-to-dependancies
 
+11) pkobn_updi may have stability issues under FreeBSD. You may need to unplug and plug to get it working.
+
+* https://github.com/avrdudes/avrdude/issues/2011
+
+12) ATtiny416 Xplained Nano and similar boards may have stability issues under FreeBSD. Retry after failed runs may fix the issue. You may want to unplug and plug too if you encounter issues.
+
+* https://github.com/avrdudes/avrdude/issues/2010
+
 # Known issues for bootloaders.
 
 ## General limitation
@@ -66,8 +74,17 @@ https://github.com/avrdudes/avrdude/issues/1379
 
 6) urboot is usually good not to time out in terminal mode, but under Windows there may still timeout issues (Windows limitations).
 
-7) Optiboot may have issues with more difficult hex files, like those with holes inside.
+7) Urboot autobaud FW for Arduino Uno/Mega with ATmegaxxU2 based USB Serial FW may not work well under OpenBSD.
+
+* https://github.com/avrdudes/avrdude/issues/2012
+
+8) Optiboot may have issues with more difficult hex files, like those with holes inside.
+
 * https://github.com/avrdudes/avrdude/issues/1898
+
+9) Optiboot may not work for Arduino Uno/Mega with ATmegaxxU2 based USB Serial FW under OpenBSD.
+
+* https://github.com/avrdudes/avrdude/issues/2012
 
 # OS Support limitations for avrdude 7.0 and above 
 
@@ -94,10 +111,6 @@ https://www.freebsd.org/releases/
 
 **OpenBSD**: HIDAPI based programmer will not work. Take note OpenBSD project only supports most recent releases. libserialport based features may not work either.
 https://endoflife.date/openbsd
-
-Urboot autobaud FW for Arduino Uno/Mega with ATmegaxxU2 based USB Serial FW may not work well under OpenBSD. Optiboot is worse.
-
-* https://github.com/avrdudes/avrdude/issues/2012#issuecomment-2964003249
 
 **NetBSD**: HIDAPI based programmer will not work. Take note NetBSD project now only supports 9.x and 10.x releases. libserialport based features may not work either.
 https://www.netbsd.org/releases/formal.html
