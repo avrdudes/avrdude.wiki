@@ -85,8 +85,8 @@ https://github.com/avrdudes/avrdude/issues/1379
 You may need pretty recent version of libgpiod if you want to get Linux GPIO to work with git main.
 * https://github.com/avrdudes/avrdude/issues/1446
 
-**macOS**: Mac OS X Snow Leopard (10.6) i386/x64 and later, macOS on x64 and Apple Silicon. Take note Apple only support macOS 12/13/14 now. Homebrew may support macOS 13 and later only.
-https://ports.macports.org/port/avrdude/details/
+**macOS**: Mac OS X Snow Leopard (10.6) i386/x64 and later, macOS on x64 and Apple Silicon. Take note Apple only support macOS 13 and later now. Homebrew may support macOS 13 and later only.
+https://ports.macports.org/port/avrdude/details/ (only up to avrdude 7.3 now)
 https://docs.brew.sh/Installation)
 
 **FreeBSD**: Take note FreeBSD project only supports Release 13.x/14.x now.
