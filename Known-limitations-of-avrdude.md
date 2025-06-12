@@ -74,7 +74,7 @@ https://github.com/avrdudes/avrdude/issues/1379
 
 6) urboot is usually good not to time out in terminal mode, but under Windows there may still timeout issues (Windows limitations).
 
-7) Urboot autobaud FW for Arduino Uno/Mega with ATmegaxxU2 based USB Serial FW may not work well under OpenBSD.
+7) Urboot autobaud FW for Arduino Uno/Mega with ATmegaxxU2 based USB Serial FW may not work well under OpenBSD. Adding `-x strict` may fix the issue.
 
 * https://github.com/avrdudes/avrdude/issues/2012
 
