@@ -71,21 +71,21 @@ https://github.com/avrdudes/avrdude/issues/1379
 
 # OS Support limitations for avrdude 7.0 and above 
 
-1) usually OS up to 5 years old should work fine even though you may need to upgrade certain dependancies (build tools and libraries) in order to build from the source codes.
+1) usually OS up to 5 years old should work fine even though you may need to upgrade certain dependencies (build tools and libraries) in order to build from the source codes.
 
-2) OS up to 10 years old may still work fine but you may need to upgrade the dependancies involved in order to build from source codes. 
+2) OS up to 10 years old may still work fine but you may need to upgrade the dependencies involved in order to build from source codes. 
 
 3) Certain feature of avrdude may not work if the underlying library used are not supported in the OS (eg: hidapi, libserialport, libusb, libftdi, GNU Readline or libedit).
 
-**Windows:** Windows 10 onwards. Take note Microsoft does not support Windows 7/8/8.1 as of Jan 2024. Windows 7 was released in 2009. However, avrdude may still work under Windows 7/8/8.1 even though they are not tested for release. Pull requests may be accepted to fix issues related to Windows 7/8/8.1 if passing the reviews from the maintainers.
+**Windows:** Windows 10 and later. Take note Microsoft does not support Windows 7/8/8.1 as of Jan 2024. Windows 7 was released in 2009. However, avrdude may still work under Windows 7/8/8.1 even though they are not tested for release. Pull requests may be accepted to fix issues related to Windows 7/8/8.1 if passing the reviews from the maintainers.
 
-**Linux:** Ubuntu 16.04 and later (older version may still work). Exception: linuxgpio is only supported from Ubuntu 20.04 onwards.
+**Linux:** Ubuntu 16.04 and later (older version may still work). Exception: linuxgpio is only supported from Ubuntu 20.04.
 * https://github.com/avrdudes/avrdude/discussions/1433
 
 You may need pretty recent version of libgpiod if you want to get Linux GPIO to work with git main.
 * https://github.com/avrdudes/avrdude/issues/1446
 
-**macOS**: Mac OS X Snow Leopard (10.6) i386/x64 and later, macOS on x64 and Apple Silicon. Take note Apple only support macOS 12/13/14 now. Homebrew may support macOS 12/13/14 only.
+**macOS**: Mac OS X Snow Leopard (10.6) i386/x64 and later, macOS on x64 and Apple Silicon. Take note Apple only support macOS 12/13/14 now. Homebrew may support macOS 13 and later only.
 https://ports.macports.org/port/avrdude/details/
 https://docs.brew.sh/Installation)
 
@@ -95,7 +95,7 @@ https://www.freebsd.org/releases/
 **OpenBSD**: HIDAPI based programmer will not work. Take note OpenBSD project only supports most recent releases. libserialport based features may not work either.
 https://endoflife.date/openbsd
 
-Urboot autobaud FW for Arduino Uno/Mega with ATmega16U2 based USB Serial FW may not work well under OpenBSD. Optiboot is worse.
+Urboot autobaud FW for Arduino Uno/Mega with ATmegaxxU2 based USB Serial FW may not work well under OpenBSD. Optiboot is worse.
 
 * https://github.com/avrdudes/avrdude/issues/2012#issuecomment-2964003249
 
@@ -104,7 +104,7 @@ https://www.netbsd.org/releases/formal.html
 
 **Solaris/Open Solaris based OS**: not supported. HIDAPI based programmer will not work. libserialport based features may not work either.
 
-**DragonFly BSD**: not supported. Mainline git and avrdude 7.3 release will not work under DragonFly BSD (PR is welcome to fix the issue). DragonFly BSD have avrdude 7.1 DPorts.
+**DragonFly BSD**: not supported. Mainline git and avrdude 7.3 release will not work under DragonFly BSD (PR is welcome to fix the issue). DragonFly BSD have avrdude 7.2 DPorts.
 
 https://github.com/DragonFlyBSD/DPorts/tree/master/devel/avrdude
 
