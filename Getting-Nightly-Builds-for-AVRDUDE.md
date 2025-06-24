@@ -39,10 +39,10 @@ Known limitation of the above MSYS2 mingw build
 
 Using the [Arduino avrdude-packing CI script](https://github.com/avrdudes/avrdude/blob/main/.github/workflows/arduino_packing.yml) to be compatible with many Linux distros and macOS versions. This is recommended for most users of Linux and macOS, as well as for Arduino distros under Windows.
 
-- [dist_linux_32bit.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist_linux_32bit.zip)
-- [dist_linux_64bit.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist_linux_64bit.zip)
-- [dist_linux_ARM64.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist_linux_ARM64.zip)
-- [dist_linux_ARMv6.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist_linux_ARMv6.zip)
+- [dist_Linux_32bit.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist_Linux_32bit.zip)
+- [dist_Linux_64bit.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist_Linux_64bit.zip)
+- [dist_Linux_ARM64.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist_Linux_ARM64.zip)
+- [dist_Linux_ARMv6.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist_Linux_ARMv6.zip)
 - [dist_macOS_64bit.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist_macOS_64bit.zip)
 - [dist_Windows_32bit.zip](https://nightly.link/avrdudes/avrdude/workflows/arduino_packing/main/dist_Windows_32bit.zip)
 
