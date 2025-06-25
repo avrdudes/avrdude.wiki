@@ -10,9 +10,9 @@
 
 * `cd src`
 * `./bootstrap`
-* `./configure --enable-doc` – also prepare for docs
+* `./configure --enable-parport --enable-linuxspi --enable-linuxgpii --enable-doc` – prepare for docs with all programmers
 * `make distcheck` – on *BSD, use GNU make (or run `make -k`)
-* result: `avrdude-`_version_`.tar.gz`
+* result: `avrdude-`_version_`.tar.gz` – but that's nowhere used?
 
 <h2>Build docs</h2>
 
@@ -41,7 +41,6 @@ If all went well so far:
 
 <h2>Update version info for post-release</h2>
 
-* `src/configure.ac` (add date tag after release name)
 * `NEWS`: add template lines for "changes since <newvers>"
 * `git commit -a`
 * `git push`
