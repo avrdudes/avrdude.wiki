@@ -216,8 +216,9 @@ Example for Fedora 42, on top of the normal avrdude build instructions.
 
 ## How do I build avrdude Python binding and GUI under Windows with Visual Studio?
 
-Please refer to this comment.
+Please refer to the following comments.
 https://github.com/avrdudes/avrdude/pull/1971#issuecomment-2803650696
+https://github.com/avrdudes/avrdude/issues/1946#issuecomment-3336468843
 
 ## My Microchip tools cannot program a new AVR part, what can I do?
 
