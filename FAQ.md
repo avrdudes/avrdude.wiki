@@ -225,12 +225,15 @@ You may need to check the FW version of your Microchip tools. You may need to go
 Example:
 * https://github.com/avrdudes/avrdude/issues/1995
 
-## The Windows terminal displays `!=` as `≠`, `<=` as `≤` etc, what can I do?
+## The Windows Terminal (PowerShell backend) displays `!=` as `≠`, `<=` as `≤` etc, what can I do?
 
 Indeed, the Windows terminal can make these unwarranted replacements. In most cases these are harmless, but sometimes this can lead to misunderstandings, eg, when AVRDUDE describes a syntax as `<property>=`.You may want to use Windows Console Host as the default terminal to handle Command Line applications such as AVRDUDE. If you know of ways to tell the Windows terminal how to avoid these replacements, please let us know so we can document this.
 
 Reference:
 * https://github.com/avrdudes/avrdude/pull/1992
+
+There are other issues as well with PowerShell.
+* https://github.com/avrdudes/avrdude/issues/1169
 
 ## AVR JTAGICE mkII and AVR Dragon may have issues programming chips like ATmega328PB, what can I do?
 
@@ -238,4 +241,4 @@ You can try to reduce the ISP clock speed, `-B8` may help.
 
 Reference:
 * https://github.com/avrdudes/avrdude/issues/2013
-
+* https://github.com/PowerShell/PowerShell/issues/6291
