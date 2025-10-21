@@ -1,4 +1,4 @@
-**Note: some of the info here about libusb under Windows may be outdated. However, there is no intention to change the offical avrdude Windows MSVC binaries to use the avrdude-libusb and avrdude-libftdi.**
+**Note: some of the info here about libusb under Windows may be outdated. However, there is no intention to change the offical avrdude Windows MSVC binaries which use the avrdude-libusb and avrdude-libftdi.**
 
 ## libusb, libusb0.sys and libusbK.sys
 
