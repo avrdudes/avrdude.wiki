@@ -1,8 +1,8 @@
 # FAQ for avrdude 
 
-## Please refer to the following Wiki page about the known limitations
+## Please refer to the following Wiki page about the known limitations and OS support information.
 
-https://github.com/avrdudes/avrdude/wiki/Known-limitations-of-avrdude
+https://github.com/avrdudes/avrdude/wiki/Known-limitations-of-avrdude-and-OS-support-information
 
 ## Please also refer to the avrdude documentation here.
 
