@@ -40,7 +40,20 @@ Under Windows if you use D2XX driver (MSVC build), the speed will be quite slow 
 
 10) Knows limitation of the Windows MSVC build and MinGW with regard to programmers.
 
-https://github.com/avrdudes/avrdude/wiki/Getting-Nightly-Builds-for-AVRDUDE#windows-static-linking-to-dependancies
+**Known limitation for the above MSVC build**
+
+* https://github.com/avrdudes/avrdude/issues/1552 (no libserialport support)
+* https://github.com/avrdudes/avrdude/issues/1253 (slow speed when using arduino-ft232r or similar programmer)
+* https://github.com/avrdudes/avrdude/issues/968 (not working with USB Composite Device programer like USBASP with the FW from https://github.com/dioannidis/usbasp)
+* https://github.com/avrdudes/avrdude/discussions/1440 (no support of CH341A)
+* https://github.com/avrdudes/avrdude/discussions/1956#discussioncomment-13017813 (no support of PICkit 5)
+
+Known limitation of the above MSYS2 mingw build
+
+* You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eg: ft232h, ft2232h, arduino-ft232r)
+* https://github.com/avrdudes/avrdude/issues/1271 (timeout may be more likely to happen for urclock in terminal mode)
+* https://github.com/avrdudes/avrdude/issues/1594 (not working with SNAP and PICKit 4 under Windows 7)
+
 
 11) pkobn_updi may have stability issues under FreeBSD. You may need to unplug and plug to get it working.
 
