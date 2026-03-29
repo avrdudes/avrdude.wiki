@@ -16,7 +16,7 @@
 - [Creating AVRDUDE crash dumps on Windows](Creating-AVRDUDE-crash-dumps-on-Windows)
 
 ### For Developers and Testers
-
+- [Testing avrdude](Testing-avrdude)
 - [Getting Nightly Builds for AVRDUDE](Getting-Nightly-Builds-for-AVRDUDE)
 - [General Build Instructions Using CMake](General-Build-Instructions-Using-CMake)
 - [General Build Instructions Using Auto-tools](General-Build-Instructions-Using-Auto‐tools)
