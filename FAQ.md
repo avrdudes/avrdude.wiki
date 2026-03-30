@@ -235,6 +235,7 @@ Reference:
 
 There are other issues as well with PowerShell.
 * https://github.com/avrdudes/avrdude/issues/1169
+* https://github.com/PowerShell/PowerShell/issues/6291
 
 ## AVR JTAGICE mkII and AVR Dragon may have issues programming chips like ATmega328PB, what can I do?
 
@@ -242,4 +243,13 @@ You can try to reduce the ISP clock speed, `-B8` may help.
 
 Reference:
 * https://github.com/avrdudes/avrdude/issues/2013
-* https://github.com/PowerShell/PowerShell/issues/6291
+
+## Any guide to use BusPirate v3, v4 and v5/v6 with avrdude?
+
+You can refer to the following issue discussions.
+* https://github.com/avrdudes/avrdude/issues/1616
+* https://github.com/avrdudes/avrdude/pull/1733
+* https://github.com/avrdudes/avrdude/issues/2043
+
+
+
