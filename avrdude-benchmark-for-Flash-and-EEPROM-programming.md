@@ -2,8 +2,10 @@
 ## Note
 
 1. Speed is usually not the most important factor when choosing a programmer or bootloader. Stability may be more important. In terms of programmer, budget may play a key role in selecting the programmer. In terms of bootloaders, code size may be an important factor to consider.
-1. This page will focus on the programmers and bootloader mentioned in the [FAQ](https://github.com/avrdudes/avrdude/wiki/FAQ). They are from either Microchip, or from the community (with hardware design and/or firmware source codes available).
-1. The test results below are only for reference.
+2. This page will focus on the programmers and bootloader mentioned in the [FAQ](https://github.com/avrdudes/avrdude/wiki/FAQ). They are from either Microchip, or from the community (with hardware design and/or firmware source codes available).
+3. The test results below are only for reference.
+4. Earlier discussions here: https://github.com/avrdudes/avrdude/discussions/1022
+5. New discussions here: https://github.com/avrdudes/avrdude/discussions/1712
 
 ## Methodolody
 
