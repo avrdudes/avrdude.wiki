@@ -90,17 +90,17 @@ Under Windows, go to Device Manager "Ports (COM & LPT)" and find the correspondi
 More details with screenshots.
 https://github.com/avrdudes/avrdude/discussions/1022#discussioncomment-8576777
 
-For Linux, run with the root permission.
+For Linux, run
 
 ```
-cat /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
-echo 1 > /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
+sudo cat /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
+echo 1 | sudo tee /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
 ```
 
 Note: .Replace ttyUSB0 with the right port for your system).
 
 These steps make above change permanent:
-1. Edit the file `/etc/udev/rules.d/99-ftdi-latency.rules` to give it the following contents
+1. Edit/create the file `/etc/udev/rules.d/99-ftdi-latency.rules` to give it the following contents
    ```
    ACTION=="add", SUBSYSTEM=="usb-serial", DRIVER=="ftdi_sio", ATTR{latency_timer}="1"
    ```
