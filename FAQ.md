@@ -99,6 +99,18 @@ echo 1 > /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
 
 Note: .Replace ttyUSB0 with the right port for your system).
 
+These steps make above change permanent:
+1. Edit the file `/etc/udev/rules.d/99-ftdi-latency.rules` to give it the following contents
+   ```
+   ACTION=="add", SUBSYSTEM=="usb-serial", DRIVER=="ftdi_sio", ATTR{latency_timer}="1"
+   ```
+2. Apply the configuration by running these two commands
+   ```
+   sudo udevadm control --reload-rules
+   sudo udevadm trigger
+   ```
+
+
 ## How to read the fuse/configuration settings with avrdude 7.0 and later?
 * https://github.com/avrdudes/avrdude/issues/965
 
