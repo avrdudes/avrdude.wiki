@@ -49,9 +49,9 @@ To summarize:
 
 ## Assessment
 
-- For AVRDUDE, we have USB devices that use both **WinUSB** and **libusb0.sys**.
-- There is no one-fits-all library that supports the required libusb APIs and both **libusb0.sys** and **WinUSB** drivers: **libusb-win32** supports **libusb0.sys** and **libusbK** only, and **libusb** supports **WinUSB** and **libusbK.sys** only.
-- The library **libusb-win32** should no longer be used, because it does not support WinUSB. If your USB devices uses the WinUSB driver, you should use the **[libusb library](https://github.com/libusb/libusb)**. If your USB devices use the Windows HID class driver, you should use **[libhidapi library](https://github.com/libusb/hidapi)**.
+- For AVRDUDE, we have USB devices that use both **WinUSB** and **libusbK.sys" or **libusb0.sys**. **WinUSB.sys** is recommended.
+
+- The library **libusb-win32** should no longer be used, because it does not support WinUSB. If your USB devices uses the WinUSB driver, you should use the **[libusb library](https://github.com/libusb/libusb)**. If your USB devices use the Windows HID class driver, you should use **[libhidapi library](https://github.com/libusb/hidapi)**. Exception: MSVC build is still using avrdude-libusb now.
 
 ## Recommendation to USB device vendors
 
