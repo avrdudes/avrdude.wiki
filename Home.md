@@ -12,6 +12,7 @@
 ### Windows Specific Help
 
 - [Determining the COM port of your AVR device](Determining-the-COM-port-of-your-AVR-device)
+- [The story on libusb for Windows](The-story-on-libusb-for-Windows)
 - [Troubleshooting USB devices in Windows](Troubleshooting-USB-devices-in-Windows)
 - [Creating AVRDUDE crash dumps on Windows](Creating-AVRDUDE-crash-dumps-on-Windows)
 
@@ -28,7 +29,6 @@
 - [Building AVRDUDE for Windows using Visual Studio](Building-AVRDUDE-for-Windows-using-Visual-Studio)
 - [Building AVRDUDE for Windows using MSYS2](Building-AVRDUDE-for-Windows-using-MSYS2)
 - [Building AVRDUDE for Windows using Cygwin](Building-AVRDUDE-for-Windows-using-Cygwin)
-- [The story on libusb for Windows](The-story-on-libusb-for-Windows)
 - [avrdude benchmark for Flash and EEPROM programming](https://github.com/avrdudes/avrdude/wiki/avrdude-benchmark-for-Flash-and-EEPROM-programming)
 - [Coding style guide](https://github.com/avrdudes/avrdude/discussions/1572) if you want to submit a Pull Request. Please also read the [recommendation](https://github.com/avrdudes/avrdude/discussions/1573) for Pull Requests.
 
