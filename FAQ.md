@@ -119,7 +119,7 @@ sudo cat /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
 echo 1 | sudo tee /sys/bus/usb-serial/devices/ttyUSB0/latency_timer
 ```
 
-Note: .Replace ttyUSB0 with the right port for your system).
+Note: Replace ttyUSB0 with the right port for your system.
 
 These steps make above change permanent:
 1. Edit/create the file `/etc/udev/rules.d/99-ftdi-latency.rules` to give it the following contents
