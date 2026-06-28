@@ -59,12 +59,20 @@ MSVC build and arduino-packing builds do not support libserialport yet.
 You can refer to this FAQ about how to determine the COM port name under Windows.
 https://github.com/avrdudes/avrdude/wiki/Determining-the-COM-port-of-your-AVR-device
 
-2) For USB HID device, Windows has built-in HID driver. 
+2) For USB HID based prorgammers, Windows has built-in HID driver. 
 
-3) For custom USB device, we recommend to use WinUSB driver. Microchip official tools will usually use WinUSB driver (other than USB HID device).
+3) For custom USB based programmers, we recommend to use WinUSB driver. Microchip official tools will usually use WinUSB driver (other than USB HID device). Take note Microchip does not support Windows 11 ARM64 version when it comes to custom USB programmers.
 
 4) More about this topic:
 https://github.com/avrdudes/avrdude/wiki/The-story-on-libusb-for-Windows
+
+5) Parallel port is not supported.
+
+## What is the device driver situation under macOS? 
+
+1) Parallel port is not supported.
+
+2) PICKit 2 is not supported, pending the port from libusb-0.1 API to hidapi.
 
 ## Shall I use HIDAPI or libusb for USB HID device?
 
