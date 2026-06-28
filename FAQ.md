@@ -50,6 +50,28 @@ avrdude supports many programmers. Here are some examples of low cost and well-s
 3) serialupdi for new UPDI parts; jtag2updi can be used as well but it does not support newer UPDI parts.
 4) If you prefer official tools from Microchip, then SNAP is also well supported. PICKit 4 is also well supported but it is more expensive and considered EOL by Microchip.
 
+## What is the device driver situation under Windows? 
+
+1) For USB serial port, USB serial ports driver from the Vendor should be installed, except CDC-ACM which has built-in driver from Windows. avrdude mingw64/ucrt64/clang64 binary builds will also support libserialport for automatic recognition of USB serial ports.
+
+MSVC build and arduino-packing builds do not support libserialport yet.
+
+You can refer to this FAQ about how to determine the COM port name under Windows.
+https://github.com/avrdudes/avrdude/wiki/Determining-the-COM-port-of-your-AVR-device
+
+2) For USB HID device, Windows has built-in HID driver. 
+
+3) For custom USB device, we recommend to use WinUSB driver. Microchip official tools will usually use WinUSB driver (other than USB HID device).
+
+4) More about this topic:
+https://github.com/avrdudes/avrdude/wiki/The-story-on-libusb-for-Windows
+
+## Shall I use HIDAPI or libusb for USB HID device?
+
+We recommend the use of hidapi and not libusb for USB HID programmers. Take note PICkit 2 is still not supported by HIDAPI but rather use low level Windows API under Windows, and libusb-0.1 API under other OS. Therefore it is not supported under macOS.
+
+Unfortunately hidapi may not work well under NetBSD and OpenBSD as of now, so you may have to rely on libusb for now.
+
 ## I have got the programmer working. Now I want to try using bootloader. Which bootloader should I use?
 
 Survey of AVR bootloaders:
@@ -109,7 +131,6 @@ These steps make above change permanent:
    sudo udevadm control --reload-rules
    sudo udevadm trigger
    ```
-
 
 ## How to read the fuse/configuration settings with avrdude 7.0 and later?
 * https://github.com/avrdudes/avrdude/issues/965
