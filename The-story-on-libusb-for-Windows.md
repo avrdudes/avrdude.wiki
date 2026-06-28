@@ -1,5 +1,3 @@
-**Note: some of the info here about libusb under Windows may be outdated. However, there is no intention to change the offical avrdude Windows MSVC binaries which use the avrdude-libusb and avrdude-libftdi.**
-
 ## libusb, libusb0.sys and libusbK.sys
 
 As AVRDUDE was originally written for Unix-like operating systems, the USB support is based on **libusb**. libusb is a library that provides access to generic USB devices, such as USB-based AVR programmers.
@@ -14,9 +12,13 @@ Somewhere in 2005, Microsoft realized that, in addition to the well known USB cl
 
 ## Situation today on Linux, macOS and BSDs
 
-On Linux (or other Unix-like systems supporting libusb), you need to install the package **[libusb-dev](https://pkgs.org/search/?q=libusb)**. Then, you are pretty much done. You will get support for both **libusb-0.1** and **libusb-1.0** API, with the respective headers and libraries installed, and you can simply build and use AVRDUDE.
+On Linux (or other Unix-like systems supporting libusb), you need to install the development package of **[libusb 0.1 and libusb-1.0](https://pkgs.org/search/?q=libusb)**. Then, you are pretty much done. You will get support for both **libusb-0.1** and **libusb-1.0** API, with the respective headers and libraries installed, and you can simply build and use AVRDUDE. 
 
-## Situation today on Windows 10 (and higher)
+Note: FreeBSD has libusb-1.0 and libusb-0.1 package built-in as part of the base system, no need seperate installation.
+
+Note: Most of the Linux distros will use libusb-compat-0.1 (on top of libusb-1.0) except Debian/Ubuntu and their derivative distros. They are shipping legacy libusb-0.1 along with libusb-1.0 package. Debian has decided to obsolete libusb-0.1 package and remove the support of some programmers with their version of avrdude (outdated anyway). For Debian based distributions with libusb-0.1 package removed, the recommendation from avrdude project is to build libusb-compat-0.1 from source and then build the latest avrdude release version. 
+
+## Situation today on Windows 10/11
 
 On Windows, the situation is a little more complicated:
 
@@ -27,8 +29,8 @@ On Windows, the situation is a little more complicated:
 - The Windows SDK ships with a header file called **usb.h**, which conflicts with the **libusb-0.1** header with the same name. On Windows, the libusb-0.1 header file is typically renamed to **lusb0_usb.h**.
 - Some vendors, including Atmel/Microchip, provide proper driver installation packages for their USB devices, which make use of the **WinUSB** driver.
 - Some vendors provide driver installation packages, which make use of the **libusb-win32** API and the kernel-mode driver **libusb0.sys**.
-- Some vendors do not provide a proper driver installation package for their devices. They rely on hacks, such as the [Zadig driver installation tool](https://zadig.akeo.ie/) in order to load a USB driver for their devices.
-- Due to the lack of WinUSB support, or support for the vendor device drivers, some tools require you to swap the device vendors driver for the **libusb0.sys** driver.
+- Some vendors do not provide a proper driver installation package for their devices. They rely on tools like [Zadig driver installation tool](https://zadig.akeo.ie/) in order to load a USB driver for their devices.
+- Due to the lack of WinUSB support, or support for the vendor device drivers, some tools require you to swap the device vendors driver using Zadig.
 
 To summarize:
 
@@ -41,14 +43,14 @@ To summarize:
 | [avrdude-libusb](https://github.com/avrdudes/libusb) (3)    | x | - | x | x | x | lusb0_usb.h | libusb.lib |
 
 1) Can be enabled via CMake option `USE_LIBUSBWIN32`, this is not recommended.
-2) Used for Cygwin/MSYS2 builds. Its support of libusb0.sys may have some issues, especially the older 1.0.24 version.
-3) Used for Visual Studio builds. This is what the official avrdude Windows binary release will use. It also uses [avrdude-libftdi](https://github.com/avrdudes/libftdi) so that you do not need to switch from FTDI vendor driver to WinUSB, which is a great advantage to the avrdude user under Windows.
+2) Used for Cygwin/MSYS2 builds.
+3) Used for Microsoft Visual Studio (MSVC) builds.
+4) MSVC builds also uses [avrdude-libftdi](https://github.com/avrdudes/libftdi) so that you do not need to switch from FTDI vendor driver to WinUSB, which is a great advantage to the avrdude user under Windows.
 
 ## Assessment
 
 - For AVRDUDE, we have USB devices that use both **WinUSB** and **libusb0.sys**.
 - There is no one-fits-all library that supports the required libusb APIs and both **libusb0.sys** and **WinUSB** drivers: **libusb-win32** supports **libusb0.sys** and **libusbK** only, and **libusb** supports **WinUSB** and **libusbK.sys** only.
-- Requiring users to swap the vendor supplied driver to libusb0.sys is not desired. Forcing a non-standard driver upon a device would require users to swap drivers back and forth depending on the tools used.
 - The library **libusb-win32** should no longer be used, because it does not support WinUSB. If your USB devices uses the WinUSB driver, you should use the **[libusb library](https://github.com/libusb/libusb)**. If your USB devices use the Windows HID class driver, you should use **[libhidapi library](https://github.com/libusb/hidapi)**.
 
 ## Recommendation to USB device vendors
