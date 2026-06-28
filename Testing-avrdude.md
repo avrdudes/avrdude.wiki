@@ -38,5 +38,11 @@ Here the recommended way to test (*progammer*, *part*) combinations with the [to
        * Go to the preparation step again when a test fails
  - Optional restore of *part* contents: `avrdude -c <programmer> -p <part> -U all:w:backup-file.hex:i`
 
+Reference for the testing of avrdude 8.2 release.
+https://github.com/avrdudes/avrdude/discussions/2129
+
 ## using test-avrdude tool
+
+For a new programmer, it is also good to test with test-avrdude tool. It also provide the benchmark function.
+
 
