@@ -214,7 +214,7 @@ PR #1507 has been merged to address this issue. It has been included in avrdude 
 Please refer to the following issue. It has the driver attached as well.
 * https://github.com/avrdudes/avrdude/issues/1328
 
-## CH340 based serialupdi programmers does not work under FreeBSD due to the driver limitation (Still an issue in FreeBSD 14).
+## CH340 based serialupdi programmers does not work under FreeBSD due to the driver limitation (fixed in FreeBSD 14.4 and 15.0/15.1).
 * https://github.com/avrdudes/avrdude/discussions/1639
 
 ## How to troubleshooting a potential programming issue? 
