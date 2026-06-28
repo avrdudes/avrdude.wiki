@@ -80,6 +80,12 @@ We recommend the use of hidapi and not libusb for USB HID programmers. Take note
 
 Unfortunately hidapi may not work well under NetBSD and OpenBSD as of now, so you may have to rely on libusb for now.
 
+Example of USB HID based CMSIS-DAP compliant programmers. There is a known issue #1221 with these programmers when using libusb. You should use hidapi.
+1) Atmel ICE and Power Debugger -- high speed USB HID device with HID report and packet size of 512 bytes
+2) PIckit 4 in AVR mode-- high speed USB HID device with HID report and packet size of 64 bytes
+3) SNAP in AVR mode -- full speed USB HID device with HID reprot and packet size of 64 bytes
+
+
 ## I have got the programmer working. Now I want to try using bootloader. Which bootloader should I use?
 
 Survey of AVR bootloaders:
