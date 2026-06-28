@@ -30,7 +30,7 @@ Under Windows if you use D2XX driver (MSVC build), the speed will be quite slow 
 
 6. HIDAPI based programmer will not work under OpenBSD/NetBSD/Solaris as it is not supported on those platforms. If you rebuild your kernel to block the kernel HID driver, they may work under OpenBSD/NetBSD.
 
-7. CH340 based serialupdi programmer does not work under FreeBSD due to the limitation of FreeBSD CH340 driver.
+7. CH340 based serialupdi programmer does not work under FreeBSD due to the limitation of FreeBSD CH340 driver. This has been fixed in FreeBSD 14.4 and 15.0/15.1.
 
 * https://github.com/avrdudes/avrdude/discussions/1639
 
@@ -38,9 +38,9 @@ Under Windows if you use D2XX driver (MSVC build), the speed will be quite slow 
 
 * https://github.com/avrdudes/avrdude/discussions/1412
 
-9. AVR-Doper support for hidusb is broken (avrdude 6.4 to 8.0 only)
+9. AVR-Doper support for avrdude is broken (avrdude 6.4 to 8.0 only)
 
-* https://github.com/avrdudes/avrdude/issues/1626 (now addressed)
+* https://github.com/avrdudes/avrdude/issues/1626 (fixed in avrdude 8.1)
 
 10) Knows limitation of the Windows MSVC build and MinGW with regard to programmers.
 
@@ -57,7 +57,6 @@ Known limitation of the above MSYS2 mingw build
 * You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eg: ft232h, ft2232h, arduino-ft232r)
 * https://github.com/avrdudes/avrdude/issues/1271 (timeout may be more likely to happen for urclock in terminal mode)
 * https://github.com/avrdudes/avrdude/issues/1594 (not working with SNAP and PICKit 4 under Windows 7)
-
 
 11) pkobn_updi may have stability issues under FreeBSD. You may need to unplug and plug to get it working.
 
