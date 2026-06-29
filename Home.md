@@ -36,3 +36,4 @@
 ### For project admins
 
 - [Release procedure](https://github.com/avrdudes/avrdude/wiki/Release-Procedure)
+- [Adding new parts](https://github.com/avrdudes/avrdude/wiki/Adding-new-AVR-parts)
