@@ -1,4 +1,4 @@
-= Note for developers when adding new parts support for avrdude =
+## Note for developers when adding new parts support for avrdude
 
 The following points need to be taken care, especially when new family of AVR chips are added.
 1) `avrintel.c` needs to be updated
