@@ -232,41 +232,6 @@ The following is a good example for jtag2updi.
 
 It is strongly recommended that you upgrade to V2 FW. Some of the classic AVR chips may not be supported by V1 FW (eg: ATmega32U4).
 
-## How do I build avrdude Python binding and GUI under Linux?
-
-Example for Ubuntu 24.04, on top of the normal avrdude build instructions.
-```
- sudo apt install python3-venv python3-pip
- python3 -m venv py312venv
- . ./py312venv/bin/activate
- pip install pyside6
- cd avrdude (avrdude local directory)
- ./build.sh
- sudo cmake --build build_linux --target install
- avrdude-gui
-```
-
-Example for Fedora 42, on top of the normal avrdude build instructions.
-```
-  sudo dnf install  python3-devel python3-pip swig
-  mkdir build
-  cd build/
-  git clone https://github.com/avrdudes/avrdude.git
-  python3 -m venv py313venv
-  . ./py313venv/bin/activate
-  cd avrdude/
-  pip install pyside6
-  ./build.sh 
-  sudo cmake --build build_linux --target install
-  avrdude-gui 
-```
-
-## How do I build avrdude Python binding and GUI under Windows with Visual Studio?
-
-Please refer to the following comments.
-https://github.com/avrdudes/avrdude/pull/1971#issuecomment-2803650696
-https://github.com/avrdudes/avrdude/issues/1946#issuecomment-3336468843
-
 ## My Microchip tools cannot program a new AVR part, what can I do?
 
 You may need to check the FW version of your Microchip tools. You may need to go to Microchip MPLABX to update the FW.
