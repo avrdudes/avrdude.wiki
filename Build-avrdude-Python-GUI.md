@@ -2,6 +2,8 @@
 
 Other than the prerequsites for building avrdude under different Operating Systems, you will need Python3 and PySide6 (or legacy PySide2 if PySide6 is not available).
 
+It is recommended that a Python Virtual Environment is used to run avrdude Python GUI.
+
 ## How do I build avrdude Python binding and GUI under Linux?
 
 Example for Ubuntu 24.04, on top of the normal avrdude build instructions.
