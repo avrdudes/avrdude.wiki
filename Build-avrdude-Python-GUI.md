@@ -48,12 +48,15 @@ cp ./build_darwin/src/_swig_avrdude.so ../py314venv_avrdude/lib/python3.14/site-
 ```
 
 Please also refer to the following comments for the example build log.
+
 https://github.com/avrdudes/avrdude/issues/2161#issuecomment-5015817571
 
 ## How do I build avrdude Python binding and GUI under Windows with Visual Studio?
 
 Please refer to the following comments.
+
 https://github.com/avrdudes/avrdude/pull/1971#issuecomment-2803650696
+
 https://github.com/avrdudes/avrdude/issues/1946#issuecomment-3336468843
 
 
