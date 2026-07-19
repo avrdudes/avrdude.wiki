@@ -33,7 +33,7 @@ Example for Fedora 42, on top of the normal avrdude build instructions.
   avrdude-gui 
 ```
 
-## How do I build avrdude Python binding and GUI under macOS with Homebrew?
+## How do I build avrdude Python binding and GUI under macOS?
 
 ```
 mkdir build
