@@ -21,6 +21,7 @@
 - [Getting Nightly Builds for AVRDUDE](Getting-Nightly-Builds-for-AVRDUDE)
 - [General Build Instructions Using CMake](General-Build-Instructions-Using-CMake)
 - [General Build Instructions Using Auto-tools](General-Build-Instructions-Using-Auto‐tools)
+- [General Build Instructions for the Python GUI](https://github.com/avrdudes/avrdude/wiki/Build-avrdude-Python-GUI)
 - [Building AVRDUDE for Linux](Building-AVRDUDE-for-Linux)
 - [Building AVRDUDE for macOS](Building-AVRDUDE-for-macOS)
 - [Building AVRDUDE for FreeBSD](Building-AVRDUDE-for-FreeBSD)
