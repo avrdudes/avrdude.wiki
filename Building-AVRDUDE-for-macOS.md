@@ -74,6 +74,11 @@ sudo cmake --build build_darwin --target install
 
 ## Installation of git main for Homebrew
 
+<B>Please do not use the following command if you use Homebrew.</B>
+```console
+sudo cmake --build build_darwin --target install
+```
+
 Example run log.
 ```console
 mcuee@mcuees-Mac-mini ~ % brew install avrdude
