@@ -20,4 +20,4 @@ done | sort -n | tail
 10 AVR32LA28
 10 AVR32LA32
 ```
-to identify the max number of fuses in list. If that is more than 10 then `memory.ui` needs to be edited to make space for more than ten fuses.
+to identify the max number of fuses in list. If that is more than 10 then `memories.ui` needs to be edited to make space for more than ten fuses.
