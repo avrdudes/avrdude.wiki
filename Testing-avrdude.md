@@ -53,7 +53,7 @@ Here the recommended way to test (*progammer*, *part*) combinations with the [to
     + `tools/test9 <programmer_2> <part>`
     + ...
     + `tools/test9 <programmer_n> <part>`
-       * When a test fails a log file is produced: `log-<programmer>-<part>.hex`
+       * When a test fails a log file is produced: `log-<programmer>-<part>-<seed>.hex`
  - Optional restore of *part* contents: `avrdude -c <programmer> -p <part> -U all:w:backup-file.hex:i`
 
 The same options as for `test8` can be used to pass through arguments for AVRDUDE (see `tools/test9 -h`).
