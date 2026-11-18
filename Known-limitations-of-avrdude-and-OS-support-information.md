@@ -118,7 +118,7 @@ However, avrdude should still work under Windows 10. We will try to fix issues r
 
 avrdude might still work under Windows 7/8.1 if you build from source, even though they are not tested for release. Pull requests may be accepted to fix issues related to Windows 7/8.1 if passing the reviews from the maintainers.
 
-Note: official Windows MSVC builds use Visual Studio 2026 which only supports Windows 10/11.
+Note: official Windows MSVC builds use Visual Studio 2026 which only supports Windows 10/11 or later. Official MSYS2 UCRT64/CLANG64 build only supports Windows 10/11 or later.
 
 **Linux:** Ubuntu 16.04 and later (older version may still work). Exception: linuxgpio is only supported from Ubuntu 20.04.
 * https://github.com/avrdudes/avrdude/discussions/1433
