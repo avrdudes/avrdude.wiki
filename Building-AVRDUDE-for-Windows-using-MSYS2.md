@@ -35,7 +35,7 @@ Please take note minimum required version for CMake is 3.14.
 
 ## Build Instructions
 
-For 64-bit builds, use the [MINGW64](https://www.msys2.org/docs/environments/) environment and run the following commands:
+For 64-bit builds, use the [UCRT64 or CLANG64](https://www.msys2.org/docs/environments/) environment and run the following commands:
 
 ```console
 git clone https://github.com/avrdudes/avrdude.git
