@@ -4,7 +4,7 @@ Here you can find the latest development builds of AVRDUDE for various operating
 > If you want to download AVRDUDE, you should use the [AVRDUDE Releases](https://github.com/avrdudes/avrdude/releases) instead.
 
 ### Windows (static linking to dependancies)
-1) Using VS2022 MSVC toolchain
+1) Using VS2025 MSVC toolchain. This should work on Windows 10/11. If not, please report the issue.
 - [avrdude-msvc-x64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x64.zip) (recommended for most users of Windows)
 - [avrdude-msvc-x86.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x86.zip)
 - [avrdude-msvc-arm64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-arm64.zip)
@@ -16,8 +16,9 @@ Known limitation for the above MSVC build
 * https://github.com/avrdudes/avrdude/discussions/1440 (no support of CH341A)
 * https://github.com/avrdudes/avrdude/discussions/1956#discussioncomment-13017813 (no support of PICkit 5)
 
-2) Using MSYS2 mingw toolchain
-- [avrdude-mingw-x86_64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-x86_64.zip) (recommended for Windows users if the msvc x64 version does not work well for you under Windows)
+2) Using MSYS2 mingw toolchain, 64bit only, ucrt64 or clang64. This should work on Windows 10/11. If not, please report the issue.
+- [avrdude-mingw-ucrt-x86_64](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-ucrt-x86_64.zip) (recommended for Windows users if the msvc x64 version does not work well for you under Windows)
+- [avrdude-mingw-clang-x86_64](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-mingw-clang-x86_64.zip)
 
 Known limitation of the above MSYS2 mingw build
 * You will have to use Zadig to swtich the FTDI vendor driver if you use libftdi based programmer (eg: ft232h, ft2232h, arduino-ft232r)
