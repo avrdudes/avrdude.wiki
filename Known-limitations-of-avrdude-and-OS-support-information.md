@@ -126,17 +126,17 @@ Note: official Windows MSVC builds use Visual Studio 2026 which only supports Wi
 You may need pretty recent version of libgpiod if you want to get Linux GPIO to work with git main.
 * https://github.com/avrdudes/avrdude/issues/1446
 
-**macOS**: Mac OS X Snow Leopard (10.6) i386/x64 and later, macOS on x64 and Apple Silicon. Take note Apple only support macOS 13 and later now. Homebrew may support macOS 14 and later only.
-https://ports.macports.org/port/avrdude/details/ (only up to avrdude 7.3 now)
+**macOS**: Mac OS X Yosemite (version 10.10) and later on x64 and Apple Silicon are supported by macPorts. Take note Apple only support macOS Sequoia 15 and later now. Same that Homebrew Tier 1 supports macOS Sequoia 15 and later on Apple Silicon. For Homebrew Tier 3, Apple Intel support is scheduled to end on September 1, 2027
+https://ports.macports.org/port/avrdude/details/
 https://docs.brew.sh/Installation)
 
-**FreeBSD**: Take note FreeBSD project only supports Release 13.x/14.x now.
+**FreeBSD**: Take note FreeBSD project only supports supports a few most recent releases.
 https://www.freebsd.org/releases/
 
-**OpenBSD**: HIDAPI based programmer will not work. Take note OpenBSD project only supports most recent releases. libserialport based features may not work either.
+**OpenBSD**: HIDAPI based programmer will not work. Take note OpenBSD project only supports a few most recent releases. libserialport based features may not work either.
 https://endoflife.date/openbsd
 
-**NetBSD**: HIDAPI based programmer will not work. Take note NetBSD project now only supports 9.x and 10.x releases. libserialport based features may not work either.
+**NetBSD**: HIDAPI based programmer will not work. Take note NetBSD project now only supports a few most recent releases. libserialport based features may not work either.
 https://www.netbsd.org/releases/formal.html
 
 **Solaris/Open Solaris based OS**: not supported. HIDAPI based programmer will not work. libserialport based features may not work either.
