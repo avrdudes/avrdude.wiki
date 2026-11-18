@@ -4,7 +4,7 @@ Here you can find the latest development builds of AVRDUDE for various operating
 > If you want to download AVRDUDE, you should use the [AVRDUDE Releases](https://github.com/avrdudes/avrdude/releases) instead.
 
 ### Windows (static linking to dependancies)
-1) Using VS2025 MSVC toolchain. This should work on Windows 10/11. If not, please report the issue.
+1) Using VS2026 MSVC toolchain. This should work on Windows 10/11. If not, please report the issue.
 - [avrdude-msvc-x64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x64.zip) (recommended for most users of Windows)
 - [avrdude-msvc-x86.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-x86.zip)
 - [avrdude-msvc-arm64.zip](https://nightly.link/avrdudes/avrdude/workflows/build/main/avrdude-msvc-arm64.zip)
