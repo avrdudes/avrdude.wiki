@@ -110,7 +110,13 @@ https://github.com/avrdudes/avrdude/issues/1379
 
 3) Certain feature of avrdude may not work if the underlying library used are not supported in the OS (eg: hidapi, libserialport, libusb, libftdi, GNU Readline or libedit).
 
-**Windows:** Windows 10 and later. Take note Microsoft does not support Windows 7/8/8.1 as of Jan 2024. Windows 7 was released in 2009. However, avrdude may still work under Windows 7/8/8.1 even though they are not tested for release. Pull requests may be accepted to fix issues related to Windows 7/8/8.1 if passing the reviews from the maintainers.
+**Windows:** Windows 11 and later are officially supported. 
+
+Take note Microsoft does not support Windows 7/8/8.1/10 as of Nov 2026. Windows 7 was released on October 22, 2009 and its official end of support on January 14, 2020. Windows 10 was released on July 29, 2015 and its official end of support on October 14, 2025.
+
+However, avrdude should still work under Windows 10. We will try to fix issues related to Windows 10.
+
+avrdude might still work under Windows 7/8/8.1 if you build from source, even though they are not tested for release. Pull requests may be accepted to fix issues related to Windows 7/8/8.1 if passing the reviews from the maintainers.
 
 **Linux:** Ubuntu 16.04 and later (older version may still work). Exception: linuxgpio is only supported from Ubuntu 20.04.
 * https://github.com/avrdudes/avrdude/discussions/1433
